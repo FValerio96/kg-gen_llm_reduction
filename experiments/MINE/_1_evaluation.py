@@ -17,12 +17,12 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
 load_dotenv()
 
-# Configure DSPy with OpenAI
+# Configure DSPy with LLM from environment variables
 lm = dspy.LM(
-    model="openai/gpt-5",
-    api_key=os.getenv("OPENAI_API_KEY"),
-    reasoning_effort="high",
-    temperature=1.0,
+    model=os.getenv("LLM_MODEL", "openai/gpt-5"),
+    api_key=os.getenv("LLM_API_KEY", os.getenv("OPENAI_API_KEY")),
+    api_base=os.getenv("LLM_API_BASE"),
+    temperature=float(os.getenv("LLM_TEMPERATURE", "1.0")),
     max_tokens=16000,
 )
 dspy.configure(lm=lm)

@@ -1,0 +1,19 @@
+per avviare i test_basic
+PYTHONPATH=src pytest tests/test_basic.py -v
+script evalution.py
+PYTHONPATH=src .venv/bin/python experiments/MINE/_1_evaluation.py \
+  --model openai/Qwen/Qwen3-VL-8B-Instruct \
+  --api-base-url http://conversational-llm.top/v1 \
+  --api-key-env LLM_API_KEY \
+  --evaluation-model local
+
+  per eseguire gli esperimenti su MINE
+  PYTHONPATH=src .venv/bin/python experiments/MINE/_1_evaluation.py --evaluation-model local
+
+  per usare paremetri diversi 
+  PYTHONPATH=src .venv/bin/python experiments/MINE/_1_evaluation.py \
+  --model openai/Qwen/Qwen3-VL-8B-Instruct \
+  --api-base-url http://conversational-llm.top/v1 \
+  --api-key-env LLM_API_KEY \
+  --evaluation-model local \
+  --deduplication-method semhash

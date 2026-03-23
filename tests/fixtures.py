@@ -11,6 +11,7 @@ def kg():
     return KGGen(
         model=os.getenv("LLM_MODEL", "openai/gpt-5-nano"),
         api_key=os.getenv("LLM_API_KEY"),
+        api_base=os.getenv("LLM_API_BASE"),
         temperature=float(os.getenv("LLM_TEMPERATURE", "1.0")),
         retrieval_model=os.getenv("RETRIEVAL_MODEL", "all-MiniLM-L6-v2"),
     )

@@ -68,26 +68,24 @@ class DeduplicateList:
         semhash = SemHash.from_records(records=list(normalized_items))
         deduplication_result = semhash.self_deduplicate(threshold=self.threshold)
 
-        self.deduplicated_items = len(deduplication_result.selected)
-        self.duplicate_items = len(deduplication_result.duplicates)
-        self.reduction = (self.duplicate_items / self.total_items) * 100
+        # Extract selected records and count duplicates from new API
+        selected_records = []
+        total_duplicates = 0
+        for item in deduplication_result.selected_with_duplicates:
+            selected_records.append(item.record)
+            total_duplicates += len(item.duplicates)
+            # Map duplicates back to their canonical form
+            for dup_record, _similarity in item.duplicates:
+                if dup_record in self.items_map:
+                    self.items_map[dup_record] = self.items_map[item.record]
+                if dup_record not in self.duplicates:
+                    self.duplicates[dup_record] = item.record
 
-        # Map back to original strings
-        duplicates = deduplication_result.duplicates
-        for duplicate in duplicates:
-            original = duplicate.record
-            # Check if duplicates list is not empty before accessing
-            if (
-                duplicate.duplicates
-                and len(duplicate.duplicates) > 0
-                and len(duplicate.duplicates[0]) > 0
-            ):
-                duplicate_value = duplicate.duplicates[0][0]
-                self.items_map[original] = self.items_map[duplicate_value]
-                if not original in self.duplicates:
-                    self.duplicates[original] = duplicate_value
+        self.deduplicated_items = len(selected_records)
+        self.duplicate_items = total_duplicates
+        self.reduction = (self.duplicate_items / self.total_items) * 100 if self.total_items > 0 else 0
 
-        self.deduplicated = deduplication_result.selected
+        self.deduplicated = selected_records
 
     def stats(self) -> str:
         return f"Total items: {self.total_items}; Deduplicated items: {self.deduplicated_items}; Duplicate items: {self.duplicate_items}; Reduction: {self.reduction:.1f}"
