@@ -22,14 +22,15 @@ import logging
 logger = logging.getLogger(__name__)
 
 dspy_logger = logging.getLogger("dspy")
-dspy_logger.setLevel(logging.CRITICAL)
+dspy_logger.setLevel(logging.WARNING)
+logging.basicConfig(format="%(asctime)s [%(name)s] %(levelname)s: %(message)s")
 
 
 class KGGen:
     def __init__(
         self,
         model: str = "openai/gpt-4o",
-        max_tokens: int = 16000,  # minimum for gpt-5 family models
+        max_tokens: int = 8000,  # minimum for gpt-5 family models
         temperature: float = 0.0,
         reasoning_effort: str = None,
         api_key: str = None,
@@ -116,6 +117,10 @@ class KGGen:
         self.validate_max_tokens(self.max_tokens)
 
         # Initialize dspy LM with current settings
+        # Use "responses" only for actual OpenAI gpt models, "chat" for everything else
+        is_openai_gpt = self.model.startswith("openai/gpt-") or self.model.startswith("gpt-")
+        model_type = "responses" if is_openai_gpt else "chat"
+
         if self.api_key:
             self.lm = dspy.LM(
                 model=self.model,
@@ -127,7 +132,8 @@ class KGGen:
                 max_tokens=self.max_tokens,
                 api_base=self.api_base,
                 cache=not self.disable_cache,
-                model_type="responses" if self.model.startswith("openai/") else "chat",
+                model_type=model_type,
+                timeout=1800,
             )
         else:
             self.lm = dspy.LM(
@@ -139,7 +145,8 @@ class KGGen:
                 if self.reasoning_effort
                 else None,
                 cache=not self.disable_cache,
-                model_type="responses" if self.model.startswith("openai/") else "chat",
+                model_type=model_type,
+                timeout=1800,
             )
 
     @staticmethod
@@ -214,6 +221,7 @@ class KGGen:
 
         def _process(content, lm):
             with dspy.context(lm=lm):
+                print("Extracting entities")
                 entities = get_entities(
                     content,
                     is_conversation,
@@ -224,7 +232,9 @@ class KGGen:
                     temperature=temperature
                     if temperature is not None
                     else self.temperature,
+                    max_tokens=self.max_tokens,
                 )
+                print(f"Extracted {len(entities)} entities. Extracting relations.")
                 relations = get_relations(
                     content,
                     entities,
@@ -236,6 +246,7 @@ class KGGen:
                     temperature=temperature
                     if temperature is not None
                     else self.temperature,
+                    max_tokens=self.max_tokens,
                 )
                 return entities, relations
 

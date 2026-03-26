@@ -1,0 +1,3 @@
+il problema sorge quando il modulo arriva ad eseguire l'estrazione delle relazioni DOPO
+quella delle entità. Questo avviene perché il modulo passa un contesto molto ampio
++ le entità che possono essere 100+

@@ -32,7 +32,7 @@ def main(
         model=os.environ.get("LLM_MODEL"),
         api_key=os.environ.get("LLM_API_KEY"),
         temperature=float(os.environ.get("LLM_TEMPERATURE", "1.0")),
-        max_tokens=16000,
+        max_tokens=8000,
     )
 
     transformer_model = SentenceTransformer(retrieval_model)

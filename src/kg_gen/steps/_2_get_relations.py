@@ -105,6 +105,7 @@ def _get_relations_litellm(
     api_key: Optional[str] = None,
     api_base: Optional[str] = None,
     temperature: float = 0.0,
+    max_tokens: Optional[int] = None,
 ) -> List[Tuple[str, str, str]]:
     prompt_template = _load_relations_prompt()
     entities_str = "\n".join(f"- {e}" for e in entities)
@@ -155,6 +156,8 @@ Here is the source text to analyze:
         kwargs["api_key"] = api_key
     if api_base:
         kwargs["api_base"] = api_base
+    if max_tokens:
+        kwargs["max_output_tokens"] = max_tokens
 
     response = litellm.responses(**kwargs)
     raw_json = response.output[-1].content[0].text
@@ -230,11 +233,14 @@ def get_relations(
     api_key: Optional[str] = None,
     api_base: Optional[str] = None,
     temperature: float = 0.0,
+    max_tokens: Optional[int] = None,
 ) -> List[Tuple[str, str, str]]:
     # Filter out entities containing backslashes
     entities = _filter_entities(entities)
+    print(f"[DEBUG] Getting relations for {len(entities)} entities...")
 
     if use_litellm_prompt and not is_conversation:
+        print("[DEBUG] Using litellm for relation extraction...")
         return _get_relations_litellm(
             input_data,
             entities,
@@ -242,8 +248,10 @@ def get_relations(
             api_key=api_key,
             api_base=api_base,
             temperature=temperature,
+            max_tokens=max_tokens,
         )
 
+    print("[DEBUG] Using DSPy for relation extraction...")
     class Relation(BaseModel):
         """Knowledge graph subject-predicate-object tuple."""
 
@@ -255,10 +263,13 @@ def get_relations(
 
     try:
         extract = dspy.Predict(ExtractRelations)
+        print("[DEBUG] Calling DSPy predict for relations...")
         result = extract(source_text=input_data, entities=entities)
+        print(f"[DEBUG] Got {len(result.relations)} relations")
         return [(r.subject, r.predicate, r.object) for r in result.relations]
 
     except Exception as _:
+        print("[DEBUG] Fallback extraction...")
         # print("get_relations: fallback extraction")
         Relation, ExtractRelations = fallback_extraction_sig(
             entities, is_conversation, context
