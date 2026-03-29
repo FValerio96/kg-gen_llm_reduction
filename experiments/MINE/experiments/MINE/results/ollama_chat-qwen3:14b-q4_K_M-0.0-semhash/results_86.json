@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Color plays a crucial role in branding and marketing strategies.",
+    "retrieved_context": "color psychology considers luxury brand. warm colors is associated with urgency. color psychology considers target audience. color psychology considers cultural associations. color psychology considers contextual associations. color psychology considers youth-oriented brand. color psychology considers sophisticated color scheme. color psychology considers muted color scheme. color psychology plays a role in marketing strategies. warm colors is associated with impulse purchases. color psychology helps with differentiation. color psychology plays a role in branding. color psychology creates brand identity.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Colors have the power to evoke emotions.",
+    "retrieved_context": "color psychology considers target audience. color psychology considers contextual associations. blue is associated with trust. iconic red is associated with Coca-Cola. cool colors is associated with trust. color psychology creates brand identity. color psychology considers luxury brand. warm colors is associated with urgency. cool colors is associated with reliability. blue is associated with reliability. color psychology considers sophisticated color scheme. color psychology considers youth-oriented brand. warm colors is associated with impulse purchases. color psychology helps with differentiation. color psychology plays a role in branding. color psychology considers cultural associations. blue is associated with calmness. color psychology considers muted color scheme. color psychology plays a role in marketing strategies.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Colors can convey messages.",
+    "retrieved_context": "color psychology considers target audience. color psychology plays a role in marketing strategies. color psychology considers contextual associations. blue is associated with trust. iconic red is associated with Coca-Cola. red is associated with passion. red is associated with excitement. cool colors is associated with trust. color psychology creates brand identity. color psychology considers luxury brand. warm colors is associated with urgency. cool colors is associated with reliability. blue is associated with reliability. color psychology considers sophisticated color scheme. color psychology considers youth-oriented brand. warm colors is associated with impulse purchases. color psychology helps with differentiation. color psychology plays a role in branding. color psychology considers cultural associations. blue is associated with calmness. color psychology considers muted color scheme. red is associated with energy.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Colors influence consumer behavior.",
+    "retrieved_context": "color psychology considers luxury brand. warm colors is associated with urgency. cool colors is associated with reliability. color psychology considers target audience. cool colors is associated with trust. color psychology considers cultural associations. color psychology considers contextual associations. blue is associated with trust. color psychology considers youth-oriented brand. blue is associated with reliability. color psychology considers sophisticated color scheme. blue is associated with calmness. color psychology considers muted color scheme. color psychology plays a role in marketing strategies. warm colors is associated with impulse purchases. color psychology helps with differentiation. color psychology plays a role in branding. color psychology creates brand identity.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Understanding color psychology helps create a strong brand identity.",
+    "retrieved_context": "color psychology considers luxury brand. warm colors is associated with urgency. color psychology considers target audience. color psychology considers cultural associations. color psychology considers contextual associations. color psychology considers youth-oriented brand. color psychology considers sophisticated color scheme. color psychology considers muted color scheme. color psychology plays a role in marketing strategies. warm colors is associated with impulse purchases. color psychology helps with differentiation. color psychology plays a role in branding. color psychology creates brand identity.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Different colors evoke specific emotions and associations.",
+    "retrieved_context": "color psychology considers target audience. color psychology considers contextual associations. blue is associated with trust. iconic red is associated with Coca-Cola. red is associated with passion. red is associated with excitement. cool colors is associated with trust. color psychology creates brand identity. color psychology considers luxury brand. warm colors is associated with urgency. cool colors is associated with reliability. red is associated with energy. blue is associated with reliability. color psychology considers sophisticated color scheme. color psychology considers youth-oriented brand. warm colors is associated with impulse purchases. color psychology helps with differentiation. color psychology plays a role in branding. color psychology considers cultural associations. blue is associated with calmness. color psychology considers muted color scheme. color psychology plays a role in marketing strategies.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Red is associated with passion, energy, and excitement.",
+    "retrieved_context": "color psychology considers target audience. color psychology considers contextual associations. blue is associated with trust. iconic red is associated with Coca-Cola. red is associated with passion. red is associated with excitement. cool colors is associated with trust. color psychology creates brand identity. warm colors is associated with urgency. color psychology considers luxury brand. cool colors is associated with reliability. red is associated with energy. blue is associated with reliability. color psychology considers sophisticated color scheme. color psychology considers youth-oriented brand. warm colors is associated with impulse purchases. color psychology helps with differentiation. color psychology plays a role in branding. color psychology considers cultural associations. blue is associated with calmness. color psychology considers muted color scheme. color psychology plays a role in marketing strategies.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Blue is associated with trust, reliability, and calmness.",
+    "retrieved_context": "color psychology considers luxury brand. color psychology plays a role in branding. warm colors is associated with urgency. cool colors is associated with reliability. color psychology considers target audience. color psychology considers cultural associations. blue is associated with trust. color psychology considers contextual associations. color psychology considers youth-oriented brand. blue is associated with reliability. color psychology considers sophisticated color scheme. blue is associated with calmness. color psychology considers muted color scheme. color psychology plays a role in marketing strategies. warm colors is associated with impulse purchases. color psychology helps with differentiation. cool colors is associated with trust. color psychology creates brand identity.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Colors affect how consumers perceive a brand's personality, quality, and value.",
+    "retrieved_context": "color psychology considers luxury brand. warm colors is associated with urgency. cool colors is associated with reliability. color psychology considers target audience. cool colors is associated with trust. color psychology considers cultural associations. color psychology considers contextual associations. blue is associated with trust. color psychology considers youth-oriented brand. blue is associated with reliability. color psychology considers sophisticated color scheme. blue is associated with calmness. color psychology considers muted color scheme. color psychology plays a role in marketing strategies. warm colors is associated with impulse purchases. color psychology helps with differentiation. color psychology plays a role in branding. color psychology creates brand identity.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Warm colors like red and orange create a sense of urgency.",
+    "retrieved_context": "color psychology considers target audience. bright yellow is associated with McDonald's. color psychology considers contextual associations. blue is associated with trust. iconic red is associated with Coca-Cola. red is associated with passion. red is associated with excitement. cool colors is associated with trust. color psychology creates brand identity. warm colors is associated with urgency. color psychology considers luxury brand. cool colors is associated with reliability. red is associated with energy. blue is associated with reliability. color psychology considers sophisticated color scheme. color psychology considers youth-oriented brand. warm colors is associated with impulse purchases. color psychology helps with differentiation. color psychology plays a role in branding. color psychology considers cultural associations. color psychology considers muted color scheme. color psychology plays a role in marketing strategies.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Cool colors like blue and green create a sense of trust.",
+    "retrieved_context": "color psychology considers target audience. bright yellow is associated with McDonald's. blue is associated with trust. color psychology considers contextual associations. cool colors is associated with trust. color psychology creates brand identity. warm colors is associated with urgency. color psychology considers luxury brand. cool colors is associated with reliability. blue is associated with reliability. color psychology considers sophisticated color scheme. color psychology considers youth-oriented brand. warm colors is associated with impulse purchases. color psychology helps with differentiation. color psychology plays a role in branding. color psychology considers cultural associations. blue is associated with calmness. color psychology considers muted color scheme. color psychology plays a role in marketing strategies.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Colors help differentiate a brand from competitors.",
+    "retrieved_context": "color psychology considers luxury brand. warm colors is associated with urgency. cool colors is associated with reliability. color psychology considers target audience. cool colors is associated with trust. color psychology considers cultural associations. color psychology considers contextual associations. blue is associated with trust. color psychology considers youth-oriented brand. blue is associated with reliability. color psychology considers sophisticated color scheme. blue is associated with calmness. color psychology considers muted color scheme. color psychology plays a role in marketing strategies. warm colors is associated with impulse purchases. color psychology helps with differentiation. color psychology plays a role in branding. color psychology creates brand identity.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Cultural associations of colors should be considered in branding.",
+    "retrieved_context": "color psychology considers luxury brand. color psychology considers target audience. color psychology considers cultural associations. color psychology considers contextual associations. color psychology considers youth-oriented brand. color psychology considers sophisticated color scheme. color psychology considers muted color scheme. color psychology plays a role in marketing strategies. color psychology helps with differentiation. color psychology plays a role in branding. color psychology creates brand identity.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Context influences the meaning and effects of colors in branding.",
+    "retrieved_context": "color psychology considers luxury brand. cool colors is associated with reliability. color psychology considers target audience. cool colors is associated with trust. color psychology considers cultural associations. color psychology considers contextual associations. blue is associated with trust. color psychology considers youth-oriented brand. blue is associated with reliability. color psychology considers sophisticated color scheme. blue is associated with calmness. color psychology considers muted color scheme. color psychology plays a role in marketing strategies. color psychology helps with differentiation. color psychology plays a role in branding. color psychology creates brand identity.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Youth-oriented brands may use bright and bold colors.",
+    "retrieved_context": "color psychology considers luxury brand. warm colors is associated with urgency. color psychology considers target audience. color psychology considers cultural associations. color psychology considers contextual associations. color psychology considers youth-oriented brand. color psychology considers sophisticated color scheme. color psychology considers muted color scheme. color psychology plays a role in marketing strategies. warm colors is associated with impulse purchases. color psychology helps with differentiation. color psychology plays a role in branding. color psychology creates brand identity.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "80.00%"
+  }
+]

@@ -1,0 +1,244 @@
+{
+  "entities": [
+    "republics",
+    "tribal system",
+    "ruling family",
+    "stability",
+    "inequality",
+    "democratic values",
+    "modern democratic systems",
+    "John Locke",
+    "liberty",
+    "concentration of power",
+    "polarization",
+    "rule of law",
+    "innovation",
+    "government institutions",
+    "sustainable",
+    "17th and 18th centuries",
+    "decision-making",
+    "constitutional monarchies",
+    "monarchies",
+    "just and prosperous future",
+    "human rights",
+    "Montesquieu",
+    "adaptation",
+    "abuse",
+    "leadership",
+    "vigilance",
+    "20th century",
+    "free and fair elections",
+    "Enlightenment era",
+    "Cold War",
+    "corruption",
+    "order",
+    "peaceful coexistence",
+    "governance",
+    "small groups",
+    "self-determination",
+    "effective and just governance",
+    "republican forms of government",
+    "shared customs",
+    "wisdom",
+    "institutions",
+    "Political systems",
+    "decentralized",
+    "World War II",
+    "social contract",
+    "movements for democracy",
+    "democratic governments",
+    "reform",
+    "human history",
+    "scalable",
+    "equality",
+    "constitution",
+    "fascism",
+    "leader",
+    "modern democracies",
+    "centralized authority",
+    "societies",
+    "struggle for freedom",
+    "fraternity",
+    "power vested in the people",
+    "parliament",
+    "French Revolution of 1789",
+    "political participation",
+    "separation of powers",
+    "homogenous groups",
+    "communism",
+    "single party",
+    "totalitarian regimes",
+    "individual freedoms",
+    "single ruler",
+    "kinship",
+    "democracy",
+    "strength",
+    "watershed moment",
+    "checks and balances",
+    "justice",
+    "abuse of power",
+    "unchecked state power"
+  ],
+  "relations": [
+    [
+      "totalitarian regimes",
+      "suppressed",
+      "individual freedoms"
+    ],
+    [
+      "centralized authority",
+      "maintained",
+      "order"
+    ],
+    [
+      "French Revolution of 1789",
+      "led to establishment of",
+      "republics"
+    ],
+    [
+      "totalitarian regimes",
+      "included",
+      "communism"
+    ],
+    [
+      "French Revolution of 1789",
+      "inspired",
+      "self-determination"
+    ],
+    [
+      "Enlightenment era",
+      "marked",
+      "turning point"
+    ],
+    [
+      "Montesquieu",
+      "proposed",
+      "separation of powers"
+    ],
+    [
+      "democracy",
+      "is founded on",
+      "human rights"
+    ],
+    [
+      "leadership",
+      "was based on",
+      "wisdom"
+    ],
+    [
+      "democracy",
+      "has challenges including",
+      "inequality"
+    ],
+    [
+      "monarchies",
+      "provided",
+      "centralized authority"
+    ],
+    [
+      "totalitarian regimes",
+      "suppressed",
+      "human rights"
+    ],
+    [
+      "totalitarian regimes",
+      "centralized power",
+      "leader"
+    ],
+    [
+      "leadership",
+      "was based on",
+      "strength"
+    ],
+    [
+      "Political systems",
+      "evolved",
+      "human history"
+    ],
+    [
+      "French Revolution of 1789",
+      "inspired",
+      "movements for democracy"
+    ],
+    [
+      "John Locke",
+      "proposed",
+      "social contract"
+    ],
+    [
+      "French Revolution of 1789",
+      "led to establishment of",
+      "democratic governments"
+    ],
+    [
+      "totalitarian regimes",
+      "included",
+      "fascism"
+    ],
+    [
+      "democracy",
+      "is founded on",
+      "rule of law"
+    ],
+    [
+      "centralized authority",
+      "maintained",
+      "stability"
+    ],
+    [
+      "democracy",
+      "has challenges including",
+      "polarization"
+    ],
+    [
+      "democracy",
+      "has challenges including",
+      "corruption"
+    ],
+    [
+      "monarchies",
+      "evolved to include",
+      "checks and balances"
+    ],
+    [
+      "democracy",
+      "is founded on",
+      "separation of powers"
+    ],
+    [
+      "monarchies",
+      "evolved to include",
+      "constitutional monarchies"
+    ],
+    [
+      "totalitarian regimes",
+      "centralized power",
+      "single party"
+    ],
+    [
+      "evolution of political systems",
+      "reflects",
+      "ongoing quest for effective and just governance"
+    ]
+  ],
+  "edges": [
+    "reflects",
+    "evolved",
+    "has challenges including",
+    "provided",
+    "included",
+    "is founded on",
+    "suppressed",
+    "centralized power",
+    "marked",
+    "led to establishment of",
+    "maintained",
+    "was based on",
+    "proposed",
+    "inspired",
+    "evolved to include"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

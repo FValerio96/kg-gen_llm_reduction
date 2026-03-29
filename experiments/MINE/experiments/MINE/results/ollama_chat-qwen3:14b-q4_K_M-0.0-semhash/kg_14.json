@@ -1,0 +1,243 @@
+{
+  "entities": [
+    "amulets",
+    "pyramids at Giza",
+    "common people",
+    "priests",
+    "soul",
+    "tools",
+    "family",
+    "deceased's family",
+    "afterlife",
+    "deceased",
+    "Ancient Egypt",
+    "linen bandages",
+    "personal belongings",
+    "religious texts",
+    "professional mourners",
+    "salt",
+    "mummification",
+    "embalmers",
+    "realm of the gods",
+    "clothing",
+    "internal organs",
+    "pharaohs",
+    "food",
+    "burial practices",
+    "papyrus scrolls",
+    "Book of the Dead",
+    "important individuals",
+    "elaborate tombs",
+    "jewelry"
+  ],
+  "relations": [
+    [
+      "deceased",
+      "were accompanied by",
+      "religious texts"
+    ],
+    [
+      "Ancient Egypt",
+      "is known for",
+      "burial practices"
+    ],
+    [
+      "elaborate tombs",
+      "contain",
+      "jewelry"
+    ],
+    [
+      "pyramids at Giza",
+      "were built to house",
+      "pharaohs"
+    ],
+    [
+      "elaborate tombs",
+      "were constructed for",
+      "pharaohs"
+    ],
+    [
+      "burial practices",
+      "include",
+      "construction of elaborate tombs"
+    ],
+    [
+      "mummification",
+      "involved drying with",
+      "salt"
+    ],
+    [
+      "Book of the Dead",
+      "was intended to help",
+      "deceased navigate the afterlife"
+    ],
+    [
+      "afterlife",
+      "is the realm of",
+      "gods"
+    ],
+    [
+      "religious texts",
+      "were included in",
+      "burial chamber"
+    ],
+    [
+      "process of burial",
+      "required",
+      "embalmers"
+    ],
+    [
+      "Book of the Dead",
+      "was inscribed on",
+      "papyrus scrolls"
+    ],
+    [
+      "amulets",
+      "were included in",
+      "burial chamber"
+    ],
+    [
+      "mummification",
+      "was performed to ensure preservation for",
+      "afterlife"
+    ],
+    [
+      "construction of elaborate tombs",
+      "include",
+      "pyramids at Giza"
+    ],
+    [
+      "mummification",
+      "involved preserving",
+      "body"
+    ],
+    [
+      "Book of the Dead",
+      "is a collection of",
+      "spells and prayers"
+    ],
+    [
+      "process of burial",
+      "required",
+      "professional mourners"
+    ],
+    [
+      "soul",
+      "would need to be reunited with",
+      "body"
+    ],
+    [
+      "deceased's family",
+      "hired",
+      "professional mourners"
+    ],
+    [
+      "burial practices",
+      "ensure safe passage into",
+      "afterlife"
+    ],
+    [
+      "pyramids at Giza",
+      "were built to house",
+      "important individuals"
+    ],
+    [
+      "elaborate tombs",
+      "were constructed for",
+      "important individuals"
+    ],
+    [
+      "elaborate tombs",
+      "contain",
+      "personal belongings"
+    ],
+    [
+      "elaborate tombs",
+      "contain",
+      "food"
+    ],
+    [
+      "mummification",
+      "involved removing",
+      "internal organs"
+    ],
+    [
+      "deceased",
+      "were accompanied by",
+      "amulets"
+    ],
+    [
+      "mummification",
+      "involved wrapping in",
+      "linen bandages"
+    ],
+    [
+      "Book of the Dead",
+      "was intended to help",
+      "deceased reach the realm of the gods"
+    ],
+    [
+      "Ancient Egypt",
+      "believed in the existence of",
+      "soul"
+    ],
+    [
+      "common people",
+      "were buried with",
+      "personal belongings"
+    ],
+    [
+      "common people",
+      "were buried with",
+      "food"
+    ],
+    [
+      "process of burial",
+      "required",
+      "priests"
+    ],
+    [
+      "common people",
+      "were buried with",
+      "tools"
+    ],
+    [
+      "elaborate tombs",
+      "contain",
+      "clothing"
+    ],
+    [
+      "burial practices",
+      "were an essential part of",
+      "Ancient Egypt"
+    ]
+  ],
+  "edges": [
+    "were buried with",
+    "were built to house",
+    "is the realm of",
+    "was performed to ensure preservation for",
+    "hired",
+    "were constructed for",
+    "was intended to help",
+    "required",
+    "ensure safe passage into",
+    "contain",
+    "would need to be reunited with",
+    "include",
+    "involved drying with",
+    "were included in",
+    "involved removing",
+    "involved wrapping in",
+    "believed in the existence of",
+    "involved preserving",
+    "were an essential part of",
+    "was inscribed on",
+    "were accompanied by",
+    "is a collection of",
+    "is known for"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

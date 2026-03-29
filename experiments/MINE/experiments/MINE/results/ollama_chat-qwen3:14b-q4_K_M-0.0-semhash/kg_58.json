@@ -1,0 +1,401 @@
+{
+  "entities": [
+    "shots",
+    "non-linear editing",
+    "sound effects",
+    "coherent sequence",
+    "pacing",
+    "temporal structure",
+    "rough cut",
+    "emotional level",
+    "cross-cutting",
+    "director's vision",
+    "film editing",
+    "flash-forwards",
+    "tension",
+    "emotional impact",
+    "magic of filmmaking",
+    "shot-reverse-shot sequences",
+    "montages",
+    "suspense",
+    "film editor",
+    "psychological depth",
+    "imagination",
+    "script",
+    "emotions",
+    "eyeline matches",
+    "compelling and immersive cinematic experience",
+    "cinematic experience",
+    "visual effects",
+    "disorientation",
+    "jump cuts",
+    "raw footage",
+    "impact of a scene",
+    "timing",
+    "dialogue",
+    "music",
+    "filmmaking process",
+    "visual juxtaposition",
+    "chronological order",
+    "final film",
+    "audience",
+    "parallel editing",
+    "continuity editing",
+    "technical skill",
+    "mystery",
+    "storytelling principles",
+    "creative editing techniques",
+    "editing",
+    "sound design",
+    "invisible art",
+    "audio and visual cues",
+    "match cuts",
+    "visual coherence",
+    "manipulation of time and space",
+    "unnecessary footage",
+    "mood",
+    "narratives",
+    "atmosphere",
+    "complex ideas",
+    "cohesive and engaging narrative",
+    "rhythm",
+    "storytelling",
+    "spatial and temporal coherence",
+    "possibility",
+    "flashbacks",
+    "story",
+    "pace"
+  ],
+  "relations": [
+    [
+      "film editor",
+      "understands",
+      "storytelling principles"
+    ],
+    [
+      "film editing",
+      "requires",
+      "creativity"
+    ],
+    [
+      "film editor",
+      "shapes",
+      "narratives"
+    ],
+    [
+      "film editor",
+      "manipulates",
+      "pace"
+    ],
+    [
+      "continuity editing",
+      "uses",
+      "eyeline matches"
+    ],
+    [
+      "film editing",
+      "elevates",
+      "collection of shots to compelling and immersive cinematic experience"
+    ],
+    [
+      "film editor",
+      "arranges",
+      "shots"
+    ],
+    [
+      "non-linear editing",
+      "manipulates",
+      "temporal structure"
+    ],
+    [
+      "film editor",
+      "manipulates",
+      "shots"
+    ],
+    [
+      "manipulation of time and space",
+      "uses",
+      "flashbacks"
+    ],
+    [
+      "creative editing techniques",
+      "includes",
+      "jump cuts"
+    ],
+    [
+      "cinematic experience",
+      "reaches",
+      "emotional level"
+    ],
+    [
+      "editing",
+      "trims",
+      "unnecessary footage"
+    ],
+    [
+      "film editing",
+      "is part of",
+      "filmmaking process"
+    ],
+    [
+      "sound editing",
+      "synchronizes",
+      "audio and visual cues"
+    ],
+    [
+      "continuity editing",
+      "maintains",
+      "spatial and temporal coherence"
+    ],
+    [
+      "sound design",
+      "enhances",
+      "emotional impact"
+    ],
+    [
+      "film editor",
+      "manipulates",
+      "timing"
+    ],
+    [
+      "cinematic experience",
+      "includes",
+      "imagination"
+    ],
+    [
+      "creative editing techniques",
+      "builds",
+      "tension"
+    ],
+    [
+      "film editor",
+      "shapes",
+      "story"
+    ],
+    [
+      "coherent sequence",
+      "is part of",
+      "final film"
+    ],
+    [
+      "editing",
+      "adds",
+      "sound effects"
+    ],
+    [
+      "shot-reverse-shot sequences",
+      "creates",
+      "visual coherence"
+    ],
+    [
+      "film editing",
+      "is referred to as",
+      "invisible art"
+    ],
+    [
+      "montages",
+      "is part of",
+      "creative editing techniques"
+    ],
+    [
+      "cinematic experience",
+      "includes",
+      "possibility"
+    ],
+    [
+      "film editor",
+      "selects and arranges",
+      "shots"
+    ],
+    [
+      "sound editing",
+      "requires synchronization with",
+      "visual elements"
+    ],
+    [
+      "film editing",
+      "creates",
+      "cohesive and engaging narrative"
+    ],
+    [
+      "sound design",
+      "uses",
+      "music"
+    ],
+    [
+      "continuity editing",
+      "uses",
+      "shot-reverse-shot sequences"
+    ],
+    [
+      "creative editing techniques",
+      "creates",
+      "suspense"
+    ],
+    [
+      "creative editing techniques",
+      "includes",
+      "montages"
+    ],
+    [
+      "manipulation of time and space",
+      "uses",
+      "non-linear editing"
+    ],
+    [
+      "editing",
+      "achieves",
+      "magic of filmmaking"
+    ],
+    [
+      "continuity editing",
+      "enhances",
+      "storytelling"
+    ],
+    [
+      "manipulation of time and space",
+      "uses",
+      "flash-forwards"
+    ],
+    [
+      "creative editing techniques",
+      "includes",
+      "cross-cutting"
+    ],
+    [
+      "sound design",
+      "is aspect of",
+      "film editing"
+    ],
+    [
+      "film editing",
+      "requires",
+      "deep understanding of storytelling principles"
+    ],
+    [
+      "editing",
+      "is where",
+      "magic of filmmaking"
+    ],
+    [
+      "raw footage",
+      "is assembled into",
+      "rough cut"
+    ],
+    [
+      "parallel editing",
+      "is part of",
+      "creative editing techniques"
+    ],
+    [
+      "film editing",
+      "achieves",
+      "cinematic experience"
+    ],
+    [
+      "sound design",
+      "uses",
+      "sound effects"
+    ],
+    [
+      "continuity editing",
+      "uses",
+      "match cuts"
+    ],
+    [
+      "editing",
+      "adds",
+      "visual effects"
+    ],
+    [
+      "rough cut",
+      "serves as foundation for",
+      "final film"
+    ],
+    [
+      "film editing",
+      "is",
+      "complex and multifaceted process"
+    ],
+    [
+      "creative editing techniques",
+      "includes",
+      "parallel editing"
+    ],
+    [
+      "film editor",
+      "manipulates",
+      "rhythm"
+    ],
+    [
+      "editing",
+      "refines",
+      "pacing"
+    ],
+    [
+      "sound design",
+      "uses",
+      "dialogue"
+    ],
+    [
+      "sound design",
+      "enhances",
+      "emotional impact of a scene"
+    ],
+    [
+      "film editor",
+      "selects",
+      "shots"
+    ],
+    [
+      "rough cut",
+      "is assembly of",
+      "raw footage"
+    ],
+    [
+      "film editing",
+      "requires",
+      "technical skill"
+    ],
+    [
+      "creative editing techniques",
+      "conveys",
+      "complex ideas"
+    ]
+  ],
+  "edges": [
+    "synchronizes",
+    "elevates",
+    "adds",
+    "builds",
+    "selects and arranges",
+    "conveys",
+    "includes",
+    "requires",
+    "achieves",
+    "is assembly of",
+    "trims",
+    "is",
+    "selects",
+    "manipulates",
+    "serves as foundation for",
+    "is aspect of",
+    "arranges",
+    "is part of",
+    "requires synchronization with",
+    "enhances",
+    "is where",
+    "is assembled into",
+    "understands",
+    "refines",
+    "is referred to as",
+    "uses",
+    "maintains",
+    "reaches",
+    "creates",
+    "shapes"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Typography is the art of arranging type to make written language readable and appealing.",
+    "retrieved_context": "typography plays role in branding. digital devices led to increased importance of typography. typography plays role in marketing. Johannes Gutenberg invented printing press. platforms led to increased importance of typography. Typography originated in ancient civilizations. digital technology revolutionized typography. Industrial Revolution brought new printing technologies. Egyptians used hieroglyphics. typography plays role in communication.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Typography has a rich and fascinating history that dates back centuries.",
+    "retrieved_context": "typography plays role in branding. digital devices led to increased importance of typography. typography plays role in marketing. Johannes Gutenberg invented printing press. platforms led to increased importance of typography. Typography originated in ancient civilizations. digital technology revolutionized typography. Industrial Revolution brought new printing technologies. Egyptians used hieroglyphics. typography plays role in communication.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Typography played a crucial role in shaping the way we communicate and consume information.",
+    "retrieved_context": "typography plays role in branding. digital devices led to increased importance of typography. typography plays role in marketing. platforms led to increased importance of typography. Typography originated in ancient civilizations. digital technology revolutionized typography. Industrial Revolution brought new printing technologies. Egyptians used hieroglyphics. typography plays role in communication.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The origins of typography can be traced back to ancient civilizations like the Egyptians.",
+    "retrieved_context": "typography plays role in branding. digital devices led to increased importance of typography. typography plays role in marketing. Johannes Gutenberg invented printing press. platforms led to increased importance of typography. Typography originated in ancient civilizations. digital technology revolutionized typography. Industrial Revolution brought new printing technologies. Egyptians used hieroglyphics. typography plays role in communication.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The Egyptians used hieroglyphics for written communication.",
+    "retrieved_context": "typography plays role in branding. digital devices led to increased importance of typography. typography plays role in marketing. Johannes Gutenberg invented printing press. platforms led to increased importance of typography. Typography originated in ancient civilizations. digital technology revolutionized typography. Industrial Revolution brought new printing technologies. Egyptians used hieroglyphics. typography plays role in communication.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The development of writing systems led to the creation of various scripts and typefaces.",
+    "retrieved_context": "typography plays role in branding. digital devices led to increased importance of typography. typography plays role in marketing. Johannes Gutenberg invented printing press. platforms led to increased importance of typography. Typography originated in ancient civilizations. digital technology revolutionized typography. Industrial Revolution brought new printing technologies. Egyptians used hieroglyphics. typography plays role in communication.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Johannes Gutenberg invented the printing press in the 15th century.",
+    "retrieved_context": "typography plays role in branding. digital devices led to increased importance of typography. Johannes Gutenberg invented printing press. typography plays role in marketing. platforms led to increased importance of typography. Typography originated in ancient civilizations. digital technology revolutionized typography. Industrial Revolution brought new printing technologies. typography plays role in communication.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The printing press allowed for the mass production of books and printed materials.",
+    "retrieved_context": "typography plays role in branding. digital devices led to increased importance of typography. Johannes Gutenberg invented printing press. typography plays role in marketing. platforms led to increased importance of typography. Typography originated in ancient civilizations. digital technology revolutionized typography. Industrial Revolution brought new printing technologies. typography plays role in communication.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The printing press made information more accessible to a wider audience.",
+    "retrieved_context": "typography plays role in branding. digital devices led to increased importance of typography. Johannes Gutenberg invented printing press. typography plays role in marketing. platforms led to increased importance of typography. Typography originated in ancient civilizations. digital technology revolutionized typography. Industrial Revolution brought new printing technologies. typography plays role in communication.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Designers began to experiment with different fonts, sizes, and layouts for printed materials.",
+    "retrieved_context": "typography plays role in branding. digital devices led to increased importance of typography. typography plays role in marketing. Johannes Gutenberg invented printing press. platforms led to increased importance of typography. Typography originated in ancient civilizations. digital technology revolutionized typography. Industrial Revolution brought new printing technologies. Egyptians used hieroglyphics. typography plays role in communication.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Claude Garamond and Giambattista Bodoni created iconic typefaces during the Renaissance period.",
+    "retrieved_context": "typography plays role in branding. digital devices led to increased importance of typography. typography plays role in marketing. Johannes Gutenberg invented printing press. platforms led to increased importance of typography. Typography originated in ancient civilizations. digital technology revolutionized typography. Egyptians used hieroglyphics. typography plays role in communication.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Typography evolved with an emphasis on aesthetics, readability, and functionality.",
+    "retrieved_context": "typography plays role in branding. digital devices led to increased importance of typography. typography plays role in marketing. Johannes Gutenberg invented printing press. platforms led to increased importance of typography. Typography originated in ancient civilizations. digital technology revolutionized typography. Industrial Revolution brought new printing technologies. Egyptians used hieroglyphics. typography plays role in communication.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The Industrial Revolution brought advancements in typography and new printing technologies.",
+    "retrieved_context": "typography plays role in branding. digital devices led to increased importance of typography. typography plays role in marketing. Johannes Gutenberg invented printing press. platforms led to increased importance of typography. Typography originated in ancient civilizations. digital technology revolutionized typography. Industrial Revolution brought new printing technologies. typography plays role in communication.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Designers explored new ways of using type to convey messages and evoke emotions.",
+    "retrieved_context": "typography plays role in branding. digital devices led to increased importance of typography. typography plays role in marketing. platforms led to increased importance of typography. Typography originated in ancient civilizations. digital technology revolutionized typography. Industrial Revolution brought new printing technologies. typography plays role in communication.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Typography plays a crucial role in branding, marketing, and communication today.",
+    "retrieved_context": "typography plays role in branding. digital devices led to increased importance of typography. typography plays role in marketing. Johannes Gutenberg invented printing press. platforms led to increased importance of typography. Typography originated in ancient civilizations. digital technology revolutionized typography. Industrial Revolution brought new printing technologies. Egyptians used hieroglyphics. typography plays role in communication.",
+    "evaluation": 1
+  },
+  {
+    "accuracy": "20.00%"
+  }
+]

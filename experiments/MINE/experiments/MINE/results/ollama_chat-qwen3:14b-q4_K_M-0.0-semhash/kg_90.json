@@ -1,0 +1,213 @@
+{
+  "entities": [
+    "clones",
+    "affront to the divine",
+    "human cloning",
+    "medical implications",
+    "exploitation",
+    "medical progress",
+    "resurrecting deceased individuals",
+    "proponents",
+    "respect",
+    "integrity",
+    "ethical questions",
+    "inherent uniqueness",
+    "moral obligations",
+    "emotions",
+    "compassion",
+    "strict regulations",
+    "abuse",
+    "experiences",
+    "unethical experiments",
+    "nature of human identity",
+    "organ harvesting",
+    "violation of natural order",
+    "personal identity",
+    "armies of genetically identical soldiers",
+    "manipulating genetic material",
+    "identical twins",
+    "regenerative therapies",
+    "critics",
+    "scientific discovery",
+    "stem cells",
+    "organs for transplantation",
+    "individuality",
+    "genetic diseases",
+    "targeted treatments",
+    "identity",
+    "unique identity",
+    "original person",
+    "oversight",
+    "hubristic endeavor",
+    "religious traditions",
+    "moral questions",
+    "genetic replica",
+    "sanctity of life",
+    "designer babies",
+    "ethical considerations",
+    "thoughts",
+    "dignity of individuals"
+  ],
+  "relations": [
+    [
+      "critics",
+      "argue that cloning undermines",
+      "dignity of individuals"
+    ],
+    [
+      "cloning technology",
+      "could develop",
+      "targeted treatments"
+    ],
+    [
+      "human cloning",
+      "could be misused for",
+      "organ harvesting"
+    ],
+    [
+      "human cloning",
+      "could be misused for",
+      "designer babies"
+    ],
+    [
+      "human cloning",
+      "could be used for",
+      "resurrecting deceased individuals"
+    ],
+    [
+      "ethical considerations",
+      "include",
+      "identity"
+    ],
+    [
+      "identical twins",
+      "share",
+      "same genetic makeup"
+    ],
+    [
+      "cloning technology",
+      "could be used to produce",
+      "organs for transplantation"
+    ],
+    [
+      "human cloning",
+      "raises",
+      "ethical questions"
+    ],
+    [
+      "human cloning",
+      "involves",
+      "genetic replica"
+    ],
+    [
+      "religious traditions",
+      "view cloning as",
+      "affront to the divine"
+    ],
+    [
+      "cloning technology",
+      "could be used to create",
+      "stem cells"
+    ],
+    [
+      "ethical considerations",
+      "require",
+      "integrity"
+    ],
+    [
+      "ethical considerations",
+      "require",
+      "respect"
+    ],
+    [
+      "ethical considerations",
+      "require",
+      "compassion"
+    ],
+    [
+      "human cloning",
+      "raises",
+      "moral questions"
+    ],
+    [
+      "cloning technology",
+      "could be used to study",
+      "genetic diseases"
+    ],
+    [
+      "religious traditions",
+      "view cloning as",
+      "violation of natural order"
+    ],
+    [
+      "clone",
+      "copy of",
+      "original person"
+    ],
+    [
+      "proponents",
+      "contend that clones have",
+      "emotions"
+    ],
+    [
+      "proponents",
+      "contend that clones have",
+      "experiences"
+    ],
+    [
+      "proponents",
+      "contend that clones have",
+      "thoughts"
+    ],
+    [
+      "human cloning",
+      "could be misused for",
+      "unethical experiments"
+    ],
+    [
+      "ethical considerations",
+      "include",
+      "sanctity of life"
+    ],
+    [
+      "human cloning",
+      "could be used for",
+      "creating armies of genetically identical soldiers"
+    ],
+    [
+      "ethical considerations",
+      "include",
+      "exploitation"
+    ],
+    [
+      "critics",
+      "argue that cloning undermines",
+      "inherent uniqueness"
+    ],
+    [
+      "human cloning",
+      "raises",
+      "religious traditions"
+    ]
+  ],
+  "edges": [
+    "argue that cloning undermines",
+    "could be used for",
+    "share",
+    "could be used to study",
+    "copy of",
+    "could be misused for",
+    "could be used to produce",
+    "involves",
+    "require",
+    "raises",
+    "view cloning as",
+    "include",
+    "could develop",
+    "could be used to create",
+    "contend that clones have"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

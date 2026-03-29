@@ -1,0 +1,267 @@
+{
+  "entities": [
+    "cities",
+    "manufacturing plants",
+    "internet",
+    "indoor temperatures",
+    "telecommunications",
+    "electronic devices",
+    "electrical engineering",
+    "electric cars",
+    "public health",
+    "mass production",
+    "crime rates",
+    "production efficiency",
+    "refrigerators",
+    "society",
+    "Electricity",
+    "computing",
+    "transportation",
+    "well-being",
+    "electric heating",
+    "cooling systems",
+    "modern world",
+    "trains",
+    "safety",
+    "technology",
+    "global trade",
+    "healthcare",
+    "washing machines",
+    "computers",
+    "economic development",
+    "equipment",
+    "greenhouse gas emissions",
+    "human history",
+    "medical technology",
+    "heatstroke",
+    "factories",
+    "economy",
+    "sustainable energy sources",
+    "machinery",
+    "telephone",
+    "jobs",
+    "electric lighting",
+    "new industries",
+    "hypothermia",
+    "output",
+    "communication",
+    "stoves",
+    "telegraph"
+  ],
+  "relations": [
+    [
+      "Mass production",
+      "led to creation of",
+      "new industries"
+    ],
+    [
+      "Healthcare",
+      "improved",
+      "well-being"
+    ],
+    [
+      "Electricity",
+      "improved",
+      "safety"
+    ],
+    [
+      "Electrical engineering",
+      "paved way for",
+      "transportation"
+    ],
+    [
+      "Electricity",
+      "modernizes",
+      "society"
+    ],
+    [
+      "Telegraph",
+      "revolutionized",
+      "communication"
+    ],
+    [
+      "Electric heating and cooling systems",
+      "regulate",
+      "indoor temperatures"
+    ],
+    [
+      "Electric lighting",
+      "reduced",
+      "crime rates"
+    ],
+    [
+      "Electricity",
+      "has impact on",
+      "society"
+    ],
+    [
+      "New industries",
+      "generated",
+      "jobs"
+    ],
+    [
+      "Electric cars",
+      "shifted towards",
+      "sustainable energy sources"
+    ],
+    [
+      "Electric cars",
+      "reduced",
+      "greenhouse gas emissions"
+    ],
+    [
+      "Telephone",
+      "revolutionized",
+      "communication"
+    ],
+    [
+      "Electrical engineering",
+      "paved way for",
+      "telecommunications"
+    ],
+    [
+      "Trains",
+      "shifted towards",
+      "sustainable energy sources"
+    ],
+    [
+      "Electricity",
+      "led to development of",
+      "refrigerators"
+    ],
+    [
+      "Electricity",
+      "has impact on",
+      "technology"
+    ],
+    [
+      "Trains",
+      "reduced",
+      "greenhouse gas emissions"
+    ],
+    [
+      "Electricity",
+      "is a significant discovery in",
+      "human history"
+    ],
+    [
+      "Electricity",
+      "improved",
+      "public health"
+    ],
+    [
+      "Manufacturing plants",
+      "rely on",
+      "electricity"
+    ],
+    [
+      "Electricity",
+      "has impact on",
+      "economy"
+    ],
+    [
+      "Computers",
+      "transformed",
+      "modern world"
+    ],
+    [
+      "Electricity",
+      "led to development of",
+      "stoves"
+    ],
+    [
+      "Electrical engineering",
+      "paved way for",
+      "computing"
+    ],
+    [
+      "Electricity",
+      "enabled advancements in",
+      "medical technology"
+    ],
+    [
+      "Medical technology",
+      "led to breakthroughs in",
+      "healthcare"
+    ],
+    [
+      "Electricity",
+      "led to development of",
+      "washing machines"
+    ],
+    [
+      "Electricity",
+      "revolutionized",
+      "modern world"
+    ],
+    [
+      "Electricity",
+      "powers",
+      "equipment"
+    ],
+    [
+      "Electricity",
+      "facilitated",
+      "communication"
+    ],
+    [
+      "Electricity",
+      "increased",
+      "output"
+    ],
+    [
+      "Electronic devices",
+      "transformed",
+      "modern world"
+    ],
+    [
+      "Electricity",
+      "facilitated",
+      "global trade"
+    ],
+    [
+      "Electricity",
+      "increased",
+      "production efficiency"
+    ],
+    [
+      "Internet",
+      "revolutionized",
+      "communication"
+    ],
+    [
+      "Factories",
+      "rely on",
+      "electricity"
+    ],
+    [
+      "Electricity",
+      "powers",
+      "machinery"
+    ]
+  ],
+  "edges": [
+    "increased",
+    "paved way for",
+    "shifted towards",
+    "led to development of",
+    "regulate",
+    "revolutionized",
+    "rely on",
+    "enabled advancements in",
+    "improved",
+    "modernizes",
+    "led to creation of",
+    "facilitated",
+    "is a significant discovery in",
+    "led to breakthroughs in",
+    "transformed",
+    "powers",
+    "has impact on",
+    "reduced",
+    "generated"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "The wheel was invented around 3500 BC in Mesopotamia.",
+    "retrieved_context": "light bulb invented in Thomas Edison. ENIAC is the first electronic digital computer computer. printing press invented in Johannes Gutenberg. steam engine developed by Thomas Newcomen. telephone invented in Alexander Graham Bell. steam engine developed by James Watt. wheel invented in Mesopotamia.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The wheel revolutionized transportation and enabled the development of wheeled vehicles.",
+    "retrieved_context": "light bulb invented in Thomas Edison. ENIAC is the first electronic digital computer computer. steam engine developed by Thomas Newcomen. internet developed by Tim Berners-Lee. telephone invented in Alexander Graham Bell. steam engine developed by James Watt. wheel invented in Mesopotamia.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The printing press was invented by Johannes Gutenberg in the 15th century.",
+    "retrieved_context": "light bulb invented in Thomas Edison. ENIAC is the first electronic digital computer computer. printing press invented in Johannes Gutenberg. steam engine developed by Thomas Newcomen. telephone invented in Alexander Graham Bell. steam engine developed by James Watt. wheel invented in Mesopotamia.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The printing press revolutionized the dissemination of information.",
+    "retrieved_context": "light bulb invented in Thomas Edison. ENIAC is the first electronic digital computer computer. printing press invented in Johannes Gutenberg. internet developed by Tim Berners-Lee. telephone invented in Alexander Graham Bell.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The steam engine was invented in the 18th century.",
+    "retrieved_context": "light bulb invented in Thomas Edison. printing press invented in Johannes Gutenberg. steam engine developed by Thomas Newcomen. telephone invented in Alexander Graham Bell. steam engine developed by James Watt. wheel invented in Mesopotamia.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The steam engine powered machinery and revolutionized manufacturing processes.",
+    "retrieved_context": "light bulb invented in Thomas Edison. ENIAC is the first electronic digital computer computer. printing press invented in Johannes Gutenberg. steam engine developed by Thomas Newcomen. steam engine developed by James Watt. wheel invented in Mesopotamia.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The telephone was invented by Alexander Graham Bell in the 19th century.",
+    "retrieved_context": "light bulb invented in Thomas Edison. printing press invented in Johannes Gutenberg. steam engine developed by Thomas Newcomen. internet developed by Tim Berners-Lee. telephone invented in Alexander Graham Bell. steam engine developed by James Watt.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The telephone transformed communication over long distances.",
+    "retrieved_context": "light bulb invented in Thomas Edison. ENIAC is the first electronic digital computer computer. printing press invented in Johannes Gutenberg. internet developed by Tim Berners-Lee. steam engine developed by Thomas Newcomen. telephone invented in Alexander Graham Bell. steam engine developed by James Watt. wheel invented in Mesopotamia.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The light bulb was invented by Thomas Edison in the late 19th century.",
+    "retrieved_context": "light bulb invented in Thomas Edison. ENIAC is the first electronic digital computer computer. printing press invented in Johannes Gutenberg. steam engine developed by Thomas Newcomen. telephone invented in Alexander Graham Bell. steam engine developed by James Watt. wheel invented in Mesopotamia.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The light bulb replaced gas lamps and candles as the primary source of lighting.",
+    "retrieved_context": "light bulb invented in Thomas Edison. ENIAC is the first electronic digital computer computer. steam engine developed by Thomas Newcomen. internet developed by Tim Berners-Lee. telephone invented in Alexander Graham Bell. steam engine developed by James Watt. wheel invented in Mesopotamia.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The computer was invented in the 20th century.",
+    "retrieved_context": "light bulb invented in Thomas Edison. ENIAC is the first electronic digital computer computer. printing press invented in Johannes Gutenberg. internet developed by Tim Berners-Lee. telephone invented in Alexander Graham Bell. wheel invented in Mesopotamia.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The computer ushered in the digital age and revolutionized various aspects of life.",
+    "retrieved_context": "light bulb invented in Thomas Edison. ENIAC is the first electronic digital computer computer. printing press invented in Johannes Gutenberg. internet developed by Tim Berners-Lee. telephone invented in Alexander Graham Bell. wheel invented in Mesopotamia.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The internet was developed in the late 20th century.",
+    "retrieved_context": "light bulb invented in Thomas Edison. ENIAC is the first electronic digital computer computer. printing press invented in Johannes Gutenberg. internet developed by Tim Berners-Lee. telephone invented in Alexander Graham Bell. wheel invented in Mesopotamia.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The internet revolutionized access to information and communication.",
+    "retrieved_context": "light bulb invented in Thomas Edison. ENIAC is the first electronic digital computer computer. printing press invented in Johannes Gutenberg. internet developed by Tim Berners-Lee. telephone invented in Alexander Graham Bell. wheel invented in Mesopotamia.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Inventions have played a crucial role in shaping human history and driving progress.",
+    "retrieved_context": "light bulb invented in Thomas Edison. ENIAC is the first electronic digital computer computer. printing press invented in Johannes Gutenberg. internet developed by Tim Berners-Lee. steam engine developed by Thomas Newcomen. steam engine developed by James Watt. wheel invented in Mesopotamia.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "0.00%"
+  }
+]

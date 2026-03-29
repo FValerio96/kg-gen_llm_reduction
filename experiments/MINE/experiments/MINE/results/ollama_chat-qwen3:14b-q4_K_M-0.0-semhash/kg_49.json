@@ -1,0 +1,231 @@
+{
+  "entities": [
+    "local economies",
+    "sustainable future",
+    "pollution",
+    "marine species",
+    "divers",
+    "coastal protection",
+    "sustainable management of marine resources",
+    "Coral reefs",
+    "snorkelers",
+    "overfishing",
+    "climate change",
+    "health and resilience of oceans",
+    "fisheries",
+    "plastic waste",
+    "rainforests of the sea",
+    "algae",
+    "marine life",
+    "recreation",
+    "storms",
+    "commercially important fish species",
+    "calcium carbonate",
+    "tourists",
+    "hurricanes",
+    "conservation",
+    "greenhouse gas emissions",
+    "agricultural runoff",
+    "local fisheries",
+    "marine ecosystems",
+    "marine conservation",
+    "plants",
+    "ocean acidification",
+    "invertebrates",
+    "fragile habitats",
+    "wave energy",
+    "tsunamis",
+    "coral polyps",
+    "human activities",
+    "food security",
+    "marine protected areas",
+    "destructive fishing practices",
+    "coral bleaching",
+    "coastal communities",
+    "tourism",
+    "tourism industry",
+    "environmental stressors",
+    "revenue",
+    "sustainable management",
+    "fish",
+    "marine biodiversity",
+    "sustainable fishing practices"
+  ],
+  "relations": [
+    [
+      "Coral reefs",
+      "act as natural barriers against",
+      "tsunamis"
+    ],
+    [
+      "marine protected areas",
+      "established to safeguard",
+      "Coral reefs"
+    ],
+    [
+      "Coral reefs",
+      "contribute to",
+      "health and resilience of oceans"
+    ],
+    [
+      "Coral reefs",
+      "are important for",
+      "tourism industry"
+    ],
+    [
+      "coral polyps",
+      "secrete",
+      "calcium carbonate"
+    ],
+    [
+      "climate change",
+      "contribute to",
+      "coral bleaching"
+    ],
+    [
+      "Coral reefs",
+      "provide habitat for",
+      "plants"
+    ],
+    [
+      "Coral reefs",
+      "protect",
+      "coastal communities"
+    ],
+    [
+      "Coral reefs",
+      "generate revenue for",
+      "tourism industry"
+    ],
+    [
+      "marine ecosystems",
+      "made up of",
+      "coral polyps"
+    ],
+    [
+      "Coral reefs",
+      "contribute to",
+      "food security"
+    ],
+    [
+      "Coral reefs",
+      "support",
+      "fisheries"
+    ],
+    [
+      "Coral reefs",
+      "attract",
+      "tourists"
+    ],
+    [
+      "Coral reefs",
+      "help raise awareness about",
+      "marine conservation"
+    ],
+    [
+      "local fisheries",
+      "depend on",
+      "Coral reefs"
+    ],
+    [
+      "Coral reefs",
+      "attract",
+      "snorkelers"
+    ],
+    [
+      "ocean acidification",
+      "cause",
+      "coral bleaching"
+    ],
+    [
+      "Coral reefs",
+      "dissipate",
+      "wave energy"
+    ],
+    [
+      "Coral reefs",
+      "provide habitat for",
+      "marine species"
+    ],
+    [
+      "Coral reefs",
+      "reduce impact of",
+      "storms"
+    ],
+    [
+      "Coral reefs",
+      "provide habitat for",
+      "invertebrates"
+    ],
+    [
+      "Coral reefs",
+      "support",
+      "local economies"
+    ],
+    [
+      "Coral reefs",
+      "act as natural barriers against",
+      "hurricanes"
+    ],
+    [
+      "sustainable fishing practices",
+      "ensure long-term health of",
+      "fisheries"
+    ],
+    [
+      "Coral reefs",
+      "support",
+      "marine biodiversity"
+    ],
+    [
+      "commercially important fish species",
+      "rely on",
+      "Coral reefs"
+    ],
+    [
+      "Coral reefs",
+      "referred to as",
+      "rainforests of the sea"
+    ],
+    [
+      "Coral reefs",
+      "provide",
+      "coastal protection"
+    ],
+    [
+      "Coral reefs",
+      "provide habitat for",
+      "fish"
+    ],
+    [
+      "Coral reefs",
+      "attract",
+      "divers"
+    ]
+  ],
+  "edges": [
+    "established to safeguard",
+    "secrete",
+    "attract",
+    "contribute to",
+    "rely on",
+    "protect",
+    "provide habitat for",
+    "provide",
+    "support",
+    "act as natural barriers against",
+    "ensure long-term health of",
+    "made up of",
+    "generate revenue for",
+    "are important for",
+    "reduce impact of",
+    "dissipate",
+    "help raise awareness about",
+    "cause",
+    "referred to as",
+    "depend on"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

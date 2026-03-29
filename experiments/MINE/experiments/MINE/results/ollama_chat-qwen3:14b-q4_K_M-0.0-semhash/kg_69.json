@@ -1,0 +1,174 @@
+{
+  "entities": [
+    "unique piece",
+    "adventure and exploration",
+    "antique furniture",
+    "history",
+    "market trends",
+    "craftsmanship",
+    "authenticity",
+    "collectors",
+    "wholeness and satisfaction",
+    "vinyl records",
+    "concert memorabilia",
+    "preservation methods",
+    "stamps",
+    "closure",
+    "order and structure",
+    "investment",
+    "predictability and stability",
+    "accomplishment",
+    "vintage memorabilia",
+    "psychological fulfillment",
+    "identity",
+    "nostalgia",
+    "self-expression",
+    "self-esteem",
+    "rare coins",
+    "vintage cars",
+    "need for completion",
+    "artwork",
+    "financial security",
+    "desire for control",
+    "rare books",
+    "psychological motivations",
+    "coins",
+    "novelty and stimulation",
+    "music enthusiast",
+    "fulfillment"
+  ],
+  "relations": [
+    [
+      "music enthusiast",
+      "collect",
+      "concert memorabilia"
+    ],
+    [
+      "collectors",
+      "collect",
+      "vintage memorabilia"
+    ],
+    [
+      "collectors",
+      "satisfy",
+      "need for completion"
+    ],
+    [
+      "music enthusiast",
+      "collect",
+      "vinyl records"
+    ],
+    [
+      "rare books",
+      "provide",
+      "financial security"
+    ],
+    [
+      "collectors",
+      "provide",
+      "order and structure"
+    ],
+    [
+      "collectors",
+      "collect",
+      "stamps"
+    ],
+    [
+      "collectors",
+      "provide",
+      "fulfillment"
+    ],
+    [
+      "antique furniture",
+      "reflect appreciation for",
+      "history"
+    ],
+    [
+      "collectors",
+      "provide",
+      "adventure and exploration"
+    ],
+    [
+      "collectors",
+      "express",
+      "identity"
+    ],
+    [
+      "antique furniture",
+      "reflect appreciation for",
+      "craftsmanship"
+    ],
+    [
+      "collectors",
+      "collect",
+      "coins"
+    ],
+    [
+      "vintage cars",
+      "provide",
+      "financial security"
+    ],
+    [
+      "collectors",
+      "provide",
+      "closure"
+    ],
+    [
+      "artwork",
+      "provide",
+      "financial security"
+    ],
+    [
+      "collectors",
+      "linked to",
+      "novelty and stimulation"
+    ],
+    [
+      "collectors",
+      "linked to",
+      "need for completion"
+    ],
+    [
+      "collectors",
+      "linked to",
+      "desire for control"
+    ],
+    [
+      "collectors",
+      "provide",
+      "predictability and stability"
+    ],
+    [
+      "collectors",
+      "serve as",
+      "investment"
+    ],
+    [
+      "collectors",
+      "provide",
+      "accomplishment"
+    ],
+    [
+      "collectors",
+      "collect",
+      "antique furniture"
+    ],
+    [
+      "collectors",
+      "provide",
+      "wholeness and satisfaction"
+    ]
+  ],
+  "edges": [
+    "serve as",
+    "express",
+    "linked to",
+    "provide",
+    "reflect appreciation for",
+    "satisfy",
+    "collect"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

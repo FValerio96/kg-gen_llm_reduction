@@ -1,0 +1,275 @@
+{
+  "entities": [
+    "William Shakespeare",
+    "The Canterbury Tales",
+    "Britain",
+    "Norman Conquest",
+    "science",
+    "5th century",
+    "entertainment",
+    "Germanic languages",
+    "Old French",
+    "printing press",
+    "Geoffrey Chaucer",
+    "Australian English",
+    "Early Modern English",
+    "15th century",
+    "technology",
+    "mid-17th century",
+    "Old English",
+    "18th and 19th centuries",
+    "Old Norman",
+    "earth",
+    "Normans",
+    "English",
+    "mother",
+    "20th century",
+    "11th century",
+    "house",
+    "British Empire",
+    "lingua franca",
+    "William Caxton",
+    "Middle English",
+    "Great Vowel Shift",
+    "American English",
+    "Indian English",
+    "Anglo-Saxons"
+  ],
+  "relations": [
+    [
+      "The Canterbury Tales",
+      "example of",
+      "Middle English"
+    ],
+    [
+      "Anglo-Saxons",
+      "arrived in",
+      "Britain"
+    ],
+    [
+      "Early Modern English",
+      "evolved into",
+      "Modern English"
+    ],
+    [
+      "English",
+      "spoken in",
+      "over 1.5 billion people"
+    ],
+    [
+      "Middle English",
+      "time period end",
+      "15th century"
+    ],
+    [
+      "Early Modern English",
+      "time period start",
+      "late 15th century"
+    ],
+    [
+      "Middle English",
+      "evolved into",
+      "Early Modern English"
+    ],
+    [
+      "Early Modern English",
+      "time period start",
+      "15th century"
+    ],
+    [
+      "William Shakespeare",
+      "exemplifies",
+      "Early Modern English"
+    ],
+    [
+      "Old English",
+      "time period end",
+      "11th century"
+    ],
+    [
+      "English",
+      "traced back to",
+      "Anglo-Saxons"
+    ],
+    [
+      "Middle English",
+      "resulted from",
+      "mixing of Old English and Old Norman"
+    ],
+    [
+      "English",
+      "evolved from",
+      "Old English"
+    ],
+    [
+      "Middle English",
+      "time period",
+      "11th century"
+    ],
+    [
+      "British Empire",
+      "led to development of",
+      "Australian English"
+    ],
+    [
+      "Normans",
+      "spoke",
+      "Old Norman"
+    ],
+    [
+      "Old English",
+      "evolved into",
+      "Middle English"
+    ],
+    [
+      "Geoffrey Chaucer",
+      "authored",
+      "The Canterbury Tales"
+    ],
+    [
+      "British Empire",
+      "time period",
+      "18th and 19th centuries"
+    ],
+    [
+      "printing press",
+      "time period",
+      "late 15th century"
+    ],
+    [
+      "printing press",
+      "contributed to",
+      "standardization of English"
+    ],
+    [
+      "British Empire",
+      "led to spread of",
+      "English"
+    ],
+    [
+      "Old Norman",
+      "dialect of",
+      "Old French"
+    ],
+    [
+      "Norman Conquest",
+      "time period",
+      "11th century"
+    ],
+    [
+      "English",
+      "used in",
+      "entertainment"
+    ],
+    [
+      "Old English",
+      "known as",
+      "Anglo-Saxons"
+    ],
+    [
+      "Norman Conquest",
+      "caused changes to",
+      "English"
+    ],
+    [
+      "Anglo-Saxons",
+      "brought",
+      "earth"
+    ],
+    [
+      "British Empire",
+      "led to development of",
+      "Indian English"
+    ],
+    [
+      "20th century",
+      "solidified status of",
+      "English as lingua franca"
+    ],
+    [
+      "English",
+      "influenced by",
+      "Germanic languages"
+    ],
+    [
+      "William Caxton",
+      "invented",
+      "printing press"
+    ],
+    [
+      "Early Modern English",
+      "time period end",
+      "mid-17th century"
+    ],
+    [
+      "English",
+      "used in",
+      "technology"
+    ],
+    [
+      "English",
+      "used in",
+      "science"
+    ],
+    [
+      "Great Vowel Shift",
+      "altered",
+      "pronunciation of English"
+    ],
+    [
+      "Old English",
+      "time period",
+      "5th century"
+    ],
+    [
+      "Anglo-Saxons",
+      "brought",
+      "house"
+    ],
+    [
+      "Old English",
+      "spoken in",
+      "Britain"
+    ],
+    [
+      "Anglo-Saxons",
+      "brought",
+      "mother"
+    ],
+    [
+      "British Empire",
+      "led to development of",
+      "American English"
+    ]
+  ],
+  "edges": [
+    "time period",
+    "contributed to",
+    "known as",
+    "led to development of",
+    "evolved from",
+    "arrived in",
+    "used in",
+    "resulted from",
+    "spoken in",
+    "brought",
+    "solidified status of",
+    "caused changes to",
+    "invented",
+    "influenced by",
+    "authored",
+    "traced back to",
+    "time period start",
+    "altered",
+    "spoke",
+    "example of",
+    "dialect of",
+    "exemplifies",
+    "led to spread of",
+    "evolved into",
+    "time period end"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

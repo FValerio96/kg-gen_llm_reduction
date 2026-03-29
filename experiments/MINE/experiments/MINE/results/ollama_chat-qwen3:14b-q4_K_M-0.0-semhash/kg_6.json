@@ -1,0 +1,262 @@
+{
+  "entities": [
+    "rock music",
+    "introspection",
+    "classical music",
+    "associations",
+    "belonging",
+    "elegance",
+    "shared emotional experience",
+    "sad or melancholic lyrics",
+    "cultural background",
+    "concerts",
+    "physiological responses",
+    "empathy",
+    "cortisol levels",
+    "emotional state",
+    "rebellion",
+    "past experiences",
+    "emotions",
+    "personal tastes",
+    "camaraderie",
+    "memories",
+    "heart rate",
+    "relaxation",
+    "lyrics",
+    "unity",
+    "comfort",
+    "pop music",
+    "connection",
+    "electronic music",
+    "intensity",
+    "genres",
+    "sophistication",
+    "emotional well-being",
+    "sensitivities",
+    "empowering lyrics",
+    "motivation",
+    "shared spaces",
+    "mood",
+    "individual preferences",
+    "joy",
+    "blood pressure",
+    "parties",
+    "jazz",
+    "energy",
+    "music",
+    "social bonds"
+  ],
+  "relations": [
+    [
+      "music",
+      "lowers",
+      "heart rate"
+    ],
+    [
+      "personal tastes",
+      "influences",
+      "emotional state"
+    ],
+    [
+      "music",
+      "creates",
+      "unity"
+    ],
+    [
+      "rock music",
+      "is associated with",
+      "intensity"
+    ],
+    [
+      "music",
+      "provides",
+      "comfort"
+    ],
+    [
+      "music",
+      "provides",
+      "motivation"
+    ],
+    [
+      "music",
+      "creates",
+      "connection"
+    ],
+    [
+      "music",
+      "evokes",
+      "memories"
+    ],
+    [
+      "music",
+      "induces",
+      "relaxation"
+    ],
+    [
+      "music",
+      "affects",
+      "blood pressure"
+    ],
+    [
+      "music",
+      "provides",
+      "joy"
+    ],
+    [
+      "classical music",
+      "is associated with",
+      "elegance"
+    ],
+    [
+      "classical music",
+      "is associated with",
+      "relaxation"
+    ],
+    [
+      "music",
+      "inspires",
+      "emotional state"
+    ],
+    [
+      "music",
+      "energizes",
+      "emotional state"
+    ],
+    [
+      "music",
+      "provides",
+      "relaxation"
+    ],
+    [
+      "rock music",
+      "is associated with",
+      "energy"
+    ],
+    [
+      "shared emotional experience",
+      "strengthens",
+      "social bonds"
+    ],
+    [
+      "empowering lyrics",
+      "elicit",
+      "motivation"
+    ],
+    [
+      "sad or melancholic lyrics",
+      "elicit",
+      "introspection"
+    ],
+    [
+      "music",
+      "increases",
+      "heart rate"
+    ],
+    [
+      "cultural background",
+      "influences",
+      "emotional state"
+    ],
+    [
+      "music",
+      "influences",
+      "mood"
+    ],
+    [
+      "lyrics",
+      "elicit",
+      "emotions"
+    ],
+    [
+      "classical music",
+      "is associated with",
+      "sophistication"
+    ],
+    [
+      "music",
+      "uplifts",
+      "emotional state"
+    ],
+    [
+      "past experiences",
+      "influences",
+      "emotional state"
+    ],
+    [
+      "rock music",
+      "is associated with",
+      "rebellion"
+    ],
+    [
+      "music",
+      "increases",
+      "energy"
+    ],
+    [
+      "music",
+      "enhances",
+      "emotional well-being"
+    ],
+    [
+      "individual preferences",
+      "influences",
+      "genres"
+    ],
+    [
+      "music",
+      "affects",
+      "cortisol levels"
+    ],
+    [
+      "music",
+      "affects",
+      "heart rate"
+    ],
+    [
+      "music",
+      "influences",
+      "emotions"
+    ],
+    [
+      "music",
+      "evokes",
+      "associations"
+    ],
+    [
+      "music",
+      "soothes",
+      "emotional state"
+    ],
+    [
+      "sensitivities",
+      "influences",
+      "emotional state"
+    ],
+    [
+      "sad or melancholic lyrics",
+      "elicit",
+      "empathy"
+    ]
+  ],
+  "edges": [
+    "energizes",
+    "provides",
+    "evokes",
+    "strengthens",
+    "induces",
+    "uplifts",
+    "lowers",
+    "is associated with",
+    "soothes",
+    "affects",
+    "increases",
+    "elicit",
+    "inspires",
+    "enhances",
+    "creates",
+    "influences"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

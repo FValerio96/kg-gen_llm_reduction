@@ -1,0 +1,446 @@
+{
+  "entities": [
+    "hypertension",
+    "complex operations",
+    "human anatomy",
+    "artificial intelligence",
+    "illnesses",
+    "wearable devices",
+    "equity",
+    "germs",
+    "1928",
+    "minimally invasive procedures",
+    "Louis Pasteur",
+    "healthcare disparities",
+    "innovation",
+    "medical knowledge",
+    "physicians",
+    "electronic health records",
+    "treatment modalities",
+    "infectious diseases",
+    "vaccines",
+    "challenges",
+    "anesthesia",
+    "healthcare providers",
+    "surgery",
+    "surgical techniques",
+    "Robert Koch",
+    "1895",
+    "Modern medicine",
+    "technology",
+    "individuals worldwide",
+    "microorganisms",
+    "human body",
+    "X-ray",
+    "Alexander Fleming",
+    "William Morton",
+    "diabetes",
+    "outcomes",
+    "CT scans",
+    "20th century",
+    "antibiotics",
+    "medical imaging",
+    "healthcare practices",
+    "bacterial infections",
+    "primitive forms of medical treatment",
+    "Wilhelm Roentgen",
+    "ancient civilizations",
+    "Andreas Vesalius",
+    "pharmaceutical companies",
+    "cancer",
+    "new drugs",
+    "fractures",
+    "burden of infectious diseases",
+    "antibiotic era",
+    "fulfilling lives",
+    "personalized medicine",
+    "therapies",
+    "policymakers",
+    "tumors",
+    "laparoscopy",
+    "medical technology",
+    "Renaissance period",
+    "mid-19th century",
+    "penicillin",
+    "chronic diseases",
+    "MRI",
+    "pneumonia",
+    "healthy lives",
+    "lives saved",
+    "public",
+    "modern medical practices",
+    "viral infections",
+    "physiology",
+    "equitable access",
+    "quality of life",
+    "marginalized communities",
+    "genetic makeup",
+    "telemedicine",
+    "19th century",
+    "human ingenuity",
+    "essential medical services",
+    "pharmaceutical industry",
+    "germ theory",
+    "diagnostic tools",
+    "healthcare quality",
+    "diseases",
+    "inclusivity",
+    "patients"
+  ],
+  "relations": [
+    [
+      "germ theory",
+      "saved",
+      "lives saved"
+    ],
+    [
+      "detailed dissections",
+      "enabled understanding of",
+      "human body"
+    ],
+    [
+      "germ theory",
+      "led to identification of",
+      "microorganisms"
+    ],
+    [
+      "laparoscopy",
+      "made surgery",
+      "safer"
+    ],
+    [
+      "germs",
+      "discovery of",
+      "germ theory"
+    ],
+    [
+      "personalized medicine",
+      "aims to achieve",
+      "fulfilling lives"
+    ],
+    [
+      "anesthesia",
+      "introduced by",
+      "William Morton"
+    ],
+    [
+      "healthcare disparities",
+      "persist in",
+      "outcomes"
+    ],
+    [
+      "marginalized communities",
+      "face barriers to",
+      "essential medical services"
+    ],
+    [
+      "Robert Koch",
+      "developed",
+      "germ theory"
+    ],
+    [
+      "CT scans",
+      "expanded capabilities of",
+      "medical professionals"
+    ],
+    [
+      "Modern medicine",
+      "has made advancements",
+      "healthcare practices"
+    ],
+    [
+      "human ingenuity",
+      "credited with",
+      "development of modern medicine"
+    ],
+    [
+      "healthcare disparities",
+      "persist in",
+      "healthcare quality"
+    ],
+    [
+      "innovation",
+      "credited with",
+      "development of modern medicine"
+    ],
+    [
+      "therapies",
+      "treat",
+      "hypertension"
+    ],
+    [
+      "personalized medicine",
+      "aims to tailor treatments to",
+      "genetic makeup"
+    ],
+    [
+      "electronic health records",
+      "improved",
+      "communication among healthcare providers"
+    ],
+    [
+      "telemedicine",
+      "revolutionized",
+      "healthcare delivery"
+    ],
+    [
+      "20th century",
+      "witnessed advancements in",
+      "medical technology"
+    ],
+    [
+      "germ theory",
+      "paved way for development of",
+      "antibiotics"
+    ],
+    [
+      "technology",
+      "transformed",
+      "healthcare"
+    ],
+    [
+      "pharmaceutical industry",
+      "played role in",
+      "development of modern medicine"
+    ],
+    [
+      "therapies",
+      "treat",
+      "cancer"
+    ],
+    [
+      "wearable devices",
+      "revolutionized",
+      "healthcare delivery"
+    ],
+    [
+      "ancient civilizations",
+      "practiced",
+      "primitive forms of medical treatment"
+    ],
+    [
+      "penicillin",
+      "marked beginning of",
+      "antibiotic era"
+    ],
+    [
+      "human anatomy",
+      "understanding of",
+      "modern medical practices"
+    ],
+    [
+      "X-ray",
+      "revolutionized",
+      "medical imaging"
+    ],
+    [
+      "medical technology",
+      "led to emergence of",
+      "diagnostic tools"
+    ],
+    [
+      "policymakers",
+      "need to address",
+      "healthcare disparities"
+    ],
+    [
+      "penicillin",
+      "discovered by",
+      "Alexander Fleming"
+    ],
+    [
+      "medical imaging",
+      "enabled diagnosis of",
+      "fractures"
+    ],
+    [
+      "challenges",
+      "include",
+      "equitable access"
+    ],
+    [
+      "therapies",
+      "treat",
+      "diabetes"
+    ],
+    [
+      "medical imaging",
+      "enabled diagnosis of",
+      "pneumonia"
+    ],
+    [
+      "MRI",
+      "expanded capabilities of",
+      "medical professionals"
+    ],
+    [
+      "anesthesia",
+      "revolutionized",
+      "surgical procedures"
+    ],
+    [
+      "medical technology",
+      "led to emergence of",
+      "treatment modalities"
+    ],
+    [
+      "personalized medicine",
+      "aims to achieve",
+      "healthy lives"
+    ],
+    [
+      "public",
+      "need to address",
+      "healthcare disparities"
+    ],
+    [
+      "vaccines",
+      "combat",
+      "viral infections"
+    ],
+    [
+      "Renaissance period",
+      "study of anatomy began to take shape",
+      "human body"
+    ],
+    [
+      "medical imaging",
+      "enabled diagnosis of",
+      "tumors"
+    ],
+    [
+      "surgical techniques",
+      "refined",
+      "minimally invasive procedures"
+    ],
+    [
+      "Modern medicine",
+      "evolution traced back to",
+      "ancient civilizations"
+    ],
+    [
+      "surgery",
+      "underwent transformations in",
+      "modern era"
+    ],
+    [
+      "Andreas Vesalius",
+      "challenged",
+      "traditional beliefs"
+    ],
+    [
+      "medical knowledge",
+      "transformed",
+      "healthcare"
+    ],
+    [
+      "pharmaceutical companies",
+      "developed",
+      "therapies"
+    ],
+    [
+      "new drugs",
+      "treat",
+      "chronic diseases"
+    ],
+    [
+      "Louis Pasteur",
+      "developed",
+      "germ theory"
+    ],
+    [
+      "antibiotics",
+      "combat",
+      "bacterial infections"
+    ],
+    [
+      "pharmaceutical companies",
+      "developed",
+      "new drugs"
+    ],
+    [
+      "Modern medicine",
+      "benefited",
+      "individuals worldwide"
+    ],
+    [
+      "X-ray",
+      "invented by",
+      "Wilhelm Roentgen"
+    ],
+    [
+      "germ theory",
+      "reduced",
+      "burden of infectious diseases"
+    ],
+    [
+      "healthcare providers",
+      "need to address",
+      "healthcare disparities"
+    ],
+    [
+      "Andreas Vesalius",
+      "conducted",
+      "detailed dissections"
+    ],
+    [
+      "artificial intelligence",
+      "revolutionized",
+      "healthcare delivery"
+    ],
+    [
+      "Modern medicine",
+      "improved",
+      "quality of life"
+    ],
+    [
+      "germ theory",
+      "paved way for development of",
+      "vaccines"
+    ]
+  ],
+  "edges": [
+    "study of anatomy began to take shape",
+    "paved way for development of",
+    "developed",
+    "evolution traced back to",
+    "led to emergence of",
+    "combat",
+    "refined",
+    "face barriers to",
+    "led to identification of",
+    "conducted",
+    "played role in",
+    "discovered by",
+    "practiced",
+    "enabled understanding of",
+    "revolutionized",
+    "enabled diagnosis of",
+    "witnessed advancements in",
+    "invented by",
+    "improved",
+    "persist in",
+    "benefited",
+    "credited with",
+    "has made advancements",
+    "understanding of",
+    "treat",
+    "saved",
+    "made surgery",
+    "include",
+    "need to address",
+    "challenged",
+    "introduced by",
+    "underwent transformations in",
+    "aims to achieve",
+    "transformed",
+    "reduced",
+    "expanded capabilities of",
+    "marked beginning of",
+    "discovery of",
+    "aims to tailor treatments to"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

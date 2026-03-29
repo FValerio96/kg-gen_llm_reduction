@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Conspiracy theories challenge official explanations of historical events.",
+    "retrieved_context": "September 11, 2001 terrorist attacks allegedly orchestrated by U.S. government. September 11, 2001 terrorist attacks allegedly used as pretext for war in Middle East. Lee Harvey Oswald was located at Texas School Book Depository. Illuminati allegedly exerts control over celebrity deaths. President John F. Kennedy was assassinated by Lee Harvey Oswald. conspiracy theories influence political movements. Lee Harvey Oswald is alleged to be a patsy for mafia. Illuminati allegedly exerts control over political upheavals. Lee Harvey Oswald is alleged to be a patsy for CIA.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Some conspiracy theories are dismissed as outlandish or baseless.",
+    "retrieved_context": "September 11, 2001 terrorist attacks allegedly used as pretext for war in Middle East. September 11, 2001 terrorist attacks allegedly orchestrated by U.S. government. Apollo 11 mission is part of moon landing. United States government competed with Soviet Union. Neil Armstrong participated in Apollo 11 mission. Buzz Aldrin participated in Apollo 11 mission. Lee Harvey Oswald was located at Texas School Book Depository. Illuminati allegedly exerts control over celebrity deaths. President John F. Kennedy was assassinated by Lee Harvey Oswald. conspiracy theories influence political movements. moon landing believed to be staged by United States government. Lee Harvey Oswald is alleged to be a patsy for mafia. Illuminati allegedly exerts control over political upheavals. Lee Harvey Oswald is alleged to be a patsy for CIA.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Conspiracy theories influence popular culture and public discourse.",
+    "retrieved_context": "September 11, 2001 terrorist attacks allegedly used as pretext for war in Middle East. September 11, 2001 terrorist attacks allegedly orchestrated by U.S. government. Lee Harvey Oswald was located at Texas School Book Depository. Illuminati allegedly exerts control over celebrity deaths. President John F. Kennedy was assassinated by Lee Harvey Oswald. conspiracy theories influence political movements. Lee Harvey Oswald is alleged to be a patsy for mafia. Illuminati allegedly exerts control over political upheavals. Lee Harvey Oswald is alleged to be a patsy for CIA.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The moon landing hoax theory suggests the Apollo 11 mission was staged.",
+    "retrieved_context": "September 11, 2001 terrorist attacks allegedly used as pretext for war in Middle East. September 11, 2001 terrorist attacks allegedly orchestrated by U.S. government. Apollo 11 mission is part of moon landing. United States government competed with Soviet Union. Neil Armstrong participated in Apollo 11 mission. Buzz Aldrin participated in Apollo 11 mission. Lee Harvey Oswald was located at Texas School Book Depository. Illuminati allegedly exerts control over celebrity deaths. President John F. Kennedy was assassinated by Lee Harvey Oswald. conspiracy theories influence political movements. moon landing believed to be staged by United States government. Lee Harvey Oswald is alleged to be a patsy for mafia. Illuminati allegedly exerts control over political upheavals. Lee Harvey Oswald is alleged to be a patsy for CIA.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Proponents of the moon landing hoax theory point to alleged discrepancies in evidence.",
+    "retrieved_context": "September 11, 2001 terrorist attacks allegedly used as pretext for war in Middle East. September 11, 2001 terrorist attacks allegedly orchestrated by U.S. government. Apollo 11 mission is part of moon landing. United States government competed with Soviet Union. Neil Armstrong participated in Apollo 11 mission. Buzz Aldrin participated in Apollo 11 mission. Lee Harvey Oswald was located at Texas School Book Depository. Illuminati allegedly exerts control over celebrity deaths. President John F. Kennedy was assassinated by Lee Harvey Oswald. conspiracy theories influence political movements. moon landing believed to be staged by United States government. Lee Harvey Oswald is alleged to be a patsy for mafia. Illuminati allegedly exerts control over political upheavals. Lee Harvey Oswald is alleged to be a patsy for CIA.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The JFK assassination conspiracy theory suggests a larger plot was at play.",
+    "retrieved_context": "September 11, 2001 terrorist attacks allegedly used as pretext for war in Middle East. September 11, 2001 terrorist attacks allegedly orchestrated by U.S. government. Apollo 11 mission is part of moon landing. United States government competed with Soviet Union. Neil Armstrong participated in Apollo 11 mission. Buzz Aldrin participated in Apollo 11 mission. Lee Harvey Oswald was located at Texas School Book Depository. Illuminati allegedly exerts control over celebrity deaths. President John F. Kennedy was assassinated by Lee Harvey Oswald. conspiracy theories influence political movements. moon landing believed to be staged by United States government. Lee Harvey Oswald is alleged to be a patsy for mafia. Illuminati allegedly exerts control over political upheavals. Lee Harvey Oswald is alleged to be a patsy for CIA.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The Illuminati conspiracy theory alleges a secret society controls world events.",
+    "retrieved_context": "September 11, 2001 terrorist attacks allegedly used as pretext for war in Middle East. September 11, 2001 terrorist attacks allegedly orchestrated by U.S. government. controlled demolitions allegedly occurred at World Trade Center. Lee Harvey Oswald was located at Texas School Book Depository. social media facilitated spread of global pedophile ring. Illuminati allegedly exerts control over celebrity deaths. President John F. Kennedy was assassinated by Lee Harvey Oswald. conspiracy theories influence political movements. Lee Harvey Oswald is alleged to be a patsy for mafia. Illuminati allegedly exerts control over political upheavals. Lee Harvey Oswald is alleged to be a patsy for CIA.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "There is no concrete evidence to support the existence of the Illuminati.",
+    "retrieved_context": "September 11, 2001 terrorist attacks allegedly orchestrated by U.S. government. September 11, 2001 terrorist attacks allegedly used as pretext for war in Middle East. Apollo 11 mission is part of moon landing. Neil Armstrong participated in Apollo 11 mission. Buzz Aldrin participated in Apollo 11 mission. Lee Harvey Oswald was located at Texas School Book Depository. social media facilitated spread of global pedophile ring. Illuminati allegedly exerts control over celebrity deaths. President John F. Kennedy was assassinated by Lee Harvey Oswald. conspiracy theories influence political movements. Lee Harvey Oswald is alleged to be a patsy for mafia. Illuminati allegedly exerts control over political upheavals. Lee Harvey Oswald is alleged to be a patsy for CIA.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Conspiracy theories about 9/11 suggest government involvement in the attacks.",
+    "retrieved_context": "September 11, 2001 terrorist attacks allegedly orchestrated by U.S. government. September 11, 2001 terrorist attacks allegedly used as pretext for war in Middle East. Apollo 11 mission is part of moon landing. United States government competed with Soviet Union. Lee Harvey Oswald was located at Texas School Book Depository. President John F. Kennedy was assassinated by Lee Harvey Oswald. conspiracy theories influence political movements. moon landing believed to be staged by United States government. Lee Harvey Oswald is alleged to be a patsy for mafia. controlled demolitions allegedly occurred at World Trade Center. Lee Harvey Oswald is alleged to be a patsy for CIA.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Some conspiracy theories about 9/11 point to alleged inconsistencies in official accounts.",
+    "retrieved_context": "September 11, 2001 terrorist attacks allegedly orchestrated by U.S. government. September 11, 2001 terrorist attacks allegedly used as pretext for war in Middle East. Lee Harvey Oswald was located at Texas School Book Depository. Illuminati allegedly exerts control over celebrity deaths. President John F. Kennedy was assassinated by Lee Harvey Oswald. conspiracy theories influence political movements. Lee Harvey Oswald is alleged to be a patsy for mafia. Illuminati allegedly exerts control over political upheavals. Lee Harvey Oswald is alleged to be a patsy for CIA.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The internet and social media have fueled the spread of conspiracy theories.",
+    "retrieved_context": "September 11, 2001 terrorist attacks allegedly orchestrated by U.S. government. September 11, 2001 terrorist attacks allegedly used as pretext for war in Middle East. Lee Harvey Oswald was located at Texas School Book Depository. social media facilitated spread of global pedophile ring. Illuminati allegedly exerts control over celebrity deaths. internet facilitated spread of flat Earth. conspiracy theories influence political movements. President John F. Kennedy was assassinated by Lee Harvey Oswald. Lee Harvey Oswald is alleged to be a patsy for mafia. Illuminati allegedly exerts control over political upheavals. Lee Harvey Oswald is alleged to be a patsy for CIA.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Conspiracy theories tap into societal anxieties and distrust of authority.",
+    "retrieved_context": "September 11, 2001 terrorist attacks allegedly used as pretext for war in Middle East. September 11, 2001 terrorist attacks allegedly orchestrated by U.S. government. Lee Harvey Oswald was located at Texas School Book Depository. Illuminati allegedly exerts control over celebrity deaths. President John F. Kennedy was assassinated by Lee Harvey Oswald. conspiracy theories influence political movements. Lee Harvey Oswald is alleged to be a patsy for mafia. Illuminati allegedly exerts control over political upheavals. Lee Harvey Oswald is alleged to be a patsy for CIA.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Some conspiracy theories provide a sense of empowerment and community to believers.",
+    "retrieved_context": "September 11, 2001 terrorist attacks allegedly used as pretext for war in Middle East. September 11, 2001 terrorist attacks allegedly orchestrated by U.S. government. Apollo 11 mission is part of moon landing. United States government competed with Soviet Union. Neil Armstrong participated in Apollo 11 mission. Buzz Aldrin participated in Apollo 11 mission. Lee Harvey Oswald was located at Texas School Book Depository. Illuminati allegedly exerts control over celebrity deaths. President John F. Kennedy was assassinated by Lee Harvey Oswald. conspiracy theories influence political movements. moon landing believed to be staged by United States government. Lee Harvey Oswald is alleged to be a patsy for mafia. Illuminati allegedly exerts control over political upheavals. Lee Harvey Oswald is alleged to be a patsy for CIA.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Conspiracy theories challenge official narratives and raise questions about power and truth.",
+    "retrieved_context": "September 11, 2001 terrorist attacks allegedly orchestrated by U.S. government. September 11, 2001 terrorist attacks allegedly used as pretext for war in Middle East. Lee Harvey Oswald was located at Texas School Book Depository. Illuminati allegedly exerts control over celebrity deaths. President John F. Kennedy was assassinated by Lee Harvey Oswald. conspiracy theories influence political movements. Lee Harvey Oswald is alleged to be a patsy for mafia. Illuminati allegedly exerts control over political upheavals. Lee Harvey Oswald is alleged to be a patsy for CIA.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Examining famous conspiracy theories can provide insight into human desire for alternative explanations.",
+    "retrieved_context": "September 11, 2001 terrorist attacks allegedly orchestrated by U.S. government. September 11, 2001 terrorist attacks allegedly used as pretext for war in Middle East. Apollo 11 mission is part of moon landing. United States government competed with Soviet Union. Neil Armstrong participated in Apollo 11 mission. Buzz Aldrin participated in Apollo 11 mission. Lee Harvey Oswald was located at Texas School Book Depository. Illuminati allegedly exerts control over celebrity deaths. President John F. Kennedy was assassinated by Lee Harvey Oswald. conspiracy theories influence political movements. moon landing believed to be staged by United States government. Lee Harvey Oswald is alleged to be a patsy for mafia. Illuminati allegedly exerts control over political upheavals. Lee Harvey Oswald is alleged to be a patsy for CIA.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "33.33%"
+  }
+]

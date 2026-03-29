@@ -11,6 +11,8 @@ import os
 from typing import Literal
 import typer
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from dspy.utils.exceptions import AdapterParseError
+import time
 
 # Add the src directory to Python path to import from source code
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
@@ -49,10 +51,43 @@ class ResponseEvaluator(dspy.Module):
         return self.evaluate(context=context, correct_answer=correct_answer)
 
 
-def gpt_evaluate_response(correct_answer: str, context: str) -> int:
+def gpt_evaluate_response(correct_answer: str, context: str, max_retries: int = 3) -> int:
+    """
+    Evaluate response with retry logic for handling empty/malformed LLM responses.
+    
+    Args:
+        correct_answer: The correct answer to check for
+        context: The context to evaluate
+        max_retries: Maximum number of retry attempts (default: 3)
+    
+    Returns:
+        Evaluation score (1 if correct, 0 otherwise)
+    """
     evaluator = ResponseEvaluator()
-    result = evaluator.forward(context=context, correct_answer=correct_answer)
-    return result.evaluation
+    
+    for attempt in range(max_retries):
+        try:
+            result = evaluator.forward(context=context, correct_answer=correct_answer)
+            return result.evaluation
+        except AdapterParseError as e:
+            if attempt < max_retries - 1:
+                print(f"⚠️  Retry {attempt + 1}/{max_retries}: LLM returned empty/malformed response, retrying...")
+                time.sleep(1)  # Brief pause before retry
+                continue
+            else:
+                print(f"❌ Failed after {max_retries} attempts. LM Response was: {e.lm_response}")
+                # Return 0 as default after all retries failed
+                return 0
+        except Exception as e:
+            if attempt < max_retries - 1:
+                print(f"⚠️  Retry {attempt + 1}/{max_retries}: Unexpected error ({type(e).__name__}), retrying...")
+                time.sleep(1)
+                continue
+            else:
+                print(f"❌ Failed after {max_retries} attempts with error: {str(e)}")
+                return 0
+    
+    return 0  # Fallback (shouldn't reach here)
 
 
 def evaluate_accuracy(
@@ -117,6 +152,11 @@ def process_single_evaluation(
         dir_name = f"hf-{evaluation_model}"
 
     output_file = f"experiments/MINE/results/{dir_name}/results_{i}.json"
+    
+    # Skip if results already exist
+    if os.path.exists(output_file):
+        return (i, True, f"⏭️  Skipped (already exists): {output_file}")
+    
     try:
         # Create the output directory if it doesn't exist
         os.makedirs(os.path.dirname(output_file), exist_ok=True)

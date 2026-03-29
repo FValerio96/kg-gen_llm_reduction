@@ -1,0 +1,285 @@
+{
+  "entities": [
+    "urgency",
+    "creativity",
+    "environment",
+    "orange",
+    "cultural backgrounds",
+    "purity",
+    "green for nature",
+    "purple",
+    "mourning",
+    "white",
+    "yellow",
+    "cheerfulness",
+    "colors",
+    "individual experiences",
+    "emotions",
+    "perception",
+    "color yellow",
+    "advertising",
+    "calming effect",
+    "bedrooms",
+    "optimism",
+    "well-being",
+    "serenity",
+    "heart rate",
+    "concentration",
+    "kitchens",
+    "focus",
+    "energizing",
+    "blue",
+    "serotonin levels",
+    "behavior",
+    "innocence",
+    "authority",
+    "red for danger",
+    "cool colors",
+    "death",
+    "sophistication",
+    "sadness",
+    "warm colors",
+    "red",
+    "mystery",
+    "Eastern cultures",
+    "calming",
+    "meditation rooms",
+    "color psychology",
+    "arousal",
+    "color red",
+    "universal associations",
+    "mood",
+    "color blue",
+    "psychological effects",
+    "excitement",
+    "color black",
+    "productivity",
+    "joy",
+    "feelings",
+    "physical reactions",
+    "offices",
+    "Western cultures",
+    "blood pressure",
+    "cultural contexts",
+    "green",
+    "color white",
+    "black",
+    "workout spaces",
+    "power"
+  ],
+  "relations": [
+    [
+      "warm colors",
+      "evoke",
+      "excitement"
+    ],
+    [
+      "color yellow",
+      "is associated with",
+      "cheerfulness"
+    ],
+    [
+      "color blue",
+      "promote",
+      "focus"
+    ],
+    [
+      "cultural backgrounds",
+      "influence",
+      "perception"
+    ],
+    [
+      "warm colors",
+      "is associated with",
+      "energy"
+    ],
+    [
+      "cultural contexts",
+      "affect",
+      "meanings of colors"
+    ],
+    [
+      "color white",
+      "is associated with",
+      "purity"
+    ],
+    [
+      "color red",
+      "lead to",
+      "excitement"
+    ],
+    [
+      "color black",
+      "is associated with",
+      "authority"
+    ],
+    [
+      "color red",
+      "lead to",
+      "arousal"
+    ],
+    [
+      "cool colors",
+      "is associated with",
+      "calmness"
+    ],
+    [
+      "colors",
+      "have a profound impact on",
+      "psychological effects"
+    ],
+    [
+      "color red",
+      "increase",
+      "blood pressure"
+    ],
+    [
+      "color black",
+      "is associated with",
+      "sophistication"
+    ],
+    [
+      "environments",
+      "promote",
+      "productivity"
+    ],
+    [
+      "color black",
+      "evoke",
+      "mystery"
+    ],
+    [
+      "green",
+      "is associated with",
+      "nature"
+    ],
+    [
+      "colors",
+      "have an impact on",
+      "mindset"
+    ],
+    [
+      "environments",
+      "promote",
+      "creativity"
+    ],
+    [
+      "color white",
+      "is associated with",
+      "mourning"
+    ],
+    [
+      "color blue",
+      "has",
+      "calming effect"
+    ],
+    [
+      "color white",
+      "is associated with",
+      "innocence"
+    ],
+    [
+      "environments",
+      "promote",
+      "well-being"
+    ],
+    [
+      "color yellow",
+      "increase",
+      "serotonin levels"
+    ],
+    [
+      "cool colors",
+      "is associated with",
+      "tranquility"
+    ],
+    [
+      "color blue",
+      "promote",
+      "concentration"
+    ],
+    [
+      "color white",
+      "is associated with",
+      "death"
+    ],
+    [
+      "colors",
+      "have an impact on",
+      "mood"
+    ],
+    [
+      "color black",
+      "evoke",
+      "sadness"
+    ],
+    [
+      "color black",
+      "is associated with",
+      "power"
+    ],
+    [
+      "red",
+      "is associated with",
+      "danger"
+    ],
+    [
+      "color red",
+      "increase",
+      "heart rate"
+    ],
+    [
+      "warm colors",
+      "is associated with",
+      "warmth"
+    ],
+    [
+      "cool colors",
+      "is associated with",
+      "relaxation"
+    ],
+    [
+      "warm colors",
+      "create",
+      "urgency"
+    ],
+    [
+      "color psychology",
+      "is the study of",
+      "how colors influence human behavior and emotions"
+    ],
+    [
+      "individual experiences",
+      "influence",
+      "perception"
+    ],
+    [
+      "color blue",
+      "is used in",
+      "offices"
+    ],
+    [
+      "color blue",
+      "is used in",
+      "bedrooms"
+    ]
+  ],
+  "edges": [
+    "increase",
+    "lead to",
+    "have a profound impact on",
+    "create",
+    "affect",
+    "promote",
+    "is the study of",
+    "is associated with",
+    "have an impact on",
+    "evoke",
+    "has",
+    "is used in",
+    "influence"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

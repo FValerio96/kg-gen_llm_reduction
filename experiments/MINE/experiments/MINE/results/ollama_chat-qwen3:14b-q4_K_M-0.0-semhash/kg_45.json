@@ -1,0 +1,274 @@
+{
+  "entities": [
+    "insect populations",
+    "ecosystem quality",
+    "pollution",
+    "droppings",
+    "environmental health",
+    "ecosystem services",
+    "natural systems",
+    "human health",
+    "indicators",
+    "plant populations",
+    "recycling",
+    "balance",
+    "health",
+    "future generations",
+    "ecosystem function",
+    "habitat loss",
+    "ecosystems",
+    "plant growth",
+    "nutrient cycling",
+    "soils",
+    "nutrients",
+    "functioning",
+    "birds",
+    "biodiversity",
+    "climate change",
+    "seed dispersal",
+    "stability",
+    "behaviors",
+    "diversity",
+    "guano",
+    "bird populations",
+    "nectar",
+    "reproduction",
+    "genetic diversity",
+    "vegetation",
+    "resilience",
+    "seabirds",
+    "ecological roles",
+    "crops",
+    "plants",
+    "pollen",
+    "fruits",
+    "insects",
+    "bird pollinators",
+    "seeds",
+    "hummingbirds",
+    "natural pest control agents",
+    "distributions",
+    "pest control",
+    "bird species",
+    "pollination",
+    "chemical pesticides",
+    "monitoring",
+    "forests",
+    "sunbirds",
+    "conservation efforts",
+    "marine environments"
+  ],
+  "relations": [
+    [
+      "bird populations",
+      "signal shifts in",
+      "environmental conditions"
+    ],
+    [
+      "bird pollinators",
+      "contributes to",
+      "production of fruits"
+    ],
+    [
+      "seed dispersal",
+      "support",
+      "vegetation"
+    ],
+    [
+      "bird species",
+      "spread",
+      "seeds"
+    ],
+    [
+      "droppings",
+      "redistribute",
+      "nutrients"
+    ],
+    [
+      "recycling",
+      "contributes to",
+      "overall health of ecosystems"
+    ],
+    [
+      "birds",
+      "contributes to",
+      "stability"
+    ],
+    [
+      "chemical pesticides",
+      "have harmful effects on",
+      "human health"
+    ],
+    [
+      "pest control",
+      "reduces the need for",
+      "chemical pesticides"
+    ],
+    [
+      "important pollinators",
+      "facilitate",
+      "reproduction of plants"
+    ],
+    [
+      "birds",
+      "help cycle",
+      "nutrients"
+    ],
+    [
+      "birds",
+      "enable",
+      "reproduction"
+    ],
+    [
+      "birds",
+      "contributes to",
+      "functioning"
+    ],
+    [
+      "soils",
+      "support",
+      "plant growth"
+    ],
+    [
+      "guano",
+      "enriches",
+      "soils"
+    ],
+    [
+      "monitoring bird populations",
+      "provide insights to guide",
+      "conservation efforts"
+    ],
+    [
+      "birds",
+      "play a crucial role in",
+      "ecosystems"
+    ],
+    [
+      "birds",
+      "play",
+      "ecological roles"
+    ],
+    [
+      "nutrients",
+      "come from",
+      "marine environments"
+    ],
+    [
+      "birds",
+      "help keep",
+      "insect populations in check"
+    ],
+    [
+      "bird species",
+      "consume",
+      "fruits"
+    ],
+    [
+      "birds",
+      "play a key role in controlling",
+      "insect populations"
+    ],
+    [
+      "protecting bird populations",
+      "support",
+      "health"
+    ],
+    [
+      "balance",
+      "is part of",
+      "natural systems"
+    ],
+    [
+      "protecting bird populations",
+      "is crucial for maintaining",
+      "biodiversity"
+    ],
+    [
+      "bird species",
+      "are",
+      "important pollinators"
+    ],
+    [
+      "seabirds",
+      "deposit",
+      "nutrients"
+    ],
+    [
+      "protecting bird populations",
+      "support",
+      "resilience"
+    ],
+    [
+      "birds",
+      "contributes to",
+      "biodiversity"
+    ],
+    [
+      "protecting bird populations",
+      "support",
+      "ecosystem services"
+    ],
+    [
+      "ecological roles",
+      "help maintain",
+      "balance"
+    ],
+    [
+      "chemical pesticides",
+      "have harmful effects on",
+      "ecosystems"
+    ],
+    [
+      "seed dispersal",
+      "helps regenerate",
+      "plant populations"
+    ],
+    [
+      "birds",
+      "serve as indicators of",
+      "environmental health"
+    ],
+    [
+      "bird pollinators",
+      "contributes to",
+      "production of seeds"
+    ],
+    [
+      "seed dispersal",
+      "promote",
+      "genetic diversity"
+    ]
+  ],
+  "edges": [
+    "spread",
+    "help cycle",
+    "signal shifts in",
+    "enriches",
+    "redistribute",
+    "help maintain",
+    "promote",
+    "play a key role in controlling",
+    "are",
+    "facilitate",
+    "support",
+    "help keep",
+    "deposit",
+    "reduces the need for",
+    "contributes to",
+    "serve as indicators of",
+    "consume",
+    "is part of",
+    "provide insights to guide",
+    "have harmful effects on",
+    "play",
+    "is crucial for maintaining",
+    "play a crucial role in",
+    "come from",
+    "enable",
+    "helps regenerate"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

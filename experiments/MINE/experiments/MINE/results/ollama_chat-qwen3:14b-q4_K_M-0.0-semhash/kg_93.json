@@ -1,0 +1,210 @@
+{
+  "entities": [
+    "research",
+    "precision agriculture techniques",
+    "sustainable agricultural practices",
+    "environment",
+    "supply chains",
+    "human health",
+    "sustainable farming practices",
+    "rising global temperatures",
+    "efficient irrigation systems",
+    "global agriculture",
+    "Australia",
+    "price spikes",
+    "soil health",
+    "sustainable water management practices",
+    "adaptation",
+    "pests and diseases",
+    "extreme weather events",
+    "crop rotation",
+    "biodiversity",
+    "droughts",
+    "floods",
+    "technology",
+    "precipitation patterns",
+    "evaporation rates",
+    "food shortages",
+    "greenhouse gas emissions",
+    "drought-resistant crop varieties",
+    "crop production",
+    "heatwaves",
+    "California",
+    "shift in growing seasons",
+    "agroforestry",
+    "agroecology",
+    "food security",
+    "Climate change",
+    "innovation",
+    "rainwater harvesting",
+    "livelihoods",
+    "water scarcity",
+    "changing weather patterns",
+    "organic farming"
+  ],
+  "relations": [
+    [
+      "Climate change",
+      "affects",
+      "crop production"
+    ],
+    [
+      "organic farming",
+      "helps reduce",
+      "greenhouse gas emissions"
+    ],
+    [
+      "droughts",
+      "occur in",
+      "California"
+    ],
+    [
+      "droughts",
+      "occur in",
+      "Australia"
+    ],
+    [
+      "Climate change",
+      "affects",
+      "food security"
+    ],
+    [
+      "sustainable agricultural practices",
+      "protect",
+      "biodiversity"
+    ],
+    [
+      "precision agriculture techniques",
+      "helps with",
+      "crop production"
+    ],
+    [
+      "rainwater harvesting",
+      "helps with",
+      "water scarcity"
+    ],
+    [
+      "Climate change",
+      "causes",
+      "shift in growing seasons"
+    ],
+    [
+      "efficient irrigation systems",
+      "helps with",
+      "water scarcity"
+    ],
+    [
+      "Climate change",
+      "presents opportunities for",
+      "adaptation"
+    ],
+    [
+      "sustainable water management practices",
+      "help adapt to",
+      "water scarcity"
+    ],
+    [
+      "drought-resistant crop varieties",
+      "helps with",
+      "crop production"
+    ],
+    [
+      "extreme weather events",
+      "disrupt",
+      "supply chains"
+    ],
+    [
+      "Climate change",
+      "affects",
+      "livelihoods"
+    ],
+    [
+      "rising global temperatures",
+      "leads to",
+      "pests and diseases"
+    ],
+    [
+      "Climate change",
+      "impacts",
+      "global agriculture"
+    ],
+    [
+      "rising global temperatures",
+      "leads to",
+      "heatwaves"
+    ],
+    [
+      "droughts",
+      "impacts",
+      "crop production"
+    ],
+    [
+      "rising global temperatures",
+      "leads to",
+      "floods"
+    ],
+    [
+      "sustainable farming practices",
+      "improve",
+      "soil health"
+    ],
+    [
+      "extreme weather events",
+      "leads to",
+      "food shortages"
+    ],
+    [
+      "extreme weather events",
+      "leads to",
+      "price spikes"
+    ],
+    [
+      "rising global temperatures",
+      "leads to",
+      "droughts"
+    ],
+    [
+      "Climate change",
+      "has impact",
+      "changing weather patterns"
+    ],
+    [
+      "sustainable agricultural practices",
+      "improve",
+      "soil health"
+    ],
+    [
+      "agroecology",
+      "helps reduce",
+      "greenhouse gas emissions"
+    ],
+    [
+      "Climate change",
+      "causes",
+      "pests and diseases"
+    ],
+    [
+      "Climate change",
+      "presents opportunities for",
+      "innovation"
+    ]
+  ],
+  "edges": [
+    "causes",
+    "occur in",
+    "help adapt to",
+    "leads to",
+    "improve",
+    "protect",
+    "has impact",
+    "presents opportunities for",
+    "helps reduce",
+    "helps with",
+    "affects",
+    "impacts",
+    "disrupt"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

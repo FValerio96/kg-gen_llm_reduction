@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Colors impact psychological well-being",
+    "retrieved_context": "cultural contexts affect meanings of colors. colors have an impact on mood. color red lead to excitement. warm colors is associated with warmth. warm colors is associated with energy. warm colors create urgency. environments promote productivity. environments promote creativity. environments promote well-being. warm colors evoke excitement. colors have a profound impact on psychological effects. colors have an impact on mindset. color psychology is the study of how colors influence human behavior and emotions.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Colors evoke emotions and feelings",
+    "retrieved_context": "cultural contexts affect meanings of colors. colors have an impact on mood. color red increase heart rate. color red lead to excitement. warm colors is associated with warmth. warm colors is associated with energy. warm colors create urgency. warm colors evoke excitement. colors have a profound impact on psychological effects. color red lead to arousal. colors have an impact on mindset. color red increase blood pressure. color psychology is the study of how colors influence human behavior and emotions.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Study of colors and human behavior is color psychology",
+    "retrieved_context": "color blue is used in offices. cultural contexts affect meanings of colors. colors have an impact on mood. color blue promote concentration. color blue promote focus. cultural backgrounds influence perception. colors have a profound impact on psychological effects. color blue has calming effect. individual experiences influence perception. color blue is used in bedrooms. colors have an impact on mindset. color psychology is the study of how colors influence human behavior and emotions.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Different colors affect mood, behavior, and physical reactions",
+    "retrieved_context": "color blue is used in offices. cultural contexts affect meanings of colors. colors have an impact on mood. color red lead to excitement. color blue promote concentration. warm colors is associated with warmth. warm colors is associated with energy. warm colors create urgency. color blue promote focus. warm colors evoke excitement. colors have a profound impact on psychological effects. color blue has calming effect. color blue is used in bedrooms. colors have an impact on mindset. color psychology is the study of how colors influence human behavior and emotions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Warm colors like red evoke energy and passion",
+    "retrieved_context": "red is associated with danger. colors have an impact on mood. color red increase heart rate. color red lead to excitement. colors have an impact on mindset. warm colors is associated with warmth. warm colors is associated with energy. warm colors evoke excitement. colors have a profound impact on psychological effects. color red lead to arousal. warm colors create urgency. color red increase blood pressure. color psychology is the study of how colors influence human behavior and emotions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Cool colors like blue evoke calmness and tranquility",
+    "retrieved_context": "color blue is used in offices. cool colors is associated with tranquility. colors have an impact on mood. cool colors is associated with relaxation. color red lead to excitement. color blue promote concentration. color blue promote focus. warm colors is associated with warmth. warm colors is associated with energy. warm colors create urgency. cool colors is associated with calmness. warm colors evoke excitement. colors have a profound impact on psychological effects. color blue has calming effect. color blue is used in bedrooms. colors have an impact on mindset. color psychology is the study of how colors influence human behavior and emotions.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Red can increase heart rate and blood pressure",
+    "retrieved_context": "red is associated with danger. color red increase heart rate. color red lead to excitement. warm colors is associated with warmth. warm colors is associated with energy. warm colors evoke excitement. color red lead to arousal. warm colors create urgency. color red increase blood pressure. color psychology is the study of how colors influence human behavior and emotions.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Blue has a calming effect on the mind and body",
+    "retrieved_context": "color blue is used in offices. color red lead to excitement. color blue promote concentration. color blue promote focus. warm colors is associated with warmth. warm colors is associated with energy. warm colors evoke excitement. color blue has calming effect. color blue is used in bedrooms. warm colors create urgency. color psychology is the study of how colors influence human behavior and emotions.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Yellow is associated with happiness and positivity",
+    "retrieved_context": "color yellow increase serotonin levels. cultural contexts affect meanings of colors. color yellow is associated with cheerfulness. colors have an impact on mood. colors have a profound impact on psychological effects. colors have an impact on mindset. color psychology is the study of how colors influence human behavior and emotions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Yellow increases serotonin levels in the brain",
+    "retrieved_context": "color blue is used in offices. color yellow increase serotonin levels. cultural contexts affect meanings of colors. color blue promote concentration. color blue promote focus. color blue has calming effect. color blue is used in bedrooms. color yellow is associated with cheerfulness. color psychology is the study of how colors influence human behavior and emotions.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Black is associated with power and sophistication",
+    "retrieved_context": "color black is associated with power. cultural contexts affect meanings of colors. colors have an impact on mood. color black is associated with sophistication. color black is associated with authority. colors have a profound impact on psychological effects. color black evoke mystery. colors have an impact on mindset. color black evoke sadness. color psychology is the study of how colors influence human behavior and emotions.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Black can evoke feelings of sadness or mystery",
+    "retrieved_context": "color black is associated with power. color white is associated with innocence. color white is associated with death. color black is associated with sophistication. color white is associated with purity. color black is associated with authority. color white is associated with mourning. color black evoke mystery. color black evoke sadness. color psychology is the study of how colors influence human behavior and emotions.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Individual experiences and cultural backgrounds influence color perception",
+    "retrieved_context": "cultural contexts affect meanings of colors. colors have an impact on mood. cultural backgrounds influence perception. individual experiences influence perception. colors have a profound impact on psychological effects. colors have an impact on mindset. color psychology is the study of how colors influence human behavior and emotions.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Colors have universal associations but meanings can vary culturally",
+    "retrieved_context": "cultural contexts affect meanings of colors. colors have an impact on mood. cultural backgrounds influence perception. colors have a profound impact on psychological effects. individual experiences influence perception. colors have an impact on mindset. color psychology is the study of how colors influence human behavior and emotions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Colors can be used to create environments that promote well-being and productivity",
+    "retrieved_context": "cultural contexts affect meanings of colors. colors have an impact on mood. color red lead to excitement. warm colors is associated with warmth. warm colors is associated with energy. warm colors create urgency. environments promote productivity. environments promote creativity. environments promote well-being. warm colors evoke excitement. colors have a profound impact on psychological effects. colors have an impact on mindset. color psychology is the study of how colors influence human behavior and emotions.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "66.67%"
+  }
+]

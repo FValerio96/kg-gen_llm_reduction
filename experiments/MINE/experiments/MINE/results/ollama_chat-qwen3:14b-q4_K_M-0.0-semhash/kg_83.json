@@ -1,0 +1,236 @@
+{
+  "entities": [
+    "physics",
+    "chromatography",
+    "trace evidence",
+    "toxins",
+    "scientific methods",
+    "Forensic science",
+    "court",
+    "microscopy",
+    "drugs",
+    "physical evidence",
+    "DNA samples",
+    "chemistry",
+    "fingerprints",
+    "fibers",
+    "legal issues",
+    "hair",
+    "criminal justice system",
+    "mass spectrometry",
+    "DNA profiling",
+    "biology",
+    "mathematics",
+    "expert witnesses",
+    "spectroscopy",
+    "forensic scientists",
+    "scanning electron microscopes",
+    "firearms",
+    "tool marks",
+    "crime scene investigation"
+  ],
+  "relations": [
+    [
+      "Forensic science",
+      "combines",
+      "chemistry"
+    ],
+    [
+      "Mass spectrometry",
+      "identifies",
+      "drugs"
+    ],
+    [
+      "Forensic science",
+      "solves",
+      "legal issues"
+    ],
+    [
+      "Forensic science",
+      "combines",
+      "biology"
+    ],
+    [
+      "Scanning electron microscopes",
+      "examine",
+      "trace evidence"
+    ],
+    [
+      "Forensic science",
+      "combines",
+      "mathematics"
+    ],
+    [
+      "Forensic science",
+      "combines",
+      "physics"
+    ],
+    [
+      "Forensic science",
+      "application of",
+      "scientific methods"
+    ],
+    [
+      "Forensic scientists",
+      "play a crucial role in",
+      "crime scene investigation"
+    ],
+    [
+      "Forensic scientists",
+      "use",
+      "scanning electron microscopes"
+    ],
+    [
+      "Physical evidence",
+      "includes",
+      "fingerprints"
+    ],
+    [
+      "Forensic science",
+      "application of",
+      "techniques"
+    ],
+    [
+      "Forensic scientists",
+      "testify as",
+      "expert witnesses"
+    ],
+    [
+      "Forensic scientists",
+      "use",
+      "mass spectrometry"
+    ],
+    [
+      "Mass spectrometry",
+      "identifies",
+      "toxins"
+    ],
+    [
+      "Trace evidence",
+      "includes",
+      "hair"
+    ],
+    [
+      "Forensic scientists",
+      "use",
+      "DNA profiling"
+    ],
+    [
+      "Physical evidence",
+      "includes",
+      "DNA samples"
+    ],
+    [
+      "Forensic scientists",
+      "use",
+      "chromatography"
+    ],
+    [
+      "Forensic scientists",
+      "collect",
+      "physical evidence"
+    ],
+    [
+      "Forensic scientists",
+      "use",
+      "microscopy"
+    ],
+    [
+      "Forensic scientists",
+      "interpret",
+      "evidence"
+    ],
+    [
+      "Trace evidence",
+      "includes",
+      "fibers"
+    ],
+    [
+      "Forensic scientists",
+      "document",
+      "crime scene investigation"
+    ],
+    [
+      "Forensic scientists",
+      "present findings in",
+      "court"
+    ],
+    [
+      "Forensic science",
+      "play a crucial role in",
+      "criminal justice system"
+    ],
+    [
+      "Physical evidence",
+      "includes",
+      "tool marks"
+    ],
+    [
+      "Forensic science",
+      "requires",
+      "technical expertise"
+    ],
+    [
+      "Forensic science",
+      "solves",
+      "crimes"
+    ],
+    [
+      "Forensic science",
+      "requires",
+      "attention to detail"
+    ],
+    [
+      "Forensic scientists",
+      "ensure handling of",
+      "physical evidence"
+    ],
+    [
+      "Forensic scientists",
+      "preserve",
+      "integrity of crime scene"
+    ],
+    [
+      "Physical evidence",
+      "includes",
+      "firearms"
+    ],
+    [
+      "Forensic scientists",
+      "analyze",
+      "physical evidence"
+    ],
+    [
+      "Forensic scientists",
+      "use",
+      "spectroscopy"
+    ],
+    [
+      "Forensic science",
+      "requires",
+      "critical thinking skills"
+    ]
+  ],
+  "edges": [
+    "includes",
+    "solves",
+    "requires",
+    "document",
+    "play a crucial role in",
+    "examine",
+    "present findings in",
+    "combines",
+    "testify as",
+    "application of",
+    "identifies",
+    "ensure handling of",
+    "use",
+    "preserve",
+    "collect",
+    "analyze",
+    "interpret"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

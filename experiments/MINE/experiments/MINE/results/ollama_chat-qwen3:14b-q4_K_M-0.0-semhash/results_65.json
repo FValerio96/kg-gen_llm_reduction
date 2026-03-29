@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Smell is also known as olfaction.",
+    "retrieved_context": "olfactory system connected to limbic system. olfaction detect predators. perfumes designed to evoke emotions. fragrance industry designs colognes. odor molecules enter nasal cavity. olfaction identify mates. olfaction find food. olfaction warn of spoiled food. fragrance industry designs perfumes. olfactory receptors send signals to brain. olfaction guide food choices based on aroma of fresh fruits. odor molecules bind to olfactory receptors. olfactory receptors located in olfactory epithelium. aromatherapy uses essential oils. olfaction guide food choices based on aroma of cooked meals. colognes designed to evoke emotions. olfaction warn of smoke.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Smell influences emotions, memories, and behavior.",
+    "retrieved_context": "olfactory system connected to limbic system. perfumes designed to evoke emotions. fragrance industry designs colognes. odor molecules enter nasal cavity. fragrance industry designs perfumes. olfactory receptors send signals to brain. odor molecules bind to olfactory receptors. olfactory receptors located in olfactory epithelium. aromatherapy uses essential oils. colognes designed to evoke emotions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Odor molecules enter the nasal cavity through the nostrils.",
+    "retrieved_context": "olfactory system connected to limbic system. perfumes designed to evoke emotions. fragrance industry designs colognes. odor molecules enter nasal cavity. fragrance industry designs perfumes. olfactory receptors send signals to brain. odor molecules bind to olfactory receptors. olfactory receptors located in olfactory epithelium. aromatherapy uses essential oils. colognes designed to evoke emotions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Olfactory receptors are located in the olfactory epithelium.",
+    "retrieved_context": "olfactory system connected to limbic system. perfumes designed to evoke emotions. fragrance industry designs colognes. odor molecules enter nasal cavity. fragrance industry designs perfumes. olfactory receptors send signals to brain. odor molecules bind to olfactory receptors. olfactory receptors located in olfactory epithelium. aromatherapy uses essential oils. colognes designed to evoke emotions.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Each receptor is sensitive to specific odor molecules.",
+    "retrieved_context": "olfactory system connected to limbic system. perfumes designed to evoke emotions. fragrance industry designs colognes. odor molecules enter nasal cavity. fragrance industry designs perfumes. olfactory receptors send signals to brain. odor molecules bind to olfactory receptors. olfactory receptors located in olfactory epithelium. aromatherapy uses essential oils. colognes designed to evoke emotions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Odor molecules trigger chemical reactions in the brain.",
+    "retrieved_context": "olfactory system connected to limbic system. perfumes designed to evoke emotions. fragrance industry designs colognes. odor molecules enter nasal cavity. fragrance industry designs perfumes. olfactory receptors send signals to brain. odor molecules bind to olfactory receptors. olfactory receptors located in olfactory epithelium. aromatherapy uses essential oils. colognes designed to evoke emotions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Early humans relied on smell to detect predators and find food.",
+    "retrieved_context": "olfactory system connected to limbic system. olfaction detect predators. perfumes designed to evoke emotions. fragrance industry designs colognes. odor molecules enter nasal cavity. olfaction identify mates. olfaction find food. olfaction warn of spoiled food. fragrance industry designs perfumes. olfactory receptors send signals to brain. olfaction guide food choices based on aroma of fresh fruits. odor molecules bind to olfactory receptors. olfactory receptors located in olfactory epithelium. olfaction guide food choices based on aroma of cooked meals. colognes designed to evoke emotions. olfaction warn of smoke.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Our sense of smell warns us of danger, like spoiled food.",
+    "retrieved_context": "olfactory system connected to limbic system. olfaction detect predators. olfaction identify mates. odor molecules enter nasal cavity. olfaction find food. olfaction warn of spoiled food. olfaction guide food choices based on aroma of fresh fruits. olfactory receptors send signals to brain. odor molecules bind to olfactory receptors. olfactory receptors located in olfactory epithelium. aromatherapy uses essential oils. olfaction guide food choices based on aroma of cooked meals. olfaction warn of smoke.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Smells can trigger memories more vividly than other cues.",
+    "retrieved_context": "olfactory system connected to limbic system. perfumes designed to evoke emotions. fragrance industry designs colognes. odor molecules enter nasal cavity. fragrance industry designs perfumes. olfactory receptors send signals to brain. odor molecules bind to olfactory receptors. olfactory receptors located in olfactory epithelium. aromatherapy uses essential oils. colognes designed to evoke emotions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The limbic system is responsible for emotions and memories.",
+    "retrieved_context": "olfactory system connected to limbic system. perfumes designed to evoke emotions. fragrance industry designs colognes. odor molecules enter nasal cavity. fragrance industry designs perfumes. olfactory receptors send signals to brain. odor molecules bind to olfactory receptors. olfactory receptors located in olfactory epithelium. lavender used for relaxation. colognes designed to evoke emotions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Aromatherapy uses essential oils for physical and psychological well-being.",
+    "retrieved_context": "olfactory system connected to limbic system. perfumes designed to evoke emotions. fragrance industry designs colognes. fragrance industry designs perfumes. aromatherapy uses essential oils. lavender used for relaxation. colognes designed to evoke emotions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Certain scents can help people with Alzheimer's recall memories.",
+    "retrieved_context": "perfumes designed to evoke emotions. fragrance industry designs colognes. odor molecules enter nasal cavity. fragrance industry designs perfumes. olfactory receptors send signals to brain. aromatherapy uses essential oils. odor molecules bind to olfactory receptors. olfactory receptors located in olfactory epithelium. lavender used for relaxation. colognes designed to evoke emotions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Different cultures have unique preferences for scents.",
+    "retrieved_context": "olfactory system connected to limbic system. perfumes designed to evoke emotions. fragrance industry designs colognes. odor molecules enter nasal cavity. fragrance industry designs perfumes. olfactory receptors send signals to brain. aromatherapy uses essential oils. odor molecules bind to olfactory receptors. olfactory receptors located in olfactory epithelium. colognes designed to evoke emotions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Scents can influence perceptions, moods, and attraction in social settings.",
+    "retrieved_context": "olfactory system connected to limbic system. perfumes designed to evoke emotions. fragrance industry designs colognes. odor molecules enter nasal cavity. fragrance industry designs perfumes. olfactory receptors send signals to brain. aromatherapy uses essential oils. odor molecules bind to olfactory receptors. olfactory receptors located in olfactory epithelium. colognes designed to evoke emotions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The fragrance industry is a multi-billion-dollar business.",
+    "retrieved_context": "olfactory system connected to limbic system. perfumes designed to evoke emotions. fragrance industry designs colognes. odor molecules enter nasal cavity. fragrance industry designs perfumes. olfactory receptors send signals to brain. aromatherapy uses essential oils. odor molecules bind to olfactory receptors. olfactory receptors located in olfactory epithelium. lavender used for relaxation. colognes designed to evoke emotions.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "20.00%"
+  }
+]

@@ -1,0 +1,364 @@
+{
+  "entities": [
+    "chemical signals",
+    "preserving the delicate balance of nature",
+    "herbivores",
+    "organisms in their surroundings",
+    "sugars",
+    "pollinators",
+    "root exudates",
+    "organisms",
+    "ecosystems",
+    "vibrations",
+    "defensive chemicals",
+    "underground fungal threads",
+    "nitrogen-fixing bacteria",
+    "cooperation",
+    "sustainable ecosystem",
+    "nutrients",
+    "ecological balance",
+    "adaptation",
+    "interconnectedness",
+    "nectar",
+    "plant-to-plant signaling",
+    "survival",
+    "complex networks",
+    "rhizosphere communication",
+    "mycorrhizal networks",
+    "physical cues",
+    "microbes",
+    "volatile organic compounds (VOCs)",
+    "resilience",
+    "mutual support",
+    "rhizosphere",
+    "beneficial microbes",
+    "plants",
+    "pollen",
+    "mutualistic relationships",
+    "water",
+    "environmental changes",
+    "mycorrhizal fungi",
+    "interactions",
+    "symbiotic relationships",
+    "dynamic ways",
+    "communication",
+    "growth",
+    "touch"
+  ],
+  "relations": [
+    [
+      "plants",
+      "adapt to",
+      "environmental changes"
+    ],
+    [
+      "beneficial microbes",
+      "include",
+      "nitrogen-fixing bacteria"
+    ],
+    [
+      "plant-to-plant signaling",
+      "helps plants coordinate responses to",
+      "environmental changes"
+    ],
+    [
+      "plants",
+      "detect",
+      "vibrations"
+    ],
+    [
+      "mycorrhizal networks",
+      "enable exchange of",
+      "water"
+    ],
+    [
+      "mycorrhizal networks",
+      "enable exchange of",
+      "chemical signals"
+    ],
+    [
+      "mutualistic relationships",
+      "benefit",
+      "pollinators"
+    ],
+    [
+      "plants",
+      "demonstrate",
+      "mutual support"
+    ],
+    [
+      "beneficial microbes",
+      "include",
+      "mycorrhizal fungi"
+    ],
+    [
+      "plants",
+      "enhance",
+      "growth"
+    ],
+    [
+      "plants",
+      "form",
+      "symbiotic relationships"
+    ],
+    [
+      "plants",
+      "increase production of",
+      "defensive chemicals"
+    ],
+    [
+      "plants",
+      "exchange",
+      "chemical signals"
+    ],
+    [
+      "plants",
+      "release",
+      "volatile organic compounds (VOCs)"
+    ],
+    [
+      "plants",
+      "transfer resources through",
+      "mycorrhizal networks"
+    ],
+    [
+      "plants",
+      "interact with",
+      "microbes"
+    ],
+    [
+      "plants",
+      "use",
+      "underground fungal threads"
+    ],
+    [
+      "plants",
+      "interact with",
+      "organisms in their surroundings"
+    ],
+    [
+      "plants",
+      "thrive in",
+      "ecosystems"
+    ],
+    [
+      "plants",
+      "support",
+      "interconnectedness"
+    ],
+    [
+      "mycorrhizal networks",
+      "enable exchange of",
+      "nutrients"
+    ],
+    [
+      "plants",
+      "require",
+      "nutrients"
+    ],
+    [
+      "plants",
+      "respond to",
+      "environmental changes"
+    ],
+    [
+      "symbiotic relationships",
+      "benefit",
+      "plants"
+    ],
+    [
+      "plants",
+      "exchange",
+      "nutrients"
+    ],
+    [
+      "plants",
+      "form",
+      "mutualistic relationships"
+    ],
+    [
+      "plants",
+      "contribute to",
+      "preserving the delicate balance of nature"
+    ],
+    [
+      "plants",
+      "enhance",
+      "resilience"
+    ],
+    [
+      "plants",
+      "participate in",
+      "complex networks"
+    ],
+    [
+      "plants",
+      "contribute to",
+      "ecological balance"
+    ],
+    [
+      "plants",
+      "survive in",
+      "ecosystems"
+    ],
+    [
+      "symbiotic relationships",
+      "benefit",
+      "microbes"
+    ],
+    [
+      "rhizosphere communication",
+      "involves",
+      "root exudates"
+    ],
+    [
+      "plants",
+      "engage in",
+      "rhizosphere communication"
+    ],
+    [
+      "rhizosphere communication",
+      "involves",
+      "beneficial microbes"
+    ],
+    [
+      "pollinators",
+      "receive",
+      "nectar"
+    ],
+    [
+      "volatile organic compounds (VOCs)",
+      "warn",
+      "plants"
+    ],
+    [
+      "plants",
+      "release",
+      "root exudates"
+    ],
+    [
+      "plants",
+      "form",
+      "dynamic ways"
+    ],
+    [
+      "plants",
+      "form",
+      "cooperation"
+    ],
+    [
+      "pollinators",
+      "receive",
+      "pollen"
+    ],
+    [
+      "plants",
+      "contribute to",
+      "sustainable ecosystem"
+    ],
+    [
+      "plants",
+      "require",
+      "rhizosphere"
+    ],
+    [
+      "plants",
+      "release",
+      "defensive chemicals"
+    ],
+    [
+      "plants",
+      "require",
+      "sugars"
+    ],
+    [
+      "plants",
+      "use",
+      "communication"
+    ],
+    [
+      "plants",
+      "require",
+      "water"
+    ],
+    [
+      "plants",
+      "use",
+      "mycorrhizal networks"
+    ],
+    [
+      "plants",
+      "demonstrate",
+      "cooperation"
+    ],
+    [
+      "plants",
+      "form",
+      "mutual support"
+    ],
+    [
+      "root exudates",
+      "attract",
+      "beneficial microbes"
+    ],
+    [
+      "plants",
+      "release chemicals to attract",
+      "pollinators"
+    ],
+    [
+      "volatile organic compounds (VOCs)",
+      "are",
+      "chemical signals"
+    ],
+    [
+      "mutualistic relationships",
+      "benefit",
+      "plants"
+    ],
+    [
+      "plants",
+      "detect",
+      "touch"
+    ],
+    [
+      "plants",
+      "exchange",
+      "water"
+    ]
+  ],
+  "edges": [
+    "interact with",
+    "attract",
+    "release chemicals to attract",
+    "contribute to",
+    "thrive in",
+    "are",
+    "detect",
+    "enhance",
+    "transfer resources through",
+    "support",
+    "survive in",
+    "respond to",
+    "increase production of",
+    "release",
+    "enable exchange of",
+    "demonstrate",
+    "require",
+    "form",
+    "use",
+    "include",
+    "helps plants coordinate responses to",
+    "benefit",
+    "warn",
+    "receive",
+    "adapt to",
+    "involves",
+    "participate in",
+    "exchange",
+    "engage in"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

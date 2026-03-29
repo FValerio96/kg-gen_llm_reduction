@@ -1,0 +1,355 @@
+{
+  "entities": [
+    "powerful punch",
+    "overlapping scales",
+    "deep-sea dweller",
+    "resilience of life",
+    "Mexico",
+    "regenerative capacity",
+    "prey",
+    "elongated middle finger",
+    "bird",
+    "nails",
+    "tight ball",
+    "tree bark",
+    "hollow chambers",
+    "brain",
+    "barreleye fish",
+    "mantis shrimp",
+    "spinal cord",
+    "keratin",
+    "aye-aye",
+    "club-like appendage",
+    "scientists",
+    "trafficked animals",
+    "efficient gliding",
+    "axolotl",
+    "diversity of adaptations",
+    "tropical waters",
+    "common swift",
+    "lemur",
+    "pangolin",
+    "reduced muscle mass",
+    "human hair",
+    "unique wing shape",
+    "tubular eyes",
+    "protective scales",
+    "surgical precision",
+    "harsh conditions",
+    "insects",
+    "extraordinary flying abilities",
+    "medicinal properties",
+    "crustacean",
+    "salamander",
+    "medical treatments",
+    "transparent head",
+    "energy conservation",
+    "evolution",
+    "crabs",
+    ".22 caliber bullet",
+    "mollusks",
+    "Madagascar",
+    "natural world",
+    "tail",
+    "migration",
+    "limbs"
+  ],
+  "relations": [
+    [
+      "protective scales",
+      "are made of",
+      "keratin"
+    ],
+    [
+      "mantis shrimp",
+      "breaks open",
+      "crabs"
+    ],
+    [
+      "evolution",
+      "is studied through",
+      "animal adaptations"
+    ],
+    [
+      "common swift",
+      "has",
+      "unique wing shape"
+    ],
+    [
+      "axolotl",
+      "has",
+      "regenerative capacity"
+    ],
+    [
+      "mantis shrimp",
+      "is a",
+      "crustacean"
+    ],
+    [
+      "unique wing shape",
+      "allows for",
+      "efficient gliding"
+    ],
+    [
+      "common swift",
+      "can stay aloft for months",
+      "feeding on insects"
+    ],
+    [
+      "pangolin",
+      "has",
+      "protective scales"
+    ],
+    [
+      "axolotl",
+      "is native to",
+      "Mexico"
+    ],
+    [
+      "axolotl",
+      "can regenerate",
+      "spinal cord"
+    ],
+    [
+      "axolotl",
+      "can regenerate",
+      "tail"
+    ],
+    [
+      "mantis shrimp",
+      "can strike with force of",
+      ".22 caliber bullet"
+    ],
+    [
+      "elongated middle finger",
+      "is used to",
+      "extract insects"
+    ],
+    [
+      "scientists",
+      "study",
+      "regenerative capacity"
+    ],
+    [
+      "scientists",
+      "hope to unlock",
+      "medical treatments"
+    ],
+    [
+      "common swift",
+      "undertakes",
+      "migration"
+    ],
+    [
+      "elongated middle finger",
+      "taps on",
+      "tree bark"
+    ],
+    [
+      "mantis shrimp",
+      "has",
+      "powerful punch"
+    ],
+    [
+      "keratin",
+      "is found in",
+      "nails"
+    ],
+    [
+      "aye-aye",
+      "is native to",
+      "Madagascar"
+    ],
+    [
+      "axolotl",
+      "can regenerate",
+      "brain"
+    ],
+    [
+      "aye-aye",
+      "has",
+      "elongated middle finger"
+    ],
+    [
+      "medicinal properties",
+      "are believed in",
+      "protective scales"
+    ],
+    [
+      "pangolin",
+      "is a",
+      "trafficked animals"
+    ],
+    [
+      "transparent head",
+      "helps avoid detection by",
+      "predators"
+    ],
+    [
+      "elongated middle finger",
+      "uses",
+      "surgical precision"
+    ],
+    [
+      "barreleye fish",
+      "has",
+      "transparent head"
+    ],
+    [
+      "aye-aye",
+      "is a",
+      "lemur"
+    ],
+    [
+      "common swift",
+      "has",
+      "extraordinary flying abilities"
+    ],
+    [
+      "elongated middle finger",
+      "hooks out",
+      "insects"
+    ],
+    [
+      "axolotl",
+      "is a type of",
+      "salamander"
+    ],
+    [
+      "keratin",
+      "is found in",
+      "human hair"
+    ],
+    [
+      "migration",
+      "requires",
+      "energy conservation"
+    ],
+    [
+      "mantis shrimp",
+      "is found in",
+      "tropical waters"
+    ],
+    [
+      "barreleye fish",
+      "has",
+      "tubular eyes"
+    ],
+    [
+      "common swift",
+      "is a",
+      "bird"
+    ],
+    [
+      "axolotl",
+      "can regenerate",
+      "limbs"
+    ],
+    [
+      "barreleye fish",
+      "can see",
+      "prey"
+    ],
+    [
+      "elongated middle finger",
+      "detects",
+      "hollow chambers"
+    ],
+    [
+      "mantis shrimp",
+      "uses",
+      "club-like appendage"
+    ],
+    [
+      "trafficked animals",
+      "are due to",
+      "medicinal properties"
+    ],
+    [
+      "barreleye fish",
+      "is a",
+      "deep-sea dweller"
+    ],
+    [
+      "tubular eyes",
+      "point",
+      "upward"
+    ],
+    [
+      "pangolin",
+      "has",
+      "overlapping scales"
+    ],
+    [
+      "natural world",
+      "is full of",
+      "diversity of adaptations"
+    ],
+    [
+      "common swift",
+      "has",
+      "reduced muscle mass"
+    ],
+    [
+      "scientists",
+      "gain insights into",
+      "complexities of evolution"
+    ],
+    [
+      "pangolin",
+      "curls into",
+      "tight ball"
+    ],
+    [
+      "migration",
+      "involves",
+      "insects"
+    ],
+    [
+      "animal kingdom",
+      "shows",
+      "resilience of life"
+    ],
+    [
+      "mantis shrimp",
+      "breaks open",
+      "mollusks"
+    ]
+  ],
+  "edges": [
+    "allows for",
+    "are made of",
+    "is a type of",
+    "taps on",
+    "has",
+    "is a",
+    "are due to",
+    "undertakes",
+    "can strike with force of",
+    "requires",
+    "are believed in",
+    "shows",
+    "gain insights into",
+    "can regenerate",
+    "is full of",
+    "breaks open",
+    "is used to",
+    "is native to",
+    "hooks out",
+    "helps avoid detection by",
+    "curls into",
+    "is found in",
+    "is studied through",
+    "study",
+    "detects",
+    "can see",
+    "point",
+    "uses",
+    "involves",
+    "hope to unlock",
+    "can stay aloft for months"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

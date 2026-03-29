@@ -1,0 +1,257 @@
+{
+  "entities": [
+    "immune function",
+    "psychological processes",
+    "stress",
+    "group settings",
+    "laughter",
+    "empathy",
+    "mockery",
+    "body language",
+    "cardiovascular health",
+    "vocalizations",
+    "genuine connection",
+    "facial expressions",
+    "well-being",
+    "embarrassment",
+    "diversity",
+    "social cognition",
+    "connection",
+    "endorphins",
+    "lung capacity",
+    "mirror neurons",
+    "harmonious and compassionate society",
+    "community",
+    "respectful and inclusive laughter",
+    "social relationships",
+    "brain imaging techniques",
+    "ridicule",
+    "cognitive processes",
+    "nonverbal cues",
+    "functional magnetic resonance imaging (fMRI)",
+    "exclusion",
+    "shame",
+    "social bonding tool",
+    "blood pressure",
+    "teamwork",
+    "reward",
+    "emotional contagion",
+    "emotion regulation",
+    "physiological processes",
+    "alienation",
+    "social bonds"
+  ],
+  "relations": [
+    [
+      "laughter",
+      "transcends",
+      "cultural differences"
+    ],
+    [
+      "exclusion",
+      "leads to",
+      "alienation"
+    ],
+    [
+      "mockery",
+      "leads to",
+      "embarrassment"
+    ],
+    [
+      "respectful and inclusive laughter",
+      "promotes",
+      "genuine connection"
+    ],
+    [
+      "laughter",
+      "lowers",
+      "blood pressure"
+    ],
+    [
+      "nonverbal cues",
+      "includes",
+      "vocalizations"
+    ],
+    [
+      "mirror neurons",
+      "are activated by",
+      "laughter"
+    ],
+    [
+      "contagious laughter",
+      "involves",
+      "physiological processes"
+    ],
+    [
+      "nonverbal cues",
+      "includes",
+      "facial expressions"
+    ],
+    [
+      "emotional contagion",
+      "uses",
+      "nonverbal cues"
+    ],
+    [
+      "laughter",
+      "can be used as a tool for",
+      "exclusion"
+    ],
+    [
+      "laughter",
+      "improves",
+      "well-being"
+    ],
+    [
+      "brain imaging techniques",
+      "includes",
+      "functional magnetic resonance imaging (fMRI)"
+    ],
+    [
+      "laughter",
+      "activates",
+      "mirror neurons"
+    ],
+    [
+      "laughter",
+      "enhances",
+      "empathy"
+    ],
+    [
+      "shared laughter",
+      "strengthens",
+      "social bonds"
+    ],
+    [
+      "laughter",
+      "is a form of",
+      "emotional contagion"
+    ],
+    [
+      "laughter",
+      "can be used as a tool for",
+      "mockery"
+    ],
+    [
+      "laughter",
+      "increases",
+      "lung capacity"
+    ],
+    [
+      "contagious laughter",
+      "involves",
+      "psychological processes"
+    ],
+    [
+      "laughter",
+      "improves",
+      "immune function"
+    ],
+    [
+      "ridicule",
+      "leads to",
+      "shame"
+    ],
+    [
+      "laughter",
+      "reduces",
+      "stress"
+    ],
+    [
+      "shared laughter",
+      "fosters",
+      "teamwork"
+    ],
+    [
+      "nonverbal cues",
+      "includes",
+      "body language"
+    ],
+    [
+      "laughter",
+      "improves",
+      "cardiovascular health"
+    ],
+    [
+      "laughter",
+      "can be used as a tool for",
+      "ridicule"
+    ],
+    [
+      "respectful and inclusive laughter",
+      "celebrates",
+      "diversity"
+    ],
+    [
+      "laughter",
+      "transcends",
+      "language barriers"
+    ],
+    [
+      "genuine connection",
+      "leads to",
+      "harmonious and compassionate society"
+    ],
+    [
+      "contagious laughter",
+      "enhances",
+      "social relationships"
+    ],
+    [
+      "contagious laughter",
+      "promotes",
+      "community"
+    ],
+    [
+      "laughter",
+      "is",
+      "social bonding tool"
+    ],
+    [
+      "functional magnetic resonance imaging (fMRI)",
+      "is a type of",
+      "brain imaging techniques"
+    ],
+    [
+      "contagious laughter",
+      "involves",
+      "cognitive processes"
+    ],
+    [
+      "laughter",
+      "promotes",
+      "connection"
+    ],
+    [
+      "laughter",
+      "releases",
+      "endorphins"
+    ]
+  ],
+  "edges": [
+    "fosters",
+    "strengthens",
+    "leads to",
+    "is a type of",
+    "promotes",
+    "is a form of",
+    "improves",
+    "includes",
+    "can be used as a tool for",
+    "is",
+    "releases",
+    "transcends",
+    "celebrates",
+    "activates",
+    "are activated by",
+    "enhances",
+    "uses",
+    "involves",
+    "lowers",
+    "reduces",
+    "increases"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

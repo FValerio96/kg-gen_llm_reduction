@@ -1,0 +1,191 @@
+{
+  "entities": [
+    "chrysalis",
+    "molting",
+    "biodiversity",
+    "nectar",
+    "wings",
+    "proboscis",
+    "adult",
+    "caterpillar",
+    "ecosystem",
+    "pollination",
+    "host plants",
+    "metamorphosis",
+    "egg",
+    "pupa",
+    "leaves",
+    "butterfly",
+    "antennae",
+    "reproduction",
+    "predators",
+    "larva",
+    "flowers",
+    "hairs",
+    "spines",
+    "twigs",
+    "camouflage"
+  ],
+  "relations": [
+    [
+      "proboscis",
+      "feeds on",
+      "nectar"
+    ],
+    [
+      "adult",
+      "contributes to",
+      "pollination"
+    ],
+    [
+      "adult",
+      "has",
+      "wings"
+    ],
+    [
+      "larva",
+      "is known as",
+      "caterpillar"
+    ],
+    [
+      "metamorphosis",
+      "results in",
+      "adult"
+    ],
+    [
+      "nectar",
+      "is found in",
+      "flowers"
+    ],
+    [
+      "butterfly",
+      "undergoes life cycle stages",
+      "adult"
+    ],
+    [
+      "caterpillar",
+      "has",
+      "leaves"
+    ],
+    [
+      "caterpillar",
+      "feeds on",
+      "leaves"
+    ],
+    [
+      "caterpillar",
+      "contributes to",
+      "pollination"
+    ],
+    [
+      "pollination",
+      "supports",
+      "reproduction"
+    ],
+    [
+      "caterpillar",
+      "has",
+      "twigs"
+    ],
+    [
+      "egg",
+      "hatches into",
+      "larva"
+    ],
+    [
+      "caterpillar",
+      "contributes to",
+      "ecosystem"
+    ],
+    [
+      "adult",
+      "is prey for",
+      "predators"
+    ],
+    [
+      "pollination",
+      "supports",
+      "biodiversity"
+    ],
+    [
+      "adult",
+      "uses",
+      "proboscis"
+    ],
+    [
+      "caterpillar",
+      "forms",
+      "chrysalis"
+    ],
+    [
+      "butterfly",
+      "undergoes life cycle stages",
+      "egg"
+    ],
+    [
+      "chrysalis",
+      "undergoes",
+      "metamorphosis"
+    ],
+    [
+      "butterfly",
+      "undergoes life cycle stages",
+      "larva"
+    ],
+    [
+      "caterpillar",
+      "undergoes",
+      "molting"
+    ],
+    [
+      "butterfly",
+      "reproduces by laying eggs on",
+      "host plants"
+    ],
+    [
+      "caterpillar",
+      "has",
+      "hairs"
+    ],
+    [
+      "butterfly",
+      "undergoes life cycle stages",
+      "pupa"
+    ],
+    [
+      "caterpillar",
+      "has",
+      "spines"
+    ],
+    [
+      "butterfly",
+      "lay eggs on",
+      "host plants"
+    ],
+    [
+      "adult",
+      "has",
+      "antennae"
+    ]
+  ],
+  "edges": [
+    "reproduces by laying eggs on",
+    "is prey for",
+    "is found in",
+    "is known as",
+    "forms",
+    "lay eggs on",
+    "contributes to",
+    "hatches into",
+    "has",
+    "undergoes life cycle stages",
+    "supports",
+    "undergoes",
+    "results in",
+    "uses",
+    "feeds on"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

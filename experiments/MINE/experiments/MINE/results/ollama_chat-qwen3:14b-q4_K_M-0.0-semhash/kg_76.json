@@ -1,0 +1,354 @@
+{
+  "entities": [
+    "environment",
+    "city layout",
+    "sleek lines",
+    "glass walls",
+    "functional",
+    "social cohesion",
+    "climate change",
+    "pedestrian safety",
+    "domed roof",
+    "crime",
+    "social unrest",
+    "social interaction",
+    "tourism",
+    "architectural style",
+    "air quality",
+    "cities",
+    "architects",
+    "society",
+    "public spaces",
+    "green spaces",
+    "neglected buildings",
+    "sustainability",
+    "well-designed homes",
+    "urban forests",
+    "social isolation",
+    "Sydney Opera House",
+    "modernist library",
+    "wildlife habitat",
+    "poorly designed housing",
+    "carbon footprint",
+    "sidewalks",
+    "neighborhoods",
+    "resilient society",
+    "urban heat islands",
+    "revenue",
+    "grand columns",
+    "residential areas",
+    "sustainable materials",
+    "community engagement",
+    "government offices",
+    "high-quality materials",
+    "parks",
+    "communities",
+    "local economy",
+    "streets",
+    "connectivity",
+    "homes",
+    "narrow sidewalks",
+    "individuals",
+    "tourist attractions",
+    "Burj Khalifa",
+    "aesthetically pleasing",
+    "built environments",
+    "seating",
+    "public buildings",
+    "heavy traffic",
+    "technologies",
+    "pride",
+    "urban blight",
+    "ownership",
+    "jobs",
+    "economically sustainable",
+    "museums",
+    "Architecture",
+    "socially equitable",
+    "quality of life",
+    "libraries",
+    "schools",
+    "inclusive society",
+    "investment",
+    "energy-efficient buildings",
+    "economic development",
+    "economic decline",
+    "greenhouse gas emissions",
+    "energy consumption",
+    "greenery",
+    "environmentally responsible",
+    "public squares"
+  ],
+  "relations": [
+    [
+      "well-designed homes",
+      "lead to",
+      "social cohesion"
+    ],
+    [
+      "architectural style",
+      "conveys",
+      "authority"
+    ],
+    [
+      "poorly planned street",
+      "creates barriers to",
+      "pedestrian safety"
+    ],
+    [
+      "neglected buildings",
+      "lead to",
+      "social unrest"
+    ],
+    [
+      "neglected buildings",
+      "deter",
+      "investment"
+    ],
+    [
+      "public buildings",
+      "include",
+      "libraries"
+    ],
+    [
+      "modernist library",
+      "has",
+      "glass walls"
+    ],
+    [
+      "architectural style",
+      "conveys",
+      "modernity"
+    ],
+    [
+      "modernist library",
+      "has",
+      "sleek lines"
+    ],
+    [
+      "neglected buildings",
+      "contribute to",
+      "urban blight"
+    ],
+    [
+      "architecture",
+      "influences",
+      "commercial areas"
+    ],
+    [
+      "built environments",
+      "should be",
+      "environmentally responsible"
+    ],
+    [
+      "well-designed buildings",
+      "attract",
+      "tourism"
+    ],
+    [
+      "poorly designed housing",
+      "contribute to",
+      "social isolation"
+    ],
+    [
+      "poorly planned street",
+      "creates barriers to",
+      "connectivity"
+    ],
+    [
+      "Architecture",
+      "influences",
+      "individuals"
+    ],
+    [
+      "well-designed homes",
+      "promote",
+      "pride"
+    ],
+    [
+      "architecture",
+      "influences",
+      "residential areas"
+    ],
+    [
+      "well-designed buildings",
+      "attract",
+      "investment"
+    ],
+    [
+      "city layout",
+      "influences",
+      "pedestrian safety"
+    ],
+    [
+      "poorly designed housing",
+      "contribute to",
+      "crime"
+    ],
+    [
+      "built environments",
+      "should be",
+      "economically sustainable"
+    ],
+    [
+      "tourist attractions",
+      "generate revenue for",
+      "cities"
+    ],
+    [
+      "well-designed homes",
+      "lead to",
+      "communities"
+    ],
+    [
+      "neglected buildings",
+      "lead to",
+      "economic decline"
+    ],
+    [
+      "public buildings",
+      "include",
+      "museums"
+    ],
+    [
+      "energy-efficient buildings",
+      "mitigate",
+      "climate change"
+    ],
+    [
+      "public buildings",
+      "include",
+      "government offices"
+    ],
+    [
+      "city layout",
+      "influences",
+      "connectivity"
+    ],
+    [
+      "Sydney Opera House",
+      "is a",
+      "tourist attraction"
+    ],
+    [
+      "Burj Khalifa",
+      "is a",
+      "tourist attraction"
+    ],
+    [
+      "architecture",
+      "influences",
+      "public spaces"
+    ],
+    [
+      "energy-efficient buildings",
+      "reduce",
+      "carbon footprint"
+    ],
+    [
+      "public buildings",
+      "include",
+      "schools"
+    ],
+    [
+      "well-designed buildings",
+      "boost",
+      "local economy"
+    ],
+    [
+      "government building",
+      "has",
+      "domed roof"
+    ],
+    [
+      "well-designed homes",
+      "promote",
+      "ownership"
+    ],
+    [
+      "green spaces",
+      "reduce",
+      "urban heat islands"
+    ],
+    [
+      "government building",
+      "has",
+      "grand columns"
+    ],
+    [
+      "green spaces",
+      "improve",
+      "air quality"
+    ],
+    [
+      "Architecture",
+      "influences",
+      "communities"
+    ],
+    [
+      "green spaces",
+      "enhance",
+      "quality of life"
+    ],
+    [
+      "architectural style",
+      "conveys",
+      "tradition"
+    ],
+    [
+      "built environments",
+      "should be",
+      "socially equitable"
+    ],
+    [
+      "Architecture",
+      "influences",
+      "society"
+    ],
+    [
+      "city layout",
+      "influences",
+      "movement through urban spaces"
+    ],
+    [
+      "green spaces",
+      "provide",
+      "wildlife habitat"
+    ],
+    [
+      "architecture",
+      "influences",
+      "built environments"
+    ],
+    [
+      "public buildings",
+      "serve as symbols of",
+      "society's values"
+    ]
+  ],
+  "edges": [
+    "lead to",
+    "attract",
+    "has",
+    "is a",
+    "conveys",
+    "contribute to",
+    "promote",
+    "enhance",
+    "provide",
+    "creates barriers to",
+    "boost",
+    "influences",
+    "reduce",
+    "deter",
+    "generate revenue for",
+    "mitigate",
+    "include",
+    "serve as symbols of",
+    "should be",
+    "improve"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,212 @@
+{
+  "entities": [
+    "decision-making",
+    "neocortex",
+    "cognitive performance",
+    "navigating the world",
+    "memory consolidation",
+    "procedural memories",
+    "synapses",
+    "electroencephalography (EEG)",
+    "sleep",
+    "synaptic plasticity",
+    "motor cortex",
+    "memory traces",
+    "memory formation",
+    "well-being",
+    "encoding",
+    "attention",
+    "storage",
+    "episodic memories",
+    "cerebellum",
+    "long-term potentiation",
+    "cognitive processes",
+    "daily functioning",
+    "prefrontal cortex",
+    "emotion",
+    "memory disorders",
+    "retrieval",
+    "functional magnetic resonance imaging (fMRI)",
+    "amygdala",
+    "hippocampus",
+    "limbic structures",
+    "learning"
+  ],
+  "relations": [
+    [
+      "hippocampus",
+      "is involved in",
+      "memory consolidation"
+    ],
+    [
+      "memory formation",
+      "is essential for",
+      "daily functioning"
+    ],
+    [
+      "hippocampus",
+      "is central hub for",
+      "memory processing"
+    ],
+    [
+      "sleep",
+      "plays vital role in",
+      "memory consolidation"
+    ],
+    [
+      "amygdala",
+      "are activated by",
+      "emotion"
+    ],
+    [
+      "cerebellum",
+      "stores",
+      "procedural memories"
+    ],
+    [
+      "memory formation",
+      "has component",
+      "encoding"
+    ],
+    [
+      "storage",
+      "involves formation of",
+      "memory traces"
+    ],
+    [
+      "memory disorders",
+      "are related to",
+      "cognitive processes"
+    ],
+    [
+      "memory formation",
+      "is crucial for",
+      "navigating the world"
+    ],
+    [
+      "electroencephalography (EEG)",
+      "is used in",
+      "memory formation"
+    ],
+    [
+      "hippocampus",
+      "plays critical role in",
+      "memory formation"
+    ],
+    [
+      "memory consolidation",
+      "involves transfer to",
+      "hippocampus"
+    ],
+    [
+      "memory formation",
+      "involves",
+      "retrieval"
+    ],
+    [
+      "memory formation",
+      "is crucial for",
+      "decision-making"
+    ],
+    [
+      "synapses",
+      "are strengthened through",
+      "long-term potentiation"
+    ],
+    [
+      "cognitive performance",
+      "is enhanced by",
+      "memory formation"
+    ],
+    [
+      "memory consolidation",
+      "is part of",
+      "memory formation"
+    ],
+    [
+      "emotion",
+      "enhances",
+      "memory encoding"
+    ],
+    [
+      "functional magnetic resonance imaging (fMRI)",
+      "is used in",
+      "memory formation"
+    ],
+    [
+      "memory formation",
+      "is crucial for",
+      "learning"
+    ],
+    [
+      "memory formation",
+      "is essential for",
+      "well-being"
+    ],
+    [
+      "synaptic plasticity",
+      "allows modification of",
+      "synapses"
+    ],
+    [
+      "hippocampus",
+      "stores",
+      "episodic memories"
+    ],
+    [
+      "attention",
+      "is critical for",
+      "memory formation"
+    ],
+    [
+      "memory formation",
+      "involves",
+      "storage"
+    ],
+    [
+      "limbic structures",
+      "are activated by",
+      "emotion"
+    ],
+    [
+      "memory consolidation",
+      "involves transfer to",
+      "neocortex"
+    ],
+    [
+      "motor cortex",
+      "stores",
+      "procedural memories"
+    ],
+    [
+      "memory formation",
+      "involves",
+      "encoding"
+    ]
+  ],
+  "edges": [
+    "stores",
+    "is crucial for",
+    "is central hub for",
+    "are strengthened through",
+    "allows modification of",
+    "is critical for",
+    "has component",
+    "is enhanced by",
+    "is part of",
+    "involves formation of",
+    "is used in",
+    "involves transfer to",
+    "are activated by",
+    "plays vital role in",
+    "enhances",
+    "are related to",
+    "is involved in",
+    "plays critical role in",
+    "involves",
+    "is essential for"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

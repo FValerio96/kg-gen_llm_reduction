@@ -1,0 +1,235 @@
+{
+  "entities": [
+    "mobile devices",
+    "trespassing",
+    "preventive measures",
+    "guidelines",
+    "video analytics technology",
+    "secure communication channels",
+    "privacy rights",
+    "law enforcement agencies",
+    "mobile applications",
+    "citizens",
+    "criminal records",
+    "public areas",
+    "criminal investigations",
+    "shared responsibility",
+    "sudden movements",
+    "incident reports",
+    "streets",
+    "suspects",
+    "faster response times",
+    "surveillance cameras",
+    "law enforcement personnel",
+    "online reporting systems",
+    "predictive analytics",
+    "buildings",
+    "ethical use",
+    "better coordination",
+    "safer communities",
+    "social media platforms",
+    "real-time information sharing",
+    "high-risk areas",
+    "footage",
+    "Technology",
+    "social media activity",
+    "potential abuses of power",
+    "real-time alerts",
+    "responsible use",
+    "innovation",
+    "transportation hubs",
+    "regulations",
+    "safer environment",
+    "crime prevention strategies",
+    "evidence",
+    "data mining",
+    "loitering",
+    "digital platforms",
+    "suspicious behaviors"
+  ],
+  "relations": [
+    [
+      "surveillance cameras",
+      "are placed in",
+      "public areas"
+    ],
+    [
+      "video analytics technology",
+      "can detect",
+      "suspicious behaviors"
+    ],
+    [
+      "technology",
+      "enhance",
+      "community engagement"
+    ],
+    [
+      "predictive analytics",
+      "help deploy",
+      "preventive measures"
+    ],
+    [
+      "surveillance cameras",
+      "raise concerns about",
+      "potential abuses of power"
+    ],
+    [
+      "law enforcement agencies",
+      "use",
+      "predictive analytics"
+    ],
+    [
+      "surveillance cameras",
+      "act as a deterrent to",
+      "potential criminal behavior"
+    ],
+    [
+      "predictive analytics",
+      "help allocate resources",
+      "high-risk areas"
+    ],
+    [
+      "mobile applications",
+      "allow",
+      "citizens"
+    ],
+    [
+      "technology",
+      "is an indispensable tool in",
+      "crime prevention"
+    ],
+    [
+      "mobile devices",
+      "enable",
+      "real-time information sharing"
+    ],
+    [
+      "video analytics technology",
+      "alert",
+      "law enforcement personnel"
+    ],
+    [
+      "footage",
+      "provides",
+      "evidence"
+    ],
+    [
+      "law enforcement agencies",
+      "use",
+      "footage"
+    ],
+    [
+      "online reporting systems",
+      "allow",
+      "citizens"
+    ],
+    [
+      "Technology",
+      "is integral to",
+      "crime prevention strategies"
+    ],
+    [
+      "surveillance cameras",
+      "raise concerns about",
+      "privacy rights"
+    ],
+    [
+      "law enforcement agencies",
+      "analyze",
+      "incident reports"
+    ],
+    [
+      "social media platforms",
+      "allow",
+      "citizens"
+    ],
+    [
+      "surveillance cameras",
+      "are placed in",
+      "streets"
+    ],
+    [
+      "law enforcement agencies",
+      "identify",
+      "suspects"
+    ],
+    [
+      "surveillance cameras",
+      "are placed in",
+      "transportation hubs"
+    ],
+    [
+      "regulations",
+      "ensure",
+      "ethical use"
+    ],
+    [
+      "real-time information sharing",
+      "lead to",
+      "faster response times"
+    ],
+    [
+      "law enforcement agencies",
+      "use",
+      "data mining"
+    ],
+    [
+      "surveillance cameras",
+      "are placed in",
+      "buildings"
+    ],
+    [
+      "real-time information sharing",
+      "lead to",
+      "better coordination"
+    ],
+    [
+      "digital platforms",
+      "enable",
+      "real-time information sharing"
+    ],
+    [
+      "guidelines",
+      "ensure",
+      "responsible use"
+    ],
+    [
+      "secure communication channels",
+      "enable",
+      "real-time information sharing"
+    ],
+    [
+      "law enforcement agencies",
+      "analyze",
+      "criminal records"
+    ],
+    [
+      "law enforcement agencies",
+      "analyze",
+      "social media activity"
+    ]
+  ],
+  "edges": [
+    "lead to",
+    "ensure",
+    "alert",
+    "provides",
+    "identify",
+    "is an indispensable tool in",
+    "is integral to",
+    "enhance",
+    "help allocate resources",
+    "enable",
+    "raise concerns about",
+    "act as a deterrent to",
+    "use",
+    "help deploy",
+    "can detect",
+    "are placed in",
+    "allow",
+    "analyze"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,187 @@
+{
+  "entities": [
+    "therapeutic and meditative experience",
+    "miniature trees",
+    "patience",
+    "nature",
+    "balance",
+    "grafting",
+    "proportion",
+    "harmonious balance",
+    "beauty",
+    "asymmetry",
+    "elegant and refined styles",
+    "China",
+    "trimming",
+    "horticulture",
+    "wiring",
+    "styles",
+    "Japan",
+    "miniature masterpieces",
+    "Bonsai artists",
+    "essence of nature",
+    "personal creativity",
+    "artistic expression",
+    "naturalistic and informal styles",
+    "full-sized trees",
+    "aesthetics",
+    "pruning",
+    "traditional Japanese aesthetics",
+    "natural world",
+    "mindfulness",
+    "bonsai tree cultivation"
+  ],
+  "relations": [
+    [
+      "miniature masterpieces",
+      "capture",
+      "essence of nature"
+    ],
+    [
+      "bonsai tree cultivation",
+      "combines",
+      "horticulture"
+    ],
+    [
+      "bonsai artists",
+      "draw inspiration from",
+      "personal creativity"
+    ],
+    [
+      "bonsai artists",
+      "use",
+      "pruning"
+    ],
+    [
+      "bonsai tree cultivation",
+      "encourages",
+      "patience"
+    ],
+    [
+      "bonsai tree cultivation",
+      "involves growing and shaping",
+      "miniature trees"
+    ],
+    [
+      "bonsai tree cultivation",
+      "encourages",
+      "mindfulness"
+    ],
+    [
+      "elegant and refined styles",
+      "originate from",
+      "Japan"
+    ],
+    [
+      "bonsai artists",
+      "draw inspiration from",
+      "traditional Japanese aesthetics"
+    ],
+    [
+      "bonsai tree cultivation",
+      "creates",
+      "miniature masterpieces"
+    ],
+    [
+      "bonsai tree cultivation",
+      "fosters appreciation for",
+      "natural world"
+    ],
+    [
+      "bonsai artists",
+      "consider",
+      "asymmetry"
+    ],
+    [
+      "bonsai tree cultivation",
+      "offers",
+      "therapeutic and meditative experience"
+    ],
+    [
+      "bonsai tree cultivation",
+      "provides",
+      "connection to nature"
+    ],
+    [
+      "bonsai tree cultivation",
+      "originated in",
+      "Japan"
+    ],
+    [
+      "bonsai artists",
+      "use",
+      "grafting"
+    ],
+    [
+      "bonsai tree cultivation",
+      "combines",
+      "artistic expression"
+    ],
+    [
+      "bonsai artists",
+      "use",
+      "wiring"
+    ],
+    [
+      "bonsai tree cultivation",
+      "originated in",
+      "China"
+    ],
+    [
+      "bonsai tree cultivation",
+      "has",
+      "styles"
+    ],
+    [
+      "bonsai artists",
+      "consider",
+      "proportion"
+    ],
+    [
+      "bonsai tree cultivation",
+      "requires",
+      "aesthetics"
+    ],
+    [
+      "bonsai artists",
+      "draw inspiration from",
+      "nature"
+    ],
+    [
+      "naturalistic and informal styles",
+      "originate from",
+      "China"
+    ],
+    [
+      "miniature trees",
+      "mimic the appearance of",
+      "full-sized trees"
+    ],
+    [
+      "bonsai artists",
+      "consider",
+      "balance"
+    ]
+  ],
+  "edges": [
+    "consider",
+    "offers",
+    "encourages",
+    "draw inspiration from",
+    "provides",
+    "requires",
+    "combines",
+    "capture",
+    "originate from",
+    "mimic the appearance of",
+    "has",
+    "use",
+    "originated in",
+    "fosters appreciation for",
+    "creates",
+    "involves growing and shaping"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

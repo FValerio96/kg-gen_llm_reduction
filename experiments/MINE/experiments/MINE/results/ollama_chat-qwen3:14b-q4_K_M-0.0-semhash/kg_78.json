@@ -1,0 +1,269 @@
+{
+  "entities": [
+    "immunological memory",
+    "cells",
+    "memory cells",
+    "complement proteins",
+    "rheumatoid arthritis",
+    "chronic inflammation",
+    "digestive tract",
+    "cytokines",
+    "heart disease",
+    "natural killer cells",
+    "immune system",
+    "lymphocytes",
+    "mucous membranes",
+    "macrophages",
+    "acidic environment",
+    "infection",
+    "stomach",
+    "autoimmune diseases",
+    "respiratory tract",
+    "human body",
+    "viruses",
+    "bacteria",
+    "diabetes",
+    "defense mechanisms",
+    "skin",
+    "B cells",
+    "tissues",
+    "dendritic cells",
+    "organs",
+    "parasites",
+    "vaccination",
+    "lupus",
+    "multiple sclerosis",
+    "white blood cells",
+    "neutrophils",
+    "cancer",
+    "fungi"
+  ],
+  "relations": [
+    [
+      "B cells",
+      "produce",
+      "antibodies"
+    ],
+    [
+      "vaccination",
+      "is based on",
+      "immunological memory"
+    ],
+    [
+      "immune system",
+      "involves",
+      "tissues"
+    ],
+    [
+      "immune system",
+      "has",
+      "immunological memory"
+    ],
+    [
+      "autoimmune diseases",
+      "include",
+      "multiple sclerosis"
+    ],
+    [
+      "chronic inflammation",
+      "contribute to",
+      "diabetes"
+    ],
+    [
+      "white blood cells",
+      "include",
+      "lymphocytes"
+    ],
+    [
+      "immune system",
+      "include",
+      "white blood cells"
+    ],
+    [
+      "dendritic cells",
+      "present",
+      "antigens"
+    ],
+    [
+      "cells",
+      "attack",
+      "infected cells"
+    ],
+    [
+      "stomach",
+      "has",
+      "acidic environment"
+    ],
+    [
+      "autoimmune diseases",
+      "include",
+      "lupus"
+    ],
+    [
+      "immune system",
+      "fights",
+      "infection"
+    ],
+    [
+      "human body",
+      "has",
+      "defense mechanisms"
+    ],
+    [
+      "human body",
+      "is protected against",
+      "parasites"
+    ],
+    [
+      "lymphocytes",
+      "include",
+      "B cells"
+    ],
+    [
+      "autoimmune diseases",
+      "include",
+      "rheumatoid arthritis"
+    ],
+    [
+      "neutrophils",
+      "perform",
+      "phagocytosis"
+    ],
+    [
+      "mucous membranes",
+      "trap",
+      "pathogens"
+    ],
+    [
+      "immune system",
+      "involves",
+      "cells"
+    ],
+    [
+      "white blood cells",
+      "include",
+      "macrophages"
+    ],
+    [
+      "natural killer cells",
+      "kill",
+      "infected cells"
+    ],
+    [
+      "white blood cells",
+      "include",
+      "neutrophils"
+    ],
+    [
+      "dendritic cells",
+      "initiate",
+      "immune response"
+    ],
+    [
+      "acidic environment",
+      "kill",
+      "pathogens"
+    ],
+    [
+      "lymphocytes",
+      "include",
+      "cells"
+    ],
+    [
+      "human body",
+      "is protected against",
+      "viruses"
+    ],
+    [
+      "complement proteins",
+      "enhance",
+      "antibodies"
+    ],
+    [
+      "immune system",
+      "involves",
+      "organs"
+    ],
+    [
+      "macrophages",
+      "engulf",
+      "pathogens"
+    ],
+    [
+      "mucous membranes",
+      "produce",
+      "mucus"
+    ],
+    [
+      "human body",
+      "is protected against",
+      "fungi"
+    ],
+    [
+      "macrophages",
+      "alert",
+      "immune cells"
+    ],
+    [
+      "immunological memory",
+      "enables",
+      "rapid response"
+    ],
+    [
+      "skin",
+      "prevents entry of",
+      "pathogens"
+    ],
+    [
+      "memory cells",
+      "recognize",
+      "pathogens"
+    ],
+    [
+      "chronic inflammation",
+      "contribute to",
+      "cancer"
+    ],
+    [
+      "cytokines",
+      "coordinate",
+      "immune response"
+    ],
+    [
+      "chronic inflammation",
+      "contribute to",
+      "heart disease"
+    ],
+    [
+      "human body",
+      "is protected against",
+      "bacteria"
+    ]
+  ],
+  "edges": [
+    "coordinate",
+    "prevents entry of",
+    "perform",
+    "has",
+    "produce",
+    "trap",
+    "initiate",
+    "contribute to",
+    "kill",
+    "enhance",
+    "enables",
+    "recognize",
+    "is protected against",
+    "include",
+    "is based on",
+    "alert",
+    "fights",
+    "involves",
+    "engulf",
+    "present",
+    "attack"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

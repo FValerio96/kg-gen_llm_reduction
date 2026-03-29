@@ -1,0 +1,167 @@
+{
+  "entities": [
+    "demons",
+    "ghost stories",
+    "solace",
+    "afterlife",
+    "cultural and religious beliefs",
+    "paranormal entities",
+    "desire for immortality",
+    "ghosts",
+    "mortality",
+    "unexplained phenomena",
+    "TV shows",
+    "popular culture",
+    "comfort",
+    "human imagination",
+    "existence beyond the physical body",
+    "connection with the spiritual realm",
+    "environmental factors",
+    "connection with the past",
+    "traditions",
+    "folklore",
+    "ancestors",
+    "fear of the unknown",
+    "continuity",
+    "mysteries of the supernatural world",
+    "unexplained noises",
+    "psychological factors",
+    "mysterious occurrences",
+    "apparitions",
+    "personal experiences",
+    "angels",
+    "religious teachings",
+    "cultural factors",
+    "spirits",
+    "tricks of the mind",
+    "skeptics",
+    "books",
+    "supernatural",
+    "presence",
+    "movies"
+  ],
+  "relations": [
+    [
+      "personal experiences",
+      "involve",
+      "paranormal entities"
+    ],
+    [
+      "ghosts",
+      "relate to",
+      "afterlife"
+    ],
+    [
+      "books",
+      "are part of",
+      "popular culture"
+    ],
+    [
+      "personal experiences",
+      "involve",
+      "spirits"
+    ],
+    [
+      "personal experiences",
+      "include",
+      "apparitions"
+    ],
+    [
+      "movies",
+      "are part of",
+      "popular culture"
+    ],
+    [
+      "personal experiences",
+      "include",
+      "presence"
+    ],
+    [
+      "psychological factors",
+      "include",
+      "desire for immortality"
+    ],
+    [
+      "popular culture",
+      "portrays",
+      "ghosts"
+    ],
+    [
+      "religious teachings",
+      "include",
+      "demons"
+    ],
+    [
+      "psychological factors",
+      "include",
+      "fear of the unknown"
+    ],
+    [
+      "cultural and religious beliefs",
+      "relate to",
+      "ancestors"
+    ],
+    [
+      "cultural and religious beliefs",
+      "include",
+      "traditions"
+    ],
+    [
+      "psychological factors",
+      "include",
+      "connection with the spiritual realm"
+    ],
+    [
+      "ghosts",
+      "relate to",
+      "existence beyond the physical body"
+    ],
+    [
+      "ghost stories",
+      "are part of",
+      "cultural factors"
+    ],
+    [
+      "human imagination",
+      "is captivated by",
+      "mysteries of the supernatural world"
+    ],
+    [
+      "personal experiences",
+      "include",
+      "unexplained noises"
+    ],
+    [
+      "religious teachings",
+      "include",
+      "angels"
+    ],
+    [
+      "TV shows",
+      "are part of",
+      "popular culture"
+    ],
+    [
+      "cultural and religious beliefs",
+      "include",
+      "folklore"
+    ],
+    [
+      "mysterious occurrences",
+      "are examples of",
+      "unexplained phenomena"
+    ]
+  ],
+  "edges": [
+    "is captivated by",
+    "are examples of",
+    "relate to",
+    "portrays",
+    "involve",
+    "are part of",
+    "include"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

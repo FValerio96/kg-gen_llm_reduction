@@ -1,0 +1,169 @@
+{
+  "entities": [
+    "social media",
+    "viral challenges",
+    "songs",
+    "mass media",
+    "albums",
+    "entertainment",
+    "sexuality",
+    "global trends",
+    "music videos",
+    "celebrities",
+    "TV shows",
+    "public personas",
+    "K-pop",
+    "LGBTQ+ characters",
+    "superficiality",
+    "tech companies",
+    "pop culture",
+    "technology",
+    "misrepresentation",
+    "shared experiences",
+    "gender",
+    "online shopping",
+    "interests",
+    "music artists",
+    "consumerism",
+    "social media platforms",
+    "cultural appropriation",
+    "social media influencers",
+    "diverse and authentic representations",
+    "fast fashion",
+    "fashion",
+    "race",
+    "trending hashtags",
+    "music",
+    "movies"
+  ],
+  "relations": [
+    [
+      "pop culture",
+      "influence",
+      "social media"
+    ],
+    [
+      "pop culture",
+      "promotes",
+      "superficiality"
+    ],
+    [
+      "pop culture",
+      "influence",
+      "global trends"
+    ],
+    [
+      "music artists",
+      "shape",
+      "pop culture"
+    ],
+    [
+      "pop culture",
+      "driven by",
+      "mass media"
+    ],
+    [
+      "pop culture",
+      "promotes",
+      "consumerism"
+    ],
+    [
+      "mass media",
+      "influence",
+      "race"
+    ],
+    [
+      "celebrities",
+      "influence",
+      "fashion"
+    ],
+    [
+      "mass media",
+      "influence",
+      "gender"
+    ],
+    [
+      "TV shows",
+      "feature",
+      "LGBTQ+ characters"
+    ],
+    [
+      "pop culture",
+      "involves",
+      "misrepresentation"
+    ],
+    [
+      "social media influencers",
+      "influence",
+      "fashion"
+    ],
+    [
+      "mass media",
+      "needs",
+      "diverse and authentic representations"
+    ],
+    [
+      "mass media",
+      "influence",
+      "sexuality"
+    ],
+    [
+      "pop culture",
+      "influence",
+      "fashion"
+    ],
+    [
+      "pop culture",
+      "driven by",
+      "entertainment"
+    ],
+    [
+      "social media platforms",
+      "shape",
+      "pop culture"
+    ],
+    [
+      "tech companies",
+      "leverage",
+      "pop culture"
+    ],
+    [
+      "pop culture",
+      "influence",
+      "technology"
+    ],
+    [
+      "pop culture",
+      "involves",
+      "cultural appropriation"
+    ],
+    [
+      "K-pop",
+      "influence",
+      "global trends"
+    ],
+    [
+      "pop culture",
+      "influence",
+      "music"
+    ],
+    [
+      "movies",
+      "feature",
+      "LGBTQ+ characters"
+    ]
+  ],
+  "edges": [
+    "driven by",
+    "needs",
+    "promotes",
+    "leverage",
+    "involves",
+    "feature",
+    "influence",
+    "shape"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

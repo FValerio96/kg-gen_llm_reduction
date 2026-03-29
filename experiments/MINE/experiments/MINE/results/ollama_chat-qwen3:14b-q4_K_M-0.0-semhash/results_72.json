@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Leonardo da Vinci painted the Mona Lisa in the early 16th century.",
+    "retrieved_context": "Michelangelo created Creation of Adam. Leonardo da Vinci is associated with Renaissance. Leonardo da Vinci is known for Mona Lisa. Michelangelo painted frescoes on Sistine Chapel. Sistine Chapel located in Vatican. Claude Monet painted Water lilies. Mona Lisa is a masterpiece of Renaissance. Claude Monet has home in Giverny. Pablo Picasso created Les Demoiselles d'Avignon. Claude Monet is part of Impressionists. Pablo Picasso pioneered Cubism. Caravaggio created The Calling of Saint Matthew. Caravaggio is associated with Baroque period. Michelangelo created Last Judgment.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The Mona Lisa is considered a masterpiece of the Renaissance period.",
+    "retrieved_context": "Michelangelo created Creation of Adam. Leonardo da Vinci is associated with Renaissance. Leonardo da Vinci is known for Mona Lisa. Michelangelo painted frescoes on Sistine Chapel. Sistine Chapel located in Vatican. Mona Lisa is a masterpiece of Renaissance. Caravaggio created The Calling of Saint Matthew. Caravaggio is associated with Baroque period. Michelangelo created Last Judgment.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Michelangelo painted the frescoes on the ceiling of the Sistine Chapel between 1508 and 1512.",
+    "retrieved_context": "Michelangelo created Creation of Adam. Leonardo da Vinci is associated with Renaissance. Leonardo da Vinci is known for Mona Lisa. Michelangelo painted frescoes on Sistine Chapel. Sistine Chapel located in Vatican. Mona Lisa is a masterpiece of Renaissance. Pablo Picasso created Les Demoiselles d'Avignon. Pablo Picasso pioneered Cubism. Caravaggio created The Calling of Saint Matthew. Caravaggio is associated with Baroque period. Michelangelo created Last Judgment.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The frescoes on the Sistine Chapel ceiling feature scenes from the Bible.",
+    "retrieved_context": "Michelangelo created Creation of Adam. Leonardo da Vinci is associated with Renaissance. Leonardo da Vinci is known for Mona Lisa. Michelangelo painted frescoes on Sistine Chapel. Sistine Chapel located in Vatican. Mona Lisa is a masterpiece of Renaissance. Caravaggio created The Calling of Saint Matthew. Caravaggio is associated with Baroque period. Michelangelo created Last Judgment.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Caravaggio was known for his dramatic use of light and shadow in his paintings.",
+    "retrieved_context": "Michelangelo created Creation of Adam. Leonardo da Vinci is associated with Renaissance. Leonardo da Vinci is known for Mona Lisa. Michelangelo painted frescoes on Sistine Chapel. Sistine Chapel located in Vatican. Claude Monet painted Water lilies. Mona Lisa is a masterpiece of Renaissance. Claude Monet has home in Giverny. Pablo Picasso created Les Demoiselles d'Avignon. Claude Monet is part of Impressionists. Pablo Picasso pioneered Cubism. Caravaggio created The Calling of Saint Matthew. Caravaggio is associated with Baroque period. Michelangelo created Last Judgment.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "One of Caravaggio's famous works is 'The Calling of Saint Matthew'.",
+    "retrieved_context": "Michelangelo created Creation of Adam. Leonardo da Vinci is associated with Renaissance. Leonardo da Vinci is known for Mona Lisa. Michelangelo painted frescoes on Sistine Chapel. Sistine Chapel located in Vatican. Mona Lisa is a masterpiece of Renaissance. Caravaggio created The Calling of Saint Matthew. Caravaggio is associated with Baroque period. Michelangelo created Last Judgment.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Claude Monet is famous for his series of paintings of water lilies and gardens at Giverny.",
+    "retrieved_context": "Michelangelo created Creation of Adam. Leonardo da Vinci is associated with Renaissance. Leonardo da Vinci is known for Mona Lisa. Michelangelo painted frescoes on Sistine Chapel. Claude Monet is part of Impressionists. Claude Monet painted Water lilies. Claude Monet has home in Giverny. Sistine Chapel located in Vatican. Pablo Picasso created Les Demoiselles d'Avignon. Mona Lisa is a masterpiece of Renaissance. Pablo Picasso pioneered Cubism. Michelangelo created Last Judgment.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Monet's paintings are known for their loose brushwork and vibrant colors.",
+    "retrieved_context": "Michelangelo created Creation of Adam. Leonardo da Vinci is associated with Renaissance. Leonardo da Vinci is known for Mona Lisa. Michelangelo painted frescoes on Sistine Chapel. Claude Monet is part of Impressionists. Claude Monet painted Water lilies. Claude Monet has home in Giverny. Mona Lisa is a masterpiece of Renaissance. Pablo Picasso created Les Demoiselles d'Avignon. Sistine Chapel located in Vatican. Pablo Picasso pioneered Cubism. Michelangelo created Last Judgment.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Pablo Picasso was a pioneer of Cubism in the 20th century.",
+    "retrieved_context": "Michelangelo created Creation of Adam. Leonardo da Vinci is associated with Renaissance. Leonardo da Vinci is known for Mona Lisa. Michelangelo painted frescoes on Sistine Chapel. Sistine Chapel located in Vatican. Claude Monet painted Water lilies. Mona Lisa is a masterpiece of Renaissance. Claude Monet has home in Giverny. Pablo Picasso created Les Demoiselles d'Avignon. Claude Monet is part of Impressionists. Pablo Picasso pioneered Cubism. Michelangelo created Last Judgment.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Picasso's painting 'Les Demoiselles d'Avignon' shattered traditional notions of perspective.",
+    "retrieved_context": "Leonardo da Vinci is associated with Renaissance. Leonardo da Vinci is known for Mona Lisa. Claude Monet is part of Impressionists. Claude Monet painted Water lilies. Claude Monet has home in Giverny. Mona Lisa is a masterpiece of Renaissance. Pablo Picasso created Les Demoiselles d'Avignon. Pablo Picasso pioneered Cubism. Caravaggio created The Calling of Saint Matthew. Caravaggio is associated with Baroque period.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Vincent van Gogh created emotionally charged landscapes in his artworks.",
+    "retrieved_context": "Michelangelo created Creation of Adam. Leonardo da Vinci is associated with Renaissance. Leonardo da Vinci is known for Mona Lisa. Michelangelo painted frescoes on Sistine Chapel. Claude Monet is part of Impressionists. Claude Monet painted Water lilies. Claude Monet has home in Giverny. Mona Lisa is a masterpiece of Renaissance. Pablo Picasso created Les Demoiselles d'Avignon. Sistine Chapel located in Vatican. Pablo Picasso pioneered Cubism. Michelangelo created Last Judgment.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Frida Kahlo is known for her powerful self-portraits.",
+    "retrieved_context": "Michelangelo created Creation of Adam. Leonardo da Vinci is associated with Renaissance. Leonardo da Vinci is known for Mona Lisa. Michelangelo painted frescoes on Sistine Chapel. Sistine Chapel located in Vatican. Claude Monet painted Water lilies. Mona Lisa is a masterpiece of Renaissance. Claude Monet has home in Giverny. Pablo Picasso created Les Demoiselles d'Avignon. Claude Monet is part of Impressionists. Pablo Picasso pioneered Cubism. Michelangelo created Last Judgment.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Artists like Leonardo da Vinci embodied the Renaissance ideal of the 'Renaissance man'.",
+    "retrieved_context": "Michelangelo created Creation of Adam. Leonardo da Vinci is associated with Renaissance. Leonardo da Vinci is known for Mona Lisa. Michelangelo painted frescoes on Sistine Chapel. Sistine Chapel located in Vatican. Claude Monet painted Water lilies. Mona Lisa is a masterpiece of Renaissance. Claude Monet has home in Giverny. Pablo Picasso created Les Demoiselles d'Avignon. Claude Monet is part of Impressionists. Pablo Picasso pioneered Cubism. Caravaggio created The Calling of Saint Matthew. Caravaggio is associated with Baroque period. Michelangelo created Last Judgment.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Michelangelo's work on the Sistine Chapel ceiling continues to inspire artists.",
+    "retrieved_context": "Michelangelo created Creation of Adam. Leonardo da Vinci is associated with Renaissance. Leonardo da Vinci is known for Mona Lisa. Michelangelo painted frescoes on Sistine Chapel. Sistine Chapel located in Vatican. Mona Lisa is a masterpiece of Renaissance. Pablo Picasso created Les Demoiselles d'Avignon. Pablo Picasso pioneered Cubism. Caravaggio created The Calling of Saint Matthew. Caravaggio is associated with Baroque period. Michelangelo created Last Judgment.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The Impressionists aimed to capture the effects of light and color in their paintings.",
+    "retrieved_context": "Michelangelo created Creation of Adam. Leonardo da Vinci is associated with Renaissance. Leonardo da Vinci is known for Mona Lisa. Michelangelo painted frescoes on Sistine Chapel. Claude Monet is part of Impressionists. Claude Monet painted Water lilies. Claude Monet has home in Giverny. Sistine Chapel located in Vatican. Pablo Picasso created Les Demoiselles d'Avignon. Mona Lisa is a masterpiece of Renaissance. Pablo Picasso pioneered Cubism. Michelangelo created Last Judgment.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "26.67%"
+  }
+]

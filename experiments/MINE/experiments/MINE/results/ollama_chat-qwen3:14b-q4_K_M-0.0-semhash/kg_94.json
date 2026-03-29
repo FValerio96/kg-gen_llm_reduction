@@ -1,0 +1,216 @@
+{
+  "entities": [
+    "bow and arrow",
+    "nuclear weapons",
+    "Egyptians",
+    "aircraft",
+    "siege weapons",
+    "hypersonic missiles",
+    "submarines",
+    "China",
+    "tanks",
+    "unmanned aerial vehicles (UAVs)",
+    "autonomous robots",
+    "cyber warfare",
+    "directed energy weapons",
+    "catapults",
+    "missiles",
+    "artificial intelligence",
+    "Greeks",
+    "Romans",
+    "cannons",
+    "gunpowder",
+    "drones",
+    "rifled barrels",
+    "20th century",
+    "9th century",
+    "repeating firearms",
+    "Renaissance era",
+    "World Wars",
+    "breech-loading mechanisms",
+    "Cold War",
+    "firearms",
+    "Industrial Revolution",
+    "trebuchets",
+    "Manhattan Project",
+    "military technology"
+  ],
+  "relations": [
+    [
+      "unmanned aerial vehicles (UAVs)",
+      "are a type of",
+      "drones"
+    ],
+    [
+      "siege weapons",
+      "include",
+      "trebuchets"
+    ],
+    [
+      "military technology",
+      "has played a crucial role in shaping",
+      "history"
+    ],
+    [
+      "artificial intelligence",
+      "is a part of",
+      "modern military technology"
+    ],
+    [
+      "gunpowder weapons",
+      "were adopted during",
+      "Renaissance era"
+    ],
+    [
+      "bow and arrow",
+      "was used by",
+      "Egyptians"
+    ],
+    [
+      "20th century",
+      "was influenced by",
+      "Cold War"
+    ],
+    [
+      "Industrial Revolution",
+      "led to the development of",
+      "repeating firearms"
+    ],
+    [
+      "missiles",
+      "were invented during",
+      "20th century"
+    ],
+    [
+      "aircraft",
+      "were invented during",
+      "20th century"
+    ],
+    [
+      "military technology",
+      "has evolved to include",
+      "autonomous robots"
+    ],
+    [
+      "siege weapons",
+      "include",
+      "catapults"
+    ],
+    [
+      "submarines",
+      "were invented during",
+      "20th century"
+    ],
+    [
+      "bow and arrow",
+      "was used by",
+      "Romans"
+    ],
+    [
+      "firearms",
+      "are examples of",
+      "gunpowder weapons"
+    ],
+    [
+      "Manhattan Project",
+      "resulted in the development of",
+      "nuclear weapons"
+    ],
+    [
+      "gunpowder",
+      "was invented in",
+      "China"
+    ],
+    [
+      "bow and arrow",
+      "is an early form of",
+      "military technology"
+    ],
+    [
+      "gunpowder",
+      "was invented during",
+      "9th century"
+    ],
+    [
+      "Industrial Revolution",
+      "led to the development of",
+      "breech-loading mechanisms"
+    ],
+    [
+      "bow and arrow",
+      "was used by",
+      "Greeks"
+    ],
+    [
+      "hypersonic missiles",
+      "are emerging technologies in",
+      "military technology"
+    ],
+    [
+      "Industrial Revolution",
+      "led to the development of",
+      "rifled barrels"
+    ],
+    [
+      "cannons",
+      "are examples of",
+      "gunpowder weapons"
+    ],
+    [
+      "cyber warfare",
+      "is a part of",
+      "modern military technology"
+    ],
+    [
+      "20th century",
+      "was influenced by",
+      "World Wars"
+    ],
+    [
+      "autonomous robots",
+      "are emerging technologies in",
+      "military technology"
+    ],
+    [
+      "tanks",
+      "were invented during",
+      "20th century"
+    ],
+    [
+      "military technology",
+      "has evolved to include",
+      "directed energy weapons"
+    ],
+    [
+      "directed energy weapons",
+      "are emerging technologies in",
+      "military technology"
+    ],
+    [
+      "military technology",
+      "has evolved to include",
+      "hypersonic missiles"
+    ]
+  ],
+  "edges": [
+    "were adopted during",
+    "are emerging technologies in",
+    "was invented in",
+    "led to the development of",
+    "was used by",
+    "was influenced by",
+    "is a part of",
+    "are examples of",
+    "is an early form of",
+    "resulted in the development of",
+    "has evolved to include",
+    "are a type of",
+    "was invented during",
+    "has played a crucial role in shaping",
+    "were invented during",
+    "include"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

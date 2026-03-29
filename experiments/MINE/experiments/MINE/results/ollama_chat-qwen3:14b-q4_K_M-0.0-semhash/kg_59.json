@@ -1,0 +1,215 @@
+{
+  "entities": [
+    "language teaching",
+    "dictionaries",
+    "language death",
+    "linguists",
+    "linguistic diversity",
+    "community engagement",
+    "political reasons",
+    "grammars",
+    "community members",
+    "forced migration",
+    "traditional knowledge",
+    "cultural practices",
+    "well-being",
+    "social pressures",
+    "traditional ecological knowledge",
+    "language revitalization programs",
+    "Languages",
+    "heritage",
+    "natural disasters",
+    "economic pressures",
+    "English",
+    "intergenerational transmission",
+    "spiritual beliefs",
+    "wars",
+    "identity",
+    "Mandarin",
+    "language materials",
+    "social structures",
+    "urbanization",
+    "language learning",
+    "self-esteem",
+    "cultural assimilation",
+    "linguistic heritage",
+    "dominant languages",
+    "minority languages",
+    "globalization",
+    "language activists",
+    "Spanish"
+  ],
+  "relations": [
+    [
+      "language death",
+      "leads to the loss of",
+      "traditional ecological knowledge"
+    ],
+    [
+      "language death",
+      "leads to the loss of",
+      "cultural practices"
+    ],
+    [
+      "language revitalization programs",
+      "focus on",
+      "language learning"
+    ],
+    [
+      "language death",
+      "affects",
+      "identity"
+    ],
+    [
+      "language revitalization programs",
+      "focus on",
+      "language teaching"
+    ],
+    [
+      "language death",
+      "affects",
+      "self-esteem"
+    ],
+    [
+      "language death",
+      "leads to the loss of",
+      "traditional knowledge"
+    ],
+    [
+      "Languages",
+      "are an integral part of",
+      "heritage"
+    ],
+    [
+      "language death",
+      "is caused by",
+      "cultural assimilation"
+    ],
+    [
+      "language revitalization programs",
+      "focus on",
+      "community engagement"
+    ],
+    [
+      "language death",
+      "is caused by",
+      "globalization"
+    ],
+    [
+      "Languages",
+      "serve as a means of",
+      "communication"
+    ],
+    [
+      "language death",
+      "is caused by",
+      "decline in intergenerational transmission"
+    ],
+    [
+      "language death",
+      "leads to the loss of",
+      "social structures"
+    ],
+    [
+      "language death",
+      "is caused by",
+      "natural disasters"
+    ],
+    [
+      "language death",
+      "leads to the loss of",
+      "spiritual beliefs"
+    ],
+    [
+      "language death",
+      "leads to the loss of",
+      "linguistic diversity"
+    ],
+    [
+      "language death",
+      "is caused by",
+      "wars"
+    ],
+    [
+      "language revitalization programs",
+      "create",
+      "grammars"
+    ],
+    [
+      "minority languages",
+      "are marginalized due to",
+      "political reasons"
+    ],
+    [
+      "language death",
+      "is caused by",
+      "urbanization"
+    ],
+    [
+      "minority languages",
+      "are marginalized due to",
+      "economic pressures"
+    ],
+    [
+      "dominant languages",
+      "replace",
+      "minority languages"
+    ],
+    [
+      "language death",
+      "occurs when",
+      "a language ceases to be spoken by a community"
+    ],
+    [
+      "linguists",
+      "work with",
+      "language activists"
+    ],
+    [
+      "language death",
+      "affects",
+      "well-being"
+    ],
+    [
+      "language revitalization programs",
+      "create",
+      "dictionaries"
+    ],
+    [
+      "language revitalization programs",
+      "create",
+      "language materials"
+    ],
+    [
+      "linguists",
+      "work with",
+      "community members"
+    ],
+    [
+      "language death",
+      "is caused by",
+      "forced migration"
+    ],
+    [
+      "minority languages",
+      "are marginalized due to",
+      "social pressures"
+    ]
+  ],
+  "edges": [
+    "work with",
+    "leads to the loss of",
+    "occurs when",
+    "create",
+    "are marginalized due to",
+    "serve as a means of",
+    "is caused by",
+    "affects",
+    "are an integral part of",
+    "focus on",
+    "replace"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

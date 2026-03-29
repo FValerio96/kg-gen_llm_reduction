@@ -1,0 +1,199 @@
+{
+  "entities": [
+    "sleight of hand",
+    "Girolamo Cardano",
+    "science",
+    "Jean Eug\u00e8ne Robert-Houdin",
+    "suspense",
+    "Harry Houdini",
+    "modern era",
+    "balls",
+    "crystal balls",
+    "witchcraft",
+    "geometry",
+    "stage effects",
+    "19th century",
+    "drama",
+    "technology",
+    "innovative techniques",
+    "religious ceremonies",
+    "optics",
+    "ancient Egypt",
+    "the occult",
+    "wands",
+    "illusion",
+    "comedy",
+    "David Copperfield",
+    "misdirection",
+    "Middle Ages",
+    "20th century",
+    "Penn & Teller",
+    "Renaissance period",
+    "mathematics",
+    "John Dee",
+    "ancient Greece",
+    "elaborate props",
+    "cups",
+    "ancient Rome",
+    "cloaks"
+  ],
+  "relations": [
+    [
+      "Jean Eug\u00e8ne Robert-Houdin",
+      "revolutionized",
+      "daring escapes"
+    ],
+    [
+      "Middle Ages",
+      "used",
+      "crystal balls"
+    ],
+    [
+      "Middle Ages",
+      "associated with",
+      "witchcraft"
+    ],
+    [
+      "Middle Ages",
+      "used",
+      "wands"
+    ],
+    [
+      "ancient Greece",
+      "incorporated",
+      "storytelling"
+    ],
+    [
+      "ancient Egypt",
+      "used",
+      "cups"
+    ],
+    [
+      "19th century",
+      "popularized",
+      "elaborate props"
+    ],
+    [
+      "Harry Houdini",
+      "revolutionized",
+      "death-defying stunts"
+    ],
+    [
+      "20th century",
+      "used",
+      "innovative techniques"
+    ],
+    [
+      "ancient Egypt",
+      "used",
+      "misdirection"
+    ],
+    [
+      "20th century",
+      "used",
+      "technology"
+    ],
+    [
+      "Girolamo Cardano",
+      "used",
+      "geometry"
+    ],
+    [
+      "Middle Ages",
+      "used",
+      "cloaks"
+    ],
+    [
+      "Renaissance period",
+      "incorporated",
+      "science"
+    ],
+    [
+      "David Copperfield",
+      "pushed boundaries of",
+      "illusion"
+    ],
+    [
+      "John Dee",
+      "used",
+      "geometry"
+    ],
+    [
+      "ancient Egypt",
+      "used",
+      "balls"
+    ],
+    [
+      "Middle Ages",
+      "associated with",
+      "the occult"
+    ],
+    [
+      "Girolamo Cardano",
+      "used",
+      "optics"
+    ],
+    [
+      "ancient Rome",
+      "incorporated",
+      "theatrics"
+    ],
+    [
+      "modern era",
+      "incorporates",
+      "drama"
+    ],
+    [
+      "Penn & Teller",
+      "pushed boundaries of",
+      "illusion"
+    ],
+    [
+      "John Dee",
+      "used",
+      "optics"
+    ],
+    [
+      "ancient Egypt",
+      "used",
+      "sleight of hand"
+    ],
+    [
+      "modern era",
+      "incorporates",
+      "suspense"
+    ],
+    [
+      "Renaissance period",
+      "incorporated",
+      "mathematics"
+    ],
+    [
+      "19th century",
+      "popularized",
+      "stage effects"
+    ],
+    [
+      "modern era",
+      "incorporates",
+      "comedy"
+    ],
+    [
+      "ancient Egypt",
+      "used",
+      "religious ceremonies"
+    ]
+  ],
+  "edges": [
+    "revolutionized",
+    "associated with",
+    "used",
+    "incorporated",
+    "pushed boundaries of",
+    "popularized",
+    "incorporates"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

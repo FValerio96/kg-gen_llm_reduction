@@ -1,0 +1,287 @@
+{
+  "entities": [
+    "social issues",
+    "positive change",
+    "approval",
+    "social activism",
+    "emojis",
+    "fake news",
+    "inclusion",
+    "instant messaging",
+    "marginalized groups",
+    "underrepresented communities",
+    "social networking features",
+    "misinformation",
+    "connectivity",
+    "traditional media outlets",
+    "diversity",
+    "superficial communication",
+    "rumors",
+    "Instagram",
+    "democratization of information",
+    "shares",
+    "user-generated content",
+    "likes",
+    "meaningful connections",
+    "mental health",
+    "Facebook",
+    "Social media",
+    "Snapchat",
+    "self-esteem",
+    "diverse voices",
+    "responsible use",
+    "video calls",
+    "citizen journalism",
+    "propaganda",
+    "conspiracy theories",
+    "validation",
+    "constructive manner",
+    "Twitter",
+    "empowerment",
+    "social injustices"
+  ],
+  "relations": [
+    [
+      "Constructive manner",
+      "is crucial for",
+      "leveraging the power of social media for good"
+    ],
+    [
+      "Social media",
+      "has led to proliferation of",
+      "rumors"
+    ],
+    [
+      "Democratization of information",
+      "has empowered",
+      "individuals to be more informed"
+    ],
+    [
+      "Social media",
+      "has led to proliferation of",
+      "propaganda"
+    ],
+    [
+      "Facebook",
+      "has made it easier to stay in touch",
+      "acquaintances"
+    ],
+    [
+      "Social media",
+      "has raised awareness about",
+      "social issues"
+    ],
+    [
+      "Shares",
+      "have contributed to",
+      "negative effects on self-esteem"
+    ],
+    [
+      "Likes",
+      "have contributed to",
+      "negative effects on self-esteem"
+    ],
+    [
+      "Social media",
+      "has shaped",
+      "our behaviors"
+    ],
+    [
+      "Social media",
+      "has empowered",
+      "marginalized voices"
+    ],
+    [
+      "User-generated content",
+      "has enabled",
+      "news to reach a wider audience"
+    ],
+    [
+      "Social media",
+      "has shaped",
+      "our perceptions of the world around us"
+    ],
+    [
+      "Superficial communication",
+      "has led to",
+      "lack of meaningful interaction"
+    ],
+    [
+      "Social media",
+      "has significantly impacted",
+      "the way we interact with one another"
+    ],
+    [
+      "Responsible use",
+      "is crucial for",
+      "leveraging the power of social media for good"
+    ],
+    [
+      "Shares",
+      "have contributed to",
+      "negative effects on mental health"
+    ],
+    [
+      "Citizen journalism",
+      "has enabled",
+      "news to spread rapidly"
+    ],
+    [
+      "Democratization of information",
+      "has empowered",
+      "engagement in current events"
+    ],
+    [
+      "Likes",
+      "have contributed to",
+      "negative effects on mental health"
+    ],
+    [
+      "Social media",
+      "has transformed",
+      "the way we receive and share information"
+    ],
+    [
+      "Superficial communication",
+      "has led to",
+      "prioritization of online relationships over face-to-face interactions"
+    ],
+    [
+      "Social media",
+      "has promoted",
+      "superficial communication"
+    ],
+    [
+      "Social media",
+      "has prioritized",
+      "quantity over quality in communication"
+    ],
+    [
+      "Social media",
+      "has led to proliferation of",
+      "fake news"
+    ],
+    [
+      "Social media",
+      "has led to proliferation of",
+      "conspiracy theories"
+    ],
+    [
+      "Social media",
+      "can drive",
+      "positive change"
+    ],
+    [
+      "Social media",
+      "has led to proliferation of",
+      "misinformation"
+    ],
+    [
+      "Social media",
+      "has increased",
+      "connectivity"
+    ],
+    [
+      "Emojis",
+      "have contributed to",
+      "negative effects on self-esteem"
+    ],
+    [
+      "Social media",
+      "has revolutionized",
+      "the way we communicate"
+    ],
+    [
+      "Facebook",
+      "has made it easier to stay in touch",
+      "family"
+    ],
+    [
+      "Social media",
+      "has amplified",
+      "the voices of marginalized groups"
+    ],
+    [
+      "Social media",
+      "has played a crucial role in promoting",
+      "diversity"
+    ],
+    [
+      "Social media",
+      "has played a crucial role in promoting",
+      "inclusion"
+    ],
+    [
+      "Social media",
+      "has played a crucial role in promoting",
+      "social activism"
+    ],
+    [
+      "Social media",
+      "can foster",
+      "meaningful connections"
+    ],
+    [
+      "Facebook",
+      "has made it easier to stay in touch",
+      "friends"
+    ],
+    [
+      "Emojis",
+      "have contributed to",
+      "negative effects on mental health"
+    ],
+    [
+      "Social media",
+      "has had a profound impact on",
+      "communication in our society"
+    ],
+    [
+      "Twitter",
+      "has provided a platform for",
+      "underrepresented communities"
+    ],
+    [
+      "Social media",
+      "can amplify",
+      "diverse voices"
+    ],
+    [
+      "Social media",
+      "has shaped",
+      "our relationships"
+    ],
+    [
+      "Social media",
+      "has enabled",
+      "connecting with others regardless of physical distance"
+    ]
+  ],
+  "edges": [
+    "has raised awareness about",
+    "has revolutionized",
+    "has enabled",
+    "has transformed",
+    "has prioritized",
+    "can foster",
+    "has led to",
+    "can amplify",
+    "is crucial for",
+    "can drive",
+    "has empowered",
+    "has significantly impacted",
+    "have contributed to",
+    "has made it easier to stay in touch",
+    "has increased",
+    "has shaped",
+    "has provided a platform for",
+    "has led to proliferation of",
+    "has promoted",
+    "has played a crucial role in promoting",
+    "has had a profound impact on",
+    "has amplified"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

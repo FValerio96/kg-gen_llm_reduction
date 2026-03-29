@@ -1,0 +1,108 @@
+{
+  "entities": [
+    "natural world",
+    "scientific inquiry",
+    "Mesozoic era",
+    "children's toys",
+    "extinction",
+    "paleontologists",
+    "Tyrannosaurus rex",
+    "Earth",
+    "Dinosaurs",
+    "ancient Earth",
+    "interconnectedness of all living things",
+    "Jurassic Park",
+    "evolution",
+    "scientists",
+    "climate change",
+    "asteroid impact",
+    "video games",
+    "ceratopsians",
+    "razor-sharp teeth",
+    "environmental stewardship",
+    "Brachiosaurus",
+    "adaptations",
+    "intricate frills",
+    "popular culture"
+  ],
+  "relations": [
+    [
+      "Dinosaurs",
+      "are featured in",
+      "children's toys"
+    ],
+    [
+      "Dinosaurs",
+      "are present in",
+      "popular culture"
+    ],
+    [
+      "Dinosaurs",
+      "are featured in",
+      "video games"
+    ],
+    [
+      "extinction",
+      "theories suggest causes include",
+      "climate change"
+    ],
+    [
+      "Dinosaurs",
+      "have",
+      "adaptations"
+    ],
+    [
+      "Dinosaurs",
+      "are studied by",
+      "scientists"
+    ],
+    [
+      "Dinosaurs",
+      "are featured in",
+      "Jurassic Park"
+    ],
+    [
+      "ceratopsians",
+      "have",
+      "intricate frills"
+    ],
+    [
+      "extinction",
+      "theories suggest causes include",
+      "asteroid impact"
+    ],
+    [
+      "Dinosaurs",
+      "represent",
+      "Mesozoic era"
+    ],
+    [
+      "Dinosaurs",
+      "are studied by",
+      "paleontologists"
+    ],
+    [
+      "Jurassic Park",
+      "is part of",
+      "popular culture"
+    ],
+    [
+      "Mesozoic era",
+      "is known as",
+      "Age of Dinosaurs"
+    ]
+  ],
+  "edges": [
+    "are present in",
+    "are studied by",
+    "are featured in",
+    "is known as",
+    "represent",
+    "is part of",
+    "theories suggest causes include",
+    "have"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

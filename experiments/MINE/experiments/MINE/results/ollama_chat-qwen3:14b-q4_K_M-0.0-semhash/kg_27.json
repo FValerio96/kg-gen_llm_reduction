@@ -1,0 +1,150 @@
+{
+  "entities": [
+    "antibiotic resistance",
+    "antimicrobial agents",
+    "streptococcal infections",
+    "Staphylococcus bacteria",
+    "innovation in medicine",
+    "World War II",
+    "healthcare",
+    "antibiotic-resistant bacteria",
+    "St. Mary's Hospital",
+    "Sir Alexander Fleming",
+    "University of Oxford",
+    "1928",
+    "Penicillium genus",
+    "antibiotics",
+    "penicillin",
+    "bacterial infections",
+    "Staphylococcus",
+    "Howard Florey",
+    "medical history",
+    "scientific serendipity",
+    "Ernst Chain",
+    "pneumonia",
+    "sepsis",
+    "early 1940s"
+  ],
+  "relations": [
+    [
+      "Penicillium genus",
+      "has antibacterial effect on",
+      "Staphylococcus bacteria"
+    ],
+    [
+      "antimicrobial agents",
+      "include",
+      "penicillin"
+    ],
+    [
+      "penicillin",
+      "improved outcomes in",
+      "healthcare"
+    ],
+    [
+      "Sir Alexander Fleming",
+      "contributed to",
+      "medical history"
+    ],
+    [
+      "Sir Alexander Fleming",
+      "identified",
+      "Penicillium genus"
+    ],
+    [
+      "Sir Alexander Fleming",
+      "worked at",
+      "St. Mary's Hospital"
+    ],
+    [
+      "Sir Alexander Fleming",
+      "named",
+      "penicillin"
+    ],
+    [
+      "penicillin",
+      "treats",
+      "streptococcal infections"
+    ],
+    [
+      "antibiotic-resistant bacteria",
+      "result from",
+      "antibiotic resistance"
+    ],
+    [
+      "Howard Florey",
+      "led research on",
+      "penicillin"
+    ],
+    [
+      "penicillin",
+      "led to development of",
+      "antibiotics"
+    ],
+    [
+      "Ernst Chain",
+      "led research on",
+      "penicillin"
+    ],
+    [
+      "penicillin",
+      "revolutionized treatment of",
+      "bacterial infections"
+    ],
+    [
+      "Sir Alexander Fleming",
+      "discovered",
+      "penicillin"
+    ],
+    [
+      "penicillin",
+      "is example of",
+      "scientific serendipity"
+    ],
+    [
+      "penicillin",
+      "treats",
+      "sepsis"
+    ],
+    [
+      "Howard Florey",
+      "worked at",
+      "University of Oxford"
+    ],
+    [
+      "Ernst Chain",
+      "worked at",
+      "University of Oxford"
+    ],
+    [
+      "penicillin",
+      "used during",
+      "World War II"
+    ],
+    [
+      "penicillin",
+      "treats",
+      "pneumonia"
+    ]
+  ],
+  "edges": [
+    "has antibacterial effect on",
+    "revolutionized treatment of",
+    "result from",
+    "worked at",
+    "named",
+    "discovered",
+    "led research on",
+    "contributed to",
+    "is example of",
+    "led to development of",
+    "identified",
+    "treats",
+    "improved outcomes in",
+    "include",
+    "used during"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

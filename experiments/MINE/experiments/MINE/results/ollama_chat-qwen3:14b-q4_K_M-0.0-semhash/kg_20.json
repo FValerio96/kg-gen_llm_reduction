@@ -1,0 +1,140 @@
+{
+  "entities": [
+    "distributed ledger technology",
+    "central banks",
+    "digital assets",
+    "Satoshi Nakamoto",
+    "Cryptocurrencies",
+    "altcoins",
+    "traditional fiat currencies",
+    "Bitcoin",
+    "decentralization",
+    "traditional banking services",
+    "financial system",
+    "tax evasion",
+    "speculators",
+    "governments",
+    "money laundering",
+    "underserved communities",
+    "investors",
+    "financial inclusion",
+    "peer-to-peer network",
+    "blockchain",
+    "regulatory bodies",
+    "consumer protection",
+    "smart contracts",
+    "impact on the financial world"
+  ],
+  "relations": [
+    [
+      "regulatory bodies",
+      "cite concerns about",
+      "tax evasion"
+    ],
+    [
+      "smart contracts",
+      "are based on",
+      "blockchain"
+    ],
+    [
+      "Cryptocurrencies",
+      "have impact on",
+      "impact on the financial world"
+    ],
+    [
+      "traditional fiat currencies",
+      "controlled by",
+      "governments"
+    ],
+    [
+      "altcoins",
+      "emerged after",
+      "Bitcoin"
+    ],
+    [
+      "regulatory bodies",
+      "cite concerns about",
+      "money laundering"
+    ],
+    [
+      "Cryptocurrencies",
+      "attract",
+      "speculators"
+    ],
+    [
+      "regulatory bodies",
+      "oversee",
+      "Cryptocurrencies"
+    ],
+    [
+      "governments",
+      "regulate",
+      "Cryptocurrencies"
+    ],
+    [
+      "Cryptocurrencies",
+      "empower",
+      "underserved communities"
+    ],
+    [
+      "Cryptocurrencies",
+      "reshape",
+      "financial system"
+    ],
+    [
+      "Cryptocurrencies",
+      "enable",
+      "financial inclusion"
+    ],
+    [
+      "Cryptocurrencies",
+      "attract",
+      "investors"
+    ],
+    [
+      "blockchain",
+      "is a type of",
+      "distributed ledger technology"
+    ],
+    [
+      "Cryptocurrencies",
+      "operate on",
+      "peer-to-peer network"
+    ],
+    [
+      "Bitcoin",
+      "created by",
+      "Satoshi Nakamoto"
+    ],
+    [
+      "traditional fiat currencies",
+      "controlled by",
+      "central banks"
+    ],
+    [
+      "regulatory bodies",
+      "focus on",
+      "consumer protection"
+    ]
+  ],
+  "edges": [
+    "regulate",
+    "created by",
+    "have impact on",
+    "are based on",
+    "oversee",
+    "reshape",
+    "operate on",
+    "is a type of",
+    "emerged after",
+    "empower",
+    "controlled by",
+    "enable",
+    "attract",
+    "cite concerns about",
+    "focus on"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

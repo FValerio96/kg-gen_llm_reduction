@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Architecture shapes the way we live, work, and interact with one another.",
+    "retrieved_context": "Architecture influences society. well-designed buildings boost local economy. architectural style conveys tradition. well-designed homes lead to communities. Architecture influences communities. architecture influences public spaces. well-designed homes promote pride. Architecture influences individuals. built environments should be economically sustainable. built environments should be socially equitable. architecture influences built environments. architectural style conveys modernity. architecture influences commercial areas. well-designed buildings attract investment. government building has domed roof. well-designed buildings attract tourism. well-designed homes promote ownership. architecture influences residential areas. well-designed homes lead to social cohesion. government building has grand columns. architectural style conveys authority. built environments should be environmentally responsible. neglected buildings deter investment.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Architecture influences society through the design of public spaces.",
+    "retrieved_context": "Architecture influences society. well-designed buildings boost local economy. architectural style conveys tradition. well-designed homes lead to communities. Architecture influences communities. public buildings serve as symbols of society's values. architecture influences public spaces. Architecture influences individuals. public buildings include schools. public buildings include libraries. public buildings include government offices. built environments should be economically sustainable. built environments should be socially equitable. public buildings include museums. architecture influences built environments. architectural style conveys modernity. architecture influences commercial areas. well-designed buildings attract investment. government building has domed roof. well-designed buildings attract tourism. architecture influences residential areas. government building has grand columns. architectural style conveys authority. built environments should be environmentally responsible. neglected buildings deter investment.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Public buildings serve as symbols of a society's values and priorities.",
+    "retrieved_context": "neglected buildings lead to economic decline. well-designed buildings boost local economy. public buildings serve as symbols of society's values. architecture influences public spaces. energy-efficient buildings reduce carbon footprint. public buildings include schools. public buildings include libraries. public buildings include government offices. public buildings include museums. architecture influences built environments. neglected buildings lead to social unrest. architecture influences commercial areas. government building has domed roof. well-designed buildings attract investment. well-designed buildings attract tourism. neglected buildings contribute to urban blight. energy-efficient buildings mitigate climate change. architecture influences residential areas. government building has grand columns. neglected buildings deter investment.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The design of public buildings can convey a sense of authority, tradition, or modernity.",
+    "retrieved_context": "Architecture influences society. well-designed buildings boost local economy. architectural style conveys tradition. well-designed homes lead to communities. Architecture influences communities. public buildings serve as symbols of society's values. architecture influences public spaces. well-designed homes promote pride. Architecture influences individuals. public buildings include schools. public buildings include libraries. public buildings include government offices. built environments should be economically sustainable. public buildings include museums. built environments should be socially equitable. architecture influences built environments. architectural style conveys modernity. architecture influences commercial areas. well-designed buildings attract investment. government building has domed roof. well-designed buildings attract tourism. well-designed homes promote ownership. architecture influences residential areas. well-designed homes lead to social cohesion. government building has grand columns. architectural style conveys authority. built environments should be environmentally responsible. neglected buildings deter investment.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Public buildings shape how people interact with their surroundings.",
+    "retrieved_context": "well-designed buildings boost local economy. neglected buildings lead to economic decline. architectural style conveys tradition. public buildings serve as symbols of society's values. architecture influences public spaces. city layout influences pedestrian safety. city layout influences movement through urban spaces. public buildings include schools. public buildings include libraries. public buildings include government offices. public buildings include museums. architecture influences built environments. neglected buildings lead to social unrest. architectural style conveys modernity. architecture influences commercial areas. government building has domed roof. well-designed buildings attract investment. well-designed buildings attract tourism. neglected buildings contribute to urban blight. city layout influences connectivity. architecture influences residential areas. government building has grand columns. architectural style conveys authority. neglected buildings deter investment.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The layout of a city influences how people move through urban spaces.",
+    "retrieved_context": "tourist attractions generate revenue for cities. architectural style conveys modernity. city layout influences connectivity. architecture influences residential areas. architecture influences public spaces. architecture influences commercial areas. architectural style conveys tradition. poorly planned street creates barriers to pedestrian safety. city layout influences pedestrian safety. architectural style conveys authority. poorly planned street creates barriers to connectivity. city layout influences movement through urban spaces. architecture influences built environments.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Well-designed parks can encourage social interaction and community engagement.",
+    "retrieved_context": "Architecture influences communities. architecture influences built environments. tourist attractions generate revenue for cities. well-designed homes promote ownership. well-designed buildings boost local economy. architecture influences residential areas. architecture influences public spaces. well-designed homes lead to social cohesion. architecture influences commercial areas. well-designed homes promote pride. well-designed buildings attract investment. Sydney Opera House is a tourist attraction. well-designed homes lead to communities. well-designed buildings attract tourism. Burj Khalifa is a tourist attraction. neglected buildings deter investment.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Architecture shapes the built environment of residential areas.",
+    "retrieved_context": "Architecture influences society. well-designed buildings boost local economy. architectural style conveys tradition. well-designed homes lead to communities. Architecture influences communities. architecture influences public spaces. well-designed homes promote pride. Architecture influences individuals. built environments should be economically sustainable. built environments should be socially equitable. architecture influences built environments. architectural style conveys modernity. architecture influences commercial areas. well-designed buildings attract investment. well-designed buildings attract tourism. well-designed homes promote ownership. architecture influences residential areas. well-designed homes lead to social cohesion. architectural style conveys authority. built environments should be environmentally responsible. neglected buildings deter investment.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The design of homes and neighborhoods impacts the quality of life of residents.",
+    "retrieved_context": "well-designed buildings boost local economy. well-designed homes lead to communities. green spaces improve air quality. Architecture influences communities. architecture influences public spaces. well-designed homes promote pride. poorly designed housing contribute to crime. poorly designed housing contribute to social isolation. built environments should be economically sustainable. built environments should be socially equitable. architecture influences built environments. green spaces reduce urban heat islands. architecture influences commercial areas. well-designed buildings attract investment. well-designed buildings attract tourism. green spaces enhance quality of life. well-designed homes promote ownership. architecture influences residential areas. well-designed homes lead to social cohesion. green spaces provide wildlife habitat. built environments should be environmentally responsible. neglected buildings deter investment.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Well-designed houses can promote a sense of pride and ownership among residents.",
+    "retrieved_context": "well-designed buildings boost local economy. architectural style conveys tradition. well-designed homes lead to communities. Architecture influences communities. public buildings serve as symbols of society's values. architecture influences public spaces. well-designed homes promote pride. poorly designed housing contribute to crime. public buildings include schools. public buildings include libraries. poorly designed housing contribute to social isolation. public buildings include government offices. public buildings include museums. architecture influences built environments. architectural style conveys modernity. architecture influences commercial areas. well-designed buildings attract investment. well-designed buildings attract tourism. well-designed homes promote ownership. architecture influences residential areas. well-designed homes lead to social cohesion. architectural style conveys authority. neglected buildings deter investment.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Architecture influences the economic development of a society.",
+    "retrieved_context": "Architecture influences society. well-designed buildings boost local economy. neglected buildings lead to economic decline. architectural style conveys tradition. well-designed homes lead to communities. Architecture influences communities. public buildings serve as symbols of society's values. architecture influences public spaces. Architecture influences individuals. public buildings include schools. public buildings include libraries. public buildings include government offices. built environments should be economically sustainable. built environments should be socially equitable. public buildings include museums. architecture influences built environments. neglected buildings lead to social unrest. architectural style conveys modernity. architecture influences commercial areas. well-designed buildings attract investment. well-designed buildings attract tourism. neglected buildings contribute to urban blight. architecture influences residential areas. architectural style conveys authority. built environments should be environmentally responsible. neglected buildings deter investment.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Well-designed buildings can attract investment and tourism, boosting the local economy.",
+    "retrieved_context": "well-designed buildings boost local economy. architectural style conveys tradition. well-designed homes lead to communities. Architecture influences communities. public buildings serve as symbols of society's values. well-designed homes promote pride. energy-efficient buildings reduce carbon footprint. public buildings include schools. public buildings include libraries. public buildings include government offices. Sydney Opera House is a tourist attraction. public buildings include museums. tourist attractions generate revenue for cities. architectural style conveys modernity. well-designed buildings attract investment. well-designed buildings attract tourism. Burj Khalifa is a tourist attraction. energy-efficient buildings mitigate climate change. well-designed homes promote ownership. well-designed homes lead to social cohesion. architectural style conveys authority. neglected buildings deter investment.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Architecture can influence the environment and sustainability.",
+    "retrieved_context": "Architecture influences society. well-designed buildings boost local economy. architectural style conveys tradition. well-designed homes lead to communities. Architecture influences communities. architecture influences public spaces. Architecture influences individuals. energy-efficient buildings reduce carbon footprint. built environments should be economically sustainable. built environments should be socially equitable. architecture influences built environments. architectural style conveys modernity. architecture influences commercial areas. well-designed buildings attract investment. well-designed buildings attract tourism. energy-efficient buildings mitigate climate change. architecture influences residential areas. architectural style conveys authority. built environments should be environmentally responsible. neglected buildings deter investment.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Designing energy-efficient buildings can help reduce the carbon footprint of the built environment.",
+    "retrieved_context": "well-designed buildings boost local economy. neglected buildings lead to economic decline. well-designed homes lead to communities. Architecture influences communities. architecture influences public spaces. well-designed homes promote pride. energy-efficient buildings reduce carbon footprint. built environments should be economically sustainable. built environments should be socially equitable. architecture influences built environments. neglected buildings lead to social unrest. architecture influences commercial areas. well-designed buildings attract investment. well-designed buildings attract tourism. neglected buildings contribute to urban blight. energy-efficient buildings mitigate climate change. well-designed homes promote ownership. architecture influences residential areas. well-designed homes lead to social cohesion. built environments should be environmentally responsible. neglected buildings deter investment.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Green spaces and urban forests can improve air quality and provide habitat for wildlife.",
+    "retrieved_context": "architecture influences built environments. green spaces enhance quality of life. energy-efficient buildings mitigate climate change. green spaces reduce urban heat islands. energy-efficient buildings reduce carbon footprint. green spaces provide wildlife habitat. built environments should be economically sustainable. built environments should be socially equitable. built environments should be environmentally responsible. green spaces improve air quality.",
+    "evaluation": 1
+  },
+  {
+    "accuracy": "60.00%"
+  }
+]

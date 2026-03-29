@@ -1,0 +1,276 @@
+{
+  "entities": [
+    "telecommunications",
+    "communication systems",
+    "geostationary satellites",
+    "Earth's climate",
+    "land cover",
+    "meteorologists",
+    "CubeSats",
+    "electric propulsion systems",
+    "national security",
+    "environmental monitoring",
+    "oceans",
+    "payload",
+    "data gathering",
+    "Satellites",
+    "radio signals",
+    "technology",
+    "monitoring our planet",
+    "traditional infrastructure",
+    "global challenges",
+    "low Earth orbit satellites",
+    "communication satellite",
+    "broadcasting",
+    "polar orbit",
+    "hurricanes",
+    "Earth observation",
+    "bus",
+    "natural disasters",
+    "remote sensing",
+    "global connectivity",
+    "propulsion",
+    "weather forecasting",
+    "remote and rural areas",
+    "tsunamis",
+    "geostationary orbit (GEO)",
+    "laser communication technology",
+    "solar panels",
+    "atmosphere",
+    "innovation",
+    "connect people worldwide",
+    "miniaturization",
+    "scientific research",
+    "navigation",
+    "low Earth orbit (LEO)",
+    "conservation efforts",
+    "communication",
+    "Earth stations",
+    "climate patterns",
+    "satellite internet",
+    "weather satellites"
+  ],
+  "relations": [
+    [
+      "communication satellite",
+      "relay",
+      "broadcasting"
+    ],
+    [
+      "satellite",
+      "include",
+      "payload"
+    ],
+    [
+      "satellites",
+      "launched into",
+      "polar orbit"
+    ],
+    [
+      "weather satellites",
+      "provide data for",
+      "meteorologists"
+    ],
+    [
+      "satellites",
+      "used in",
+      "national security"
+    ],
+    [
+      "satellites",
+      "used in",
+      "environmental monitoring"
+    ],
+    [
+      "scientific research satellites",
+      "study",
+      "oceans"
+    ],
+    [
+      "satellite",
+      "powered by",
+      "solar panels"
+    ],
+    [
+      "scientific research satellites",
+      "study",
+      "atmosphere"
+    ],
+    [
+      "CubeSats",
+      "are type of",
+      "satellites"
+    ],
+    [
+      "scientific research satellites",
+      "study",
+      "land cover"
+    ],
+    [
+      "weather satellites",
+      "monitor",
+      "climate patterns"
+    ],
+    [
+      "satellites",
+      "used in",
+      "conservation efforts"
+    ],
+    [
+      "Satellites",
+      "transform",
+      "communication"
+    ],
+    [
+      "weather satellites",
+      "monitor",
+      "weather patterns"
+    ],
+    [
+      "satellites",
+      "launched into",
+      "low Earth orbit (LEO)"
+    ],
+    [
+      "satellite",
+      "include",
+      "bus"
+    ],
+    [
+      "laser communication technology",
+      "increase",
+      "data transmission rates"
+    ],
+    [
+      "geostationary satellites",
+      "used in",
+      "telecommunications"
+    ],
+    [
+      "Earth stations",
+      "transmit",
+      "radio signals"
+    ],
+    [
+      "satellites",
+      "used to predict",
+      "natural disasters"
+    ],
+    [
+      "low Earth orbit satellites",
+      "used in",
+      "satellite internet"
+    ],
+    [
+      "satellites",
+      "used to predict",
+      "hurricanes"
+    ],
+    [
+      "satellites",
+      "used in",
+      "telecommunications"
+    ],
+    [
+      "satellites",
+      "launched into",
+      "geostationary orbit (GEO)"
+    ],
+    [
+      "satellites",
+      "used in",
+      "remote and rural areas"
+    ],
+    [
+      "satellites",
+      "provide",
+      "global connectivity"
+    ],
+    [
+      "electric propulsion systems",
+      "enable",
+      "satellites to maneuver"
+    ],
+    [
+      "satellites",
+      "communicate through",
+      "radio signals"
+    ],
+    [
+      "low Earth orbit satellites",
+      "used in",
+      "Earth observation"
+    ],
+    [
+      "satellites",
+      "used in",
+      "scientific research"
+    ],
+    [
+      "geostationary satellites",
+      "used in",
+      "broadcasting"
+    ],
+    [
+      "communication satellite",
+      "relay",
+      "telecommunications"
+    ],
+    [
+      "satellites",
+      "used to predict",
+      "tsunamis"
+    ],
+    [
+      "satellites",
+      "used in",
+      "weather forecasting"
+    ],
+    [
+      "Satellites",
+      "transform",
+      "data gathering"
+    ],
+    [
+      "Satellites",
+      "transform",
+      "monitoring our planet"
+    ],
+    [
+      "scientific research satellites",
+      "study",
+      "Earth's climate"
+    ],
+    [
+      "low Earth orbit satellites",
+      "used in",
+      "remote sensing"
+    ],
+    [
+      "Satellites",
+      "transform",
+      "navigation"
+    ]
+  ],
+  "edges": [
+    "increase",
+    "transform",
+    "used in",
+    "relay",
+    "monitor",
+    "enable",
+    "communicate through",
+    "are type of",
+    "provide data for",
+    "provide",
+    "used to predict",
+    "study",
+    "include",
+    "powered by",
+    "transmit",
+    "launched into"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,95 @@
+{
+  "entities": [
+    "supply chain",
+    "Paris",
+    "cafe culture",
+    "baristas",
+    "biodiversity loss",
+    "consumers",
+    "ethical sourcing",
+    "farmers",
+    "environmental implications",
+    "Coffee",
+    "Arabian Peninsula",
+    "Enlightenment period",
+    "water usage",
+    "17th century",
+    "personal identity",
+    "penny universities",
+    "London",
+    "Ethiopia",
+    "social status",
+    "social gatherings",
+    "Voltaire",
+    "deforestation",
+    "Kaldi",
+    "global coffee trade",
+    "lifestyle",
+    "Rousseau",
+    "Starbucks",
+    "coffee culture",
+    "coffee breaks",
+    "economic implications",
+    "qahveh khaneh",
+    "sustainability"
+  ],
+  "relations": [
+    [
+      "Paris",
+      "associated with",
+      "cafe culture"
+    ],
+    [
+      "Coffee",
+      "originated in",
+      "Ethiopia"
+    ],
+    [
+      "qahveh khaneh",
+      "facilitates",
+      "social gatherings"
+    ],
+    [
+      "supply chain",
+      "involves",
+      "consumers"
+    ],
+    [
+      "global coffee trade",
+      "has",
+      "economic implications"
+    ],
+    [
+      "London",
+      "associated with",
+      "penny universities"
+    ],
+    [
+      "cafe culture",
+      "emphasizes",
+      "sustainability"
+    ],
+    [
+      "cafe culture",
+      "emphasizes",
+      "ethical sourcing"
+    ],
+    [
+      "Starbucks",
+      "popularized",
+      "coffee culture"
+    ]
+  ],
+  "edges": [
+    "associated with",
+    "involves",
+    "emphasizes",
+    "popularized",
+    "facilitates",
+    "has",
+    "originated in"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,310 @@
+{
+  "entities": [
+    "internet",
+    "high-speed trains",
+    "walking",
+    "animal-drawn carts",
+    "maritime trade",
+    "goods",
+    "Blue Origin",
+    "steam-powered locomotives",
+    "electric vehicles",
+    "camels",
+    "sailing ships",
+    "General Motors",
+    "people",
+    "navigation apps",
+    "early humans",
+    "Transportation",
+    "Ford",
+    "trade routes",
+    "smart cities",
+    "steam engine",
+    "wheel",
+    "wheeled carts",
+    "chariots",
+    "Greeks",
+    "Romans",
+    "commercial aviation",
+    "mobile technology",
+    "transportation systems",
+    "drones",
+    "Phoenicians",
+    "hyperloop technology",
+    "space tourism",
+    "horses",
+    "oxen",
+    "canals",
+    "Elon Musk",
+    "space travel",
+    "sustainable practices",
+    "steamships",
+    "interplanetary travel",
+    "hyperloop trains",
+    "airplanes",
+    "SpaceX",
+    "ideas",
+    "railway networks",
+    "automobiles",
+    "human civilization",
+    "globalized world",
+    "ride-sharing services",
+    "autonomous vehicles"
+  ],
+  "relations": [
+    [
+      "people",
+      "began to use",
+      "horses"
+    ],
+    [
+      "Greeks",
+      "excelled in",
+      "maritime trade"
+    ],
+    [
+      "SpaceX",
+      "is pioneering",
+      "commercial spaceflight"
+    ],
+    [
+      "space tourism",
+      "is a possibility for",
+      "human exploration and colonization"
+    ],
+    [
+      "internet",
+      "led to the development of",
+      "ride-sharing services"
+    ],
+    [
+      "mobile technology",
+      "led to the development of",
+      "ride-sharing services"
+    ],
+    [
+      "autonomous vehicles",
+      "hold the promise of",
+      "safer, more efficient transportation systems"
+    ],
+    [
+      "steam-powered locomotives",
+      "revolutionized",
+      "land travel"
+    ],
+    [
+      "interplanetary travel",
+      "is a possibility for",
+      "human exploration and colonization"
+    ],
+    [
+      "drones",
+      "are emerging technologies in",
+      "transportation"
+    ],
+    [
+      "space travel",
+      "are emerging technologies in",
+      "transportation"
+    ],
+    [
+      "Ford",
+      "mass produced",
+      "automobiles"
+    ],
+    [
+      "transportation",
+      "has evolved from",
+      "animal-drawn carts"
+    ],
+    [
+      "airplanes",
+      "became dominant modes of transportation in",
+      "the 20th century"
+    ],
+    [
+      "transportation systems",
+      "has been driven by the need to connect",
+      "ideas"
+    ],
+    [
+      "wheel",
+      "revolutionized",
+      "transportation"
+    ],
+    [
+      "wheel",
+      "led to the development of",
+      "wheeled carts"
+    ],
+    [
+      "transportation",
+      "has evolved from",
+      "airplanes"
+    ],
+    [
+      "steam engine",
+      "marked a significant turning point in",
+      "transportation history"
+    ],
+    [
+      "transportation systems",
+      "has been driven by the need to connect",
+      "people"
+    ],
+    [
+      "transportation systems",
+      "has been driven by the need to connect",
+      "goods"
+    ],
+    [
+      "sailing ships",
+      "enabled",
+      "maritime trade"
+    ],
+    [
+      "people",
+      "began to use",
+      "oxen"
+    ],
+    [
+      "wheel",
+      "led to the development of",
+      "chariots"
+    ],
+    [
+      "people",
+      "began to use",
+      "camels"
+    ],
+    [
+      "Phoenicians",
+      "excelled in",
+      "maritime trade"
+    ],
+    [
+      "Transportation",
+      "has played a crucial role in the development of",
+      "human civilization"
+    ],
+    [
+      "commercial aviation",
+      "made possible",
+      "travel long distances"
+    ],
+    [
+      "hyperloop trains",
+      "are emerging technologies in",
+      "transportation"
+    ],
+    [
+      "smart cities",
+      "hold the promise of",
+      "safer, more efficient transportation systems"
+    ],
+    [
+      "canals",
+      "enabled",
+      "goods"
+    ],
+    [
+      "internet",
+      "led to the development of",
+      "electric vehicles"
+    ],
+    [
+      "sustainable practices",
+      "aim to create",
+      "more connected, efficient, and environmentally friendly transportation system"
+    ],
+    [
+      "transportation",
+      "has evolved from",
+      "walking"
+    ],
+    [
+      "transportation",
+      "has evolved from",
+      "high-speed trains"
+    ],
+    [
+      "railway networks",
+      "enabled",
+      "goods"
+    ],
+    [
+      "internet",
+      "led to the development of",
+      "navigation apps"
+    ],
+    [
+      "mobile technology",
+      "led to the development of",
+      "electric vehicles"
+    ],
+    [
+      "mobile technology",
+      "led to the development of",
+      "navigation apps"
+    ],
+    [
+      "steamships",
+      "revolutionized",
+      "sea travel"
+    ],
+    [
+      "General Motors",
+      "mass produced",
+      "automobiles"
+    ],
+    [
+      "hyperloop technology",
+      "was proposed by",
+      "Elon Musk"
+    ],
+    [
+      "transportation",
+      "was",
+      "walking"
+    ],
+    [
+      "Romans",
+      "excelled in",
+      "maritime trade"
+    ],
+    [
+      "Blue Origin",
+      "is pioneering",
+      "commercial spaceflight"
+    ],
+    [
+      "automobiles",
+      "became dominant modes of transportation in",
+      "the 20th century"
+    ]
+  ],
+  "edges": [
+    "excelled in",
+    "led to the development of",
+    "marked a significant turning point in",
+    "has played a crucial role in the development of",
+    "made possible",
+    "revolutionized",
+    "mass produced",
+    "has been driven by the need to connect",
+    "is a possibility for",
+    "began to use",
+    "has evolved from",
+    "aim to create",
+    "is pioneering",
+    "was proposed by",
+    "became dominant modes of transportation in",
+    "hold the promise of",
+    "are emerging technologies in",
+    "was",
+    "enabled"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

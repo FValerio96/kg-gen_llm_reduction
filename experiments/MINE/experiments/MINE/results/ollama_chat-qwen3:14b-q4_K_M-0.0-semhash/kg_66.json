@@ -1,0 +1,88 @@
+{
+  "entities": [
+    "Egyptians",
+    "platforms",
+    "digital devices",
+    "Claude Garamond",
+    "Johannes Gutenberg",
+    "printing press",
+    "branding",
+    "hieroglyphics",
+    "marketing",
+    "new printing technologies",
+    "Jan Tschichold",
+    "Giambattista Bodoni",
+    "Neville Brody",
+    "Renaissance period",
+    "Typography",
+    "Industrial Revolution",
+    "Paul Rand",
+    "ancient civilizations",
+    "communication",
+    "digital technology"
+  ],
+  "relations": [
+    [
+      "Typography",
+      "originated in",
+      "ancient civilizations"
+    ],
+    [
+      "digital technology",
+      "revolutionized",
+      "typography"
+    ],
+    [
+      "Industrial Revolution",
+      "brought",
+      "new printing technologies"
+    ],
+    [
+      "Johannes Gutenberg",
+      "invented",
+      "printing press"
+    ],
+    [
+      "digital devices",
+      "led to increased importance of",
+      "typography"
+    ],
+    [
+      "platforms",
+      "led to increased importance of",
+      "typography"
+    ],
+    [
+      "typography",
+      "plays role in",
+      "marketing"
+    ],
+    [
+      "Egyptians",
+      "used",
+      "hieroglyphics"
+    ],
+    [
+      "typography",
+      "plays role in",
+      "branding"
+    ],
+    [
+      "typography",
+      "plays role in",
+      "communication"
+    ]
+  ],
+  "edges": [
+    "revolutionized",
+    "used",
+    "plays role in",
+    "invented",
+    "originated in",
+    "brought",
+    "led to increased importance of"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

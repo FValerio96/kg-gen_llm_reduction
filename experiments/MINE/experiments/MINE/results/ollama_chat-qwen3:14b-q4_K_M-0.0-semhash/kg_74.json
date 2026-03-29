@@ -1,0 +1,301 @@
+{
+  "entities": [
+    "social issues",
+    "stress",
+    "satire",
+    "unique perspective",
+    "new ideas",
+    "responsible",
+    "injustices",
+    "laughter",
+    "critical thinking",
+    "challenges",
+    "social progress",
+    "entertainment",
+    "status quo",
+    "society",
+    "immune system",
+    "societal norms",
+    "comedians",
+    "diverse",
+    "shared laughter",
+    "conversations",
+    "camaraderie",
+    "promoting change",
+    "well-being",
+    "controversial topics",
+    "catalyst for change",
+    "offensive",
+    "unity",
+    "wit",
+    "shared experience",
+    "Comedy",
+    "beliefs",
+    "absurdities",
+    "ethical",
+    "boundaries",
+    "community",
+    "parody",
+    "stand-up comedy",
+    "barriers",
+    "taboo subjects",
+    "sensitivities",
+    "age",
+    "subjectivity of humor",
+    "complex",
+    "sitcoms",
+    "joy",
+    "background",
+    "stereotypes",
+    "social commentary",
+    "health benefits",
+    "movies"
+  ],
+  "relations": [
+    [
+      "Comedy",
+      "has the ability to address",
+      "controversial topics"
+    ],
+    [
+      "Comedy",
+      "is a tool for",
+      "fostering unity"
+    ],
+    [
+      "Comedy",
+      "is a means of",
+      "social commentary"
+    ],
+    [
+      "Comedy",
+      "is a means of fostering",
+      "unity"
+    ],
+    [
+      "Comedy",
+      "challenge",
+      "stereotypes"
+    ],
+    [
+      "comedians",
+      "use parody to highlight",
+      "injustices"
+    ],
+    [
+      "Comedy",
+      "allows broaching of",
+      "taboo subjects"
+    ],
+    [
+      "laughter",
+      "improves",
+      "well-being"
+    ],
+    [
+      "comedians",
+      "inspire action",
+      "social progress"
+    ],
+    [
+      "comedians",
+      "navigate between",
+      "sensitivities"
+    ],
+    [
+      "Comedy",
+      "encourages",
+      "critical thinking"
+    ],
+    [
+      "Comedy",
+      "sparks",
+      "conversations"
+    ],
+    [
+      "comedians",
+      "use humor",
+      "responsibly"
+    ],
+    [
+      "laughter",
+      "reduces",
+      "stress"
+    ],
+    [
+      "Comedy",
+      "plays a role in",
+      "society"
+    ],
+    [
+      "comedians",
+      "use wit to highlight",
+      "absurdities"
+    ],
+    [
+      "humor",
+      "is associated with",
+      "subjectivity of humor"
+    ],
+    [
+      "comedians",
+      "use humor to shed light on",
+      "social issues"
+    ],
+    [
+      "Comedy",
+      "is a vehicle for",
+      "social commentary"
+    ],
+    [
+      "laughter",
+      "transcends differences in",
+      "beliefs"
+    ],
+    [
+      "Comedy",
+      "challenge",
+      "status quo"
+    ],
+    [
+      "comedians",
+      "use satire to highlight",
+      "absurdities"
+    ],
+    [
+      "shared laughter",
+      "promotes",
+      "unity"
+    ],
+    [
+      "Comedy",
+      "introduces",
+      "new ideas"
+    ],
+    [
+      "comedians",
+      "challenge",
+      "societal norms"
+    ],
+    [
+      "laughter",
+      "brings people closer together in",
+      "joy"
+    ],
+    [
+      "laughter",
+      "has health benefits",
+      "health benefits"
+    ],
+    [
+      "comedians",
+      "navigate between",
+      "boundaries"
+    ],
+    [
+      "laughter",
+      "brings people closer together in",
+      "camaraderie"
+    ],
+    [
+      "Comedy",
+      "is a tool for",
+      "promoting change"
+    ],
+    [
+      "laughter",
+      "boosts",
+      "immune system"
+    ],
+    [
+      "Comedy",
+      "allows people to relax and forget about their troubles",
+      "pressures of daily life"
+    ],
+    [
+      "comedians",
+      "use parody to highlight",
+      "absurdities"
+    ],
+    [
+      "Comedy",
+      "is a source of",
+      "entertainment"
+    ],
+    [
+      "laughter",
+      "transcends differences in",
+      "background"
+    ],
+    [
+      "comedians",
+      "use wit to highlight",
+      "injustices"
+    ],
+    [
+      "Comedy",
+      "is a tool for",
+      "fostering community"
+    ],
+    [
+      "Comedy",
+      "is a catalyst for",
+      "change"
+    ],
+    [
+      "laughter",
+      "transcends differences in",
+      "age"
+    ],
+    [
+      "comedians",
+      "use humor",
+      "ethically"
+    ],
+    [
+      "comedians",
+      "use satire to highlight",
+      "injustices"
+    ],
+    [
+      "Comedy",
+      "is a form of",
+      "entertainment"
+    ]
+  ],
+  "edges": [
+    "allows broaching of",
+    "promotes",
+    "is a catalyst for",
+    "is a form of",
+    "improves",
+    "inspire action",
+    "challenge",
+    "use wit to highlight",
+    "has health benefits",
+    "introduces",
+    "navigate between",
+    "use humor to shed light on",
+    "plays a role in",
+    "use satire to highlight",
+    "is a means of",
+    "boosts",
+    "is a vehicle for",
+    "transcends differences in",
+    "is a tool for",
+    "encourages",
+    "is a source of",
+    "is associated with",
+    "reduces",
+    "use parody to highlight",
+    "is a means of fostering",
+    "allows people to relax and forget about their troubles",
+    "sparks",
+    "has the ability to address",
+    "use humor",
+    "brings people closer together in"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

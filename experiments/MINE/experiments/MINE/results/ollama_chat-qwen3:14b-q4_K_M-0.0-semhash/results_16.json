@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "axolotl is a type of salamander native to Mexico",
+    "retrieved_context": "migration requires energy conservation. migration involves insects. pangolin has overlapping scales. axolotl can regenerate tail. pangolin curls into tight ball. elongated middle finger uses surgical precision. protective scales are made of keratin. mantis shrimp is found in tropical waters. medicinal properties are believed in protective scales. pangolin is a trafficked animals. aye-aye has elongated middle finger. elongated middle finger detects hollow chambers. axolotl can regenerate limbs. axolotl is native to Mexico. mantis shrimp breaks open crabs. elongated middle finger is used to extract insects. axolotl can regenerate spinal cord. mantis shrimp has powerful punch. pangolin has protective scales. elongated middle finger taps on tree bark. scientists study regenerative capacity. common swift undertakes migration. elongated middle finger hooks out insects. mantis shrimp uses club-like appendage. natural world is full of diversity of adaptations. mantis shrimp breaks open mollusks. evolution is studied through animal adaptations. axolotl can regenerate brain. axolotl has regenerative capacity. mantis shrimp can strike with force of .22 caliber bullet. axolotl is a type of salamander. trafficked animals are due to medicinal properties. mantis shrimp is a crustacean.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "axolotl can regenerate lost body parts, including limbs, tail, and parts of its brain and spinal cord",
+    "retrieved_context": "barreleye fish can see prey. scientists gain insights into complexities of evolution. axolotl can regenerate spinal cord. scientists hope to unlock medical treatments. barreleye fish has transparent head. evolution is studied through animal adaptations. axolotl can regenerate tail. axolotl can regenerate brain. tubular eyes point upward. axolotl can regenerate limbs. axolotl is native to Mexico. barreleye fish is a deep-sea dweller. axolotl has regenerative capacity. scientists study regenerative capacity. axolotl is a type of salamander. barreleye fish has tubular eyes. natural world is full of diversity of adaptations.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "mantis shrimp is a colorful crustacean found in tropical waters",
+    "retrieved_context": "migration requires energy conservation. migration involves insects. elongated middle finger uses surgical precision. barreleye fish has tubular eyes. mantis shrimp is found in tropical waters. barreleye fish has transparent head. aye-aye has elongated middle finger. aye-aye is a lemur. elongated middle finger detects hollow chambers. mantis shrimp breaks open crabs. elongated middle finger is used to extract insects. barreleye fish can see prey. mantis shrimp has powerful punch. aye-aye is native to Madagascar. elongated middle finger taps on tree bark. common swift undertakes migration. elongated middle finger hooks out insects. mantis shrimp uses club-like appendage. mantis shrimp breaks open mollusks. barreleye fish is a deep-sea dweller. mantis shrimp can strike with force of .22 caliber bullet. mantis shrimp is a crustacean.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "mantis shrimp has one of the most powerful punches in the animal kingdom",
+    "retrieved_context": "migration requires energy conservation. migration involves insects. pangolin has overlapping scales. pangolin curls into tight ball. elongated middle finger uses surgical precision. mantis shrimp is found in tropical waters. aye-aye has elongated middle finger. medicinal properties are believed in protective scales. pangolin is a trafficked animals. elongated middle finger detects hollow chambers. mantis shrimp breaks open crabs. elongated middle finger is used to extract insects. mantis shrimp has powerful punch. pangolin has protective scales. animal kingdom shows resilience of life. elongated middle finger taps on tree bark. common swift undertakes migration. elongated middle finger hooks out insects. mantis shrimp uses club-like appendage. mantis shrimp breaks open mollusks. evolution is studied through animal adaptations. mantis shrimp can strike with force of .22 caliber bullet. trafficked animals are due to medicinal properties. mantis shrimp is a crustacean.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "pangolin has protective scales made of keratin",
+    "retrieved_context": "pangolin has overlapping scales. pangolin curls into tight ball. axolotl can regenerate tail. protective scales are made of keratin. keratin is found in nails. medicinal properties are believed in protective scales. mantis shrimp is found in tropical waters. pangolin is a trafficked animals. axolotl can regenerate limbs. axolotl is native to Mexico. mantis shrimp breaks open crabs. axolotl can regenerate spinal cord. mantis shrimp has powerful punch. pangolin has protective scales. scientists study regenerative capacity. mantis shrimp uses club-like appendage. mantis shrimp breaks open mollusks. axolotl can regenerate brain. axolotl has regenerative capacity. mantis shrimp can strike with force of .22 caliber bullet. axolotl is a type of salamander. keratin is found in human hair. mantis shrimp is a crustacean. trafficked animals are due to medicinal properties.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "pangolin curls into a tight ball with overlapping scales when threatened",
+    "retrieved_context": "common swift has extraordinary flying abilities. migration involves insects. pangolin has overlapping scales. pangolin curls into tight ball. elongated middle finger uses surgical precision. protective scales are made of keratin. keratin is found in nails. medicinal properties are believed in protective scales. common swift has unique wing shape. pangolin is a trafficked animals. common swift has reduced muscle mass. aye-aye has elongated middle finger. aye-aye is a lemur. elongated middle finger detects hollow chambers. unique wing shape allows for efficient gliding. elongated middle finger is used to extract insects. trafficked animals are due to medicinal properties. aye-aye is native to Madagascar. pangolin has protective scales. elongated middle finger taps on tree bark. common swift can stay aloft for months feeding on insects. common swift undertakes migration. elongated middle finger hooks out insects. keratin is found in human hair. common swift is a bird.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "common swift spends almost its entire life in the air",
+    "retrieved_context": "barreleye fish can see prey. migration requires energy conservation. common swift has extraordinary flying abilities. migration involves insects. common swift has unique wing shape. common swift has reduced muscle mass. barreleye fish has transparent head. tubular eyes point upward. natural world is full of diversity of adaptations. animal kingdom shows resilience of life. common swift can stay aloft for months feeding on insects. barreleye fish has tubular eyes. barreleye fish is a deep-sea dweller. common swift undertakes migration. unique wing shape allows for efficient gliding. transparent head helps avoid detection by predators. common swift is a bird.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "common swift can stay aloft for months at a time",
+    "retrieved_context": "migration requires energy conservation. common swift has extraordinary flying abilities. migration involves insects. scientists hope to unlock medical treatments. pangolin has overlapping scales. tubular eyes point upward. axolotl can regenerate tail. pangolin curls into tight ball. elongated middle finger uses surgical precision. barreleye fish has tubular eyes. protective scales are made of keratin. transparent head helps avoid detection by predators. medicinal properties are believed in protective scales. common swift has unique wing shape. common swift has reduced muscle mass. barreleye fish has transparent head. pangolin is a trafficked animals. aye-aye has elongated middle finger. aye-aye is a lemur. elongated middle finger detects hollow chambers. axolotl can regenerate limbs. axolotl is native to Mexico. unique wing shape allows for efficient gliding. elongated middle finger is used to extract insects. barreleye fish can see prey. scientists gain insights into complexities of evolution. axolotl can regenerate spinal cord. aye-aye is native to Madagascar. pangolin has protective scales. elongated middle finger taps on tree bark. common swift can stay aloft for months feeding on insects. scientists study regenerative capacity. common swift undertakes migration. elongated middle finger hooks out insects. axolotl can regenerate brain. barreleye fish is a deep-sea dweller. axolotl has regenerative capacity. axolotl is a type of salamander. trafficked animals are due to medicinal properties. common swift is a bird.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "barreleye fish is a deep-sea dweller with a transparent head and tubular eyes",
+    "retrieved_context": "mantis shrimp breaks open mollusks. barreleye fish can see prey. mantis shrimp has powerful punch. mantis shrimp is found in tropical waters. barreleye fish has transparent head. evolution is studied through animal adaptations. tubular eyes point upward. barreleye fish is a deep-sea dweller. mantis shrimp can strike with force of .22 caliber bullet. mantis shrimp breaks open crabs. mantis shrimp is a crustacean. barreleye fish has tubular eyes. mantis shrimp uses club-like appendage. transparent head helps avoid detection by predators. natural world is full of diversity of adaptations.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "barreleye fish can see prey silhouetted against the darkness above",
+    "retrieved_context": "barreleye fish can see prey. common swift has extraordinary flying abilities. barreleye fish has transparent head. common swift has unique wing shape. evolution is studied through animal adaptations. tubular eyes point upward. common swift has reduced muscle mass. barreleye fish is a deep-sea dweller. common swift can stay aloft for months feeding on insects. common swift undertakes migration. barreleye fish has tubular eyes. transparent head helps avoid detection by predators. common swift is a bird.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "aye-aye is a lemur native to Madagascar",
+    "retrieved_context": "common swift has extraordinary flying abilities. axolotl can regenerate tail. elongated middle finger uses surgical precision. aye-aye has elongated middle finger. mantis shrimp is found in tropical waters. common swift has unique wing shape. common swift has reduced muscle mass. aye-aye is a lemur. elongated middle finger detects hollow chambers. axolotl can regenerate limbs. axolotl is native to Mexico. mantis shrimp breaks open crabs. elongated middle finger is used to extract insects. axolotl can regenerate spinal cord. mantis shrimp has powerful punch. aye-aye is native to Madagascar. elongated middle finger taps on tree bark. common swift can stay aloft for months feeding on insects. common swift undertakes migration. elongated middle finger hooks out insects. mantis shrimp uses club-like appendage. mantis shrimp breaks open mollusks. axolotl can regenerate brain. axolotl has regenerative capacity. mantis shrimp can strike with force of .22 caliber bullet. axolotl is a type of salamander. mantis shrimp is a crustacean. common swift is a bird.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "aye-aye has an elongated middle finger used to extract insects from tree bark",
+    "retrieved_context": "migration requires energy conservation. migration involves insects. common swift has extraordinary flying abilities. axolotl can regenerate tail. elongated middle finger uses surgical precision. aye-aye has elongated middle finger. common swift has unique wing shape. common swift has reduced muscle mass. aye-aye is a lemur. elongated middle finger detects hollow chambers. axolotl can regenerate limbs. axolotl is native to Mexico. elongated middle finger is used to extract insects. axolotl can regenerate spinal cord. aye-aye is native to Madagascar. elongated middle finger taps on tree bark. common swift can stay aloft for months feeding on insects. common swift undertakes migration. elongated middle finger hooks out insects. axolotl can regenerate brain. axolotl has regenerative capacity. axolotl is a type of salamander. common swift is a bird.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "animals have evolved an astonishing array of adaptations to ensure their survival",
+    "retrieved_context": "barreleye fish can see prey. scientists gain insights into complexities of evolution. scientists hope to unlock medical treatments. barreleye fish has transparent head. evolution is studied through animal adaptations. animal kingdom shows resilience of life. barreleye fish is a deep-sea dweller. scientists study regenerative capacity. barreleye fish has tubular eyes. transparent head helps avoid detection by predators. natural world is full of diversity of adaptations.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "studying unusual adaptations provides valuable insights into the complexities of evolution",
+    "retrieved_context": "scientists gain insights into complexities of evolution. common swift has extraordinary flying abilities. scientists hope to unlock medical treatments. barreleye fish has transparent head. common swift has unique wing shape. evolution is studied through animal adaptations. common swift has reduced muscle mass. common swift can stay aloft for months feeding on insects. scientists study regenerative capacity. common swift undertakes migration. common swift is a bird. unique wing shape allows for efficient gliding. transparent head helps avoid detection by predators. natural world is full of diversity of adaptations.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "animal adaptations showcase the ingenuity and diversity of life on Earth",
+    "retrieved_context": "barreleye fish can see prey. scientists gain insights into complexities of evolution. scientists hope to unlock medical treatments. barreleye fish has transparent head. evolution is studied through animal adaptations. animal kingdom shows resilience of life. barreleye fish is a deep-sea dweller. scientists study regenerative capacity. barreleye fish has tubular eyes. natural world is full of diversity of adaptations.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "53.33%"
+  }
+]

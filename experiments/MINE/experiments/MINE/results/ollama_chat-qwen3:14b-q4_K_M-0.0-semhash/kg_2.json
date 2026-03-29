@@ -1,0 +1,115 @@
+{
+  "entities": [
+    "job displacement",
+    "developers",
+    "inequality",
+    "accountability",
+    "facial recognition technology",
+    "users",
+    "regulations",
+    "societal impact",
+    "bias",
+    "hiring processes",
+    "ethical guidelines",
+    "privacy",
+    "AI system",
+    "Artificial Intelligence (AI)",
+    "transparency",
+    "governments",
+    "corporations"
+  ],
+  "relations": [
+    [
+      "Artificial Intelligence (AI)",
+      "can lead to",
+      "inequality"
+    ],
+    [
+      "Artificial Intelligence (AI)",
+      "raises ethical dilemmas about",
+      "transparency"
+    ],
+    [
+      "facial recognition technology",
+      "can lead to abuse of power by",
+      "corporations"
+    ],
+    [
+      "Artificial Intelligence (AI)",
+      "raises ethical dilemmas about",
+      "privacy"
+    ],
+    [
+      "Artificial Intelligence (AI)",
+      "requires",
+      "ethical guidelines"
+    ],
+    [
+      "Artificial Intelligence (AI)",
+      "raises ethical dilemmas about",
+      "accountability"
+    ],
+    [
+      "AI system",
+      "requires",
+      "transparency"
+    ],
+    [
+      "Artificial Intelligence (AI)",
+      "can lead to concentration of power in",
+      "corporations"
+    ],
+    [
+      "Artificial Intelligence (AI)",
+      "requires",
+      "regulations"
+    ],
+    [
+      "Artificial Intelligence (AI)",
+      "raises ethical dilemmas about",
+      "societal impact"
+    ],
+    [
+      "AI system",
+      "requires",
+      "accountability"
+    ],
+    [
+      "hiring processes",
+      "can involve",
+      "bias"
+    ],
+    [
+      "Artificial Intelligence (AI)",
+      "can lead to",
+      "job displacement"
+    ],
+    [
+      "Artificial Intelligence (AI)",
+      "raises ethical dilemmas about",
+      "bias"
+    ],
+    [
+      "facial recognition technology",
+      "can lead to abuse of power by",
+      "governments"
+    ],
+    [
+      "facial recognition technology",
+      "raises questions about",
+      "privacy"
+    ]
+  ],
+  "edges": [
+    "can involve",
+    "can lead to",
+    "raises questions about",
+    "can lead to concentration of power in",
+    "raises ethical dilemmas about",
+    "can lead to abuse of power by",
+    "requires"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

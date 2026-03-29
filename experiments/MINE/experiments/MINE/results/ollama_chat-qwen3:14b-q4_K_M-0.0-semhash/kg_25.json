@@ -1,0 +1,143 @@
+{
+  "entities": [
+    "Cardiff Giant",
+    "Piltdown Man",
+    "1869",
+    "1996",
+    "H.G. Wells",
+    "fake Vermeer paintings",
+    "George Hull",
+    "1938",
+    "postmodernist academic discourse",
+    "Sokal Affair",
+    "orangutan jawbone",
+    "1930s",
+    "New York",
+    "War of the Worlds",
+    "Orson Welles",
+    "1912",
+    "Social Text",
+    "1940s",
+    "Han van Meegeren",
+    "Vermeer",
+    "England",
+    "Hermann G\u00f6ring",
+    "1953",
+    "human cranium",
+    "Alan Sokal"
+  ],
+  "relations": [
+    [
+      "War of the Worlds",
+      "based on",
+      "H.G. Wells"
+    ],
+    [
+      "War of the Worlds",
+      "created by",
+      "Orson Welles"
+    ],
+    [
+      "Han van Meegeren",
+      "active in",
+      "1940s"
+    ],
+    [
+      "Cardiff Giant",
+      "discovered in",
+      "1869"
+    ],
+    [
+      "Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity",
+      "published by",
+      "Social Text"
+    ],
+    [
+      "Sokal Affair",
+      "occurred in",
+      "1996"
+    ],
+    [
+      "Piltdown Man",
+      "revealed in",
+      "1953"
+    ],
+    [
+      "Cardiff Giant",
+      "discovered in",
+      "New York"
+    ],
+    [
+      "Piltdown Man",
+      "discovered in",
+      "1912"
+    ],
+    [
+      "Alan Sokal",
+      "submitted",
+      "Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity"
+    ],
+    [
+      "Han van Meegeren",
+      "active in",
+      "1930s"
+    ],
+    [
+      "Piltdown Man",
+      "consists of",
+      "orangutan jawbone"
+    ],
+    [
+      "fake Vermeer paintings",
+      "purchased by",
+      "Hermann G\u00f6ring"
+    ],
+    [
+      "George Hull",
+      "created by",
+      "Cardiff Giant"
+    ],
+    [
+      "Sokal Affair",
+      "exposed shortcomings of",
+      "postmodernist academic discourse"
+    ],
+    [
+      "War of the Worlds",
+      "broadcast in",
+      "1938"
+    ],
+    [
+      "Piltdown Man",
+      "consists of",
+      "human cranium"
+    ],
+    [
+      "Piltdown Man",
+      "discovered in",
+      "England"
+    ],
+    [
+      "Han van Meegeren",
+      "created by",
+      "fake Vermeer paintings"
+    ]
+  ],
+  "edges": [
+    "created by",
+    "occurred in",
+    "exposed shortcomings of",
+    "consists of",
+    "purchased by",
+    "revealed in",
+    "based on",
+    "broadcast in",
+    "active in",
+    "discovered in",
+    "published by",
+    "submitted"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

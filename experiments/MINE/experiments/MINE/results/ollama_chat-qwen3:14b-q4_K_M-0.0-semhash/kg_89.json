@@ -1,0 +1,291 @@
+{
+  "entities": [
+    "cultural appreciation",
+    "empathy",
+    "teachers",
+    "inclusive education",
+    "dominant cultural values",
+    "richness of human diversity",
+    "cultural innovation",
+    "gender equality",
+    "society",
+    "marginalized groups",
+    "schools",
+    "institutions",
+    "cultural traditions",
+    "education",
+    "inclusive culture",
+    "behaviors",
+    "cultural practices",
+    "values",
+    "customs",
+    "cultural hegemony",
+    "beliefs",
+    "cultural norms",
+    "power dynamics",
+    "cultural identity",
+    "heritage",
+    "harmonious society",
+    "social change",
+    "traditions",
+    "cultural diversity",
+    "equitable culture",
+    "culture",
+    "representative education",
+    "cultural heritage",
+    "pride",
+    "knowledge",
+    "traditional gender roles",
+    "just culture",
+    "cultural change",
+    "identity",
+    "history classes",
+    "minority voices",
+    "students",
+    "cultural knowledge",
+    "cultural achievements",
+    "inequalities",
+    "cultural understanding",
+    "diverse society",
+    "tolerance",
+    "globalized world",
+    "norms"
+  ],
+  "relations": [
+    [
+      "educational systems",
+      "prioritize",
+      "dominant cultural values"
+    ],
+    [
+      "dominant cultural values",
+      "are imposed on",
+      "marginalized groups"
+    ],
+    [
+      "education",
+      "catalyzes",
+      "cultural innovation"
+    ],
+    [
+      "education",
+      "is a tool for",
+      "cultural hegemony"
+    ],
+    [
+      "education",
+      "influences",
+      "society"
+    ],
+    [
+      "education",
+      "teaches",
+      "cultural heritage"
+    ],
+    [
+      "schools",
+      "teaches",
+      "cultural norms"
+    ],
+    [
+      "dominant cultural values",
+      "erase",
+      "minority voices"
+    ],
+    [
+      "cultural hegemony",
+      "reinforces",
+      "power dynamics"
+    ],
+    [
+      "education",
+      "fosters",
+      "equitable culture"
+    ],
+    [
+      "education",
+      "influences",
+      "values"
+    ],
+    [
+      "education",
+      "promotes",
+      "cultural diversity"
+    ],
+    [
+      "inclusive education",
+      "ensures",
+      "no voices are silenced"
+    ],
+    [
+      "education",
+      "exposes",
+      "students"
+    ],
+    [
+      "cultural hegemony",
+      "perpetuates",
+      "inequalities"
+    ],
+    [
+      "education",
+      "shapes",
+      "cultural norms"
+    ],
+    [
+      "schools",
+      "teaches",
+      "cultural values"
+    ],
+    [
+      "education",
+      "influences",
+      "beliefs"
+    ],
+    [
+      "education",
+      "develops",
+      "cultural identity"
+    ],
+    [
+      "education",
+      "teaches",
+      "cultural traditions"
+    ],
+    [
+      "education",
+      "shapes",
+      "cultural practices"
+    ],
+    [
+      "education",
+      "challenges",
+      "traditional gender roles"
+    ],
+    [
+      "education",
+      "fosters",
+      "just culture"
+    ],
+    [
+      "education",
+      "shapes",
+      "culture"
+    ],
+    [
+      "education",
+      "preserves",
+      "culture"
+    ],
+    [
+      "education",
+      "promotes",
+      "cultural appreciation"
+    ],
+    [
+      "education",
+      "fosters",
+      "diverse society"
+    ],
+    [
+      "education",
+      "catalyzes",
+      "cultural change"
+    ],
+    [
+      "education",
+      "instills",
+      "identity"
+    ],
+    [
+      "education",
+      "challenges",
+      "cultural norms"
+    ],
+    [
+      "education",
+      "transmits",
+      "cultural knowledge"
+    ],
+    [
+      "education",
+      "encourages",
+      "empathy"
+    ],
+    [
+      "education",
+      "encourages",
+      "tolerance"
+    ],
+    [
+      "education",
+      "advances",
+      "gender equality"
+    ],
+    [
+      "education",
+      "transforms",
+      "culture"
+    ],
+    [
+      "history classes",
+      "cover",
+      "cultural achievements"
+    ],
+    [
+      "education",
+      "instills",
+      "pride"
+    ],
+    [
+      "education",
+      "promotes",
+      "cultural understanding"
+    ],
+    [
+      "education",
+      "celebrates",
+      "richness of human diversity"
+    ],
+    [
+      "schools",
+      "are",
+      "institutions"
+    ],
+    [
+      "education",
+      "influences",
+      "behaviors"
+    ]
+  ],
+  "edges": [
+    "fosters",
+    "promotes",
+    "develops",
+    "challenges",
+    "prioritize",
+    "erase",
+    "catalyzes",
+    "are",
+    "influences",
+    "ensures",
+    "celebrates",
+    "transforms",
+    "transmits",
+    "cover",
+    "are imposed on",
+    "advances",
+    "instills",
+    "exposes",
+    "is a tool for",
+    "encourages",
+    "preserves",
+    "teaches",
+    "perpetuates",
+    "reinforces",
+    "shapes"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

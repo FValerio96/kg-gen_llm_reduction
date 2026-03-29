@@ -1,0 +1,287 @@
+{
+  "entities": [
+    "research",
+    "Broca's area",
+    "brain's plasticity",
+    "human cognition",
+    "language processing",
+    "production",
+    "Wernicke's area",
+    "reading",
+    "phonemes",
+    "phonological",
+    "mental lexicon",
+    "children",
+    "writing",
+    "comprehension",
+    "angular gyrus",
+    "speech sounds",
+    "expressive aphasia",
+    "aphasia",
+    "linguistic input",
+    "developing brains",
+    "neurorehabilitation",
+    "written symbols",
+    "articulatory muscles",
+    "regions",
+    "semantic",
+    "language development",
+    "semantic processing",
+    "left temporal lobe",
+    "graphemes",
+    "intricate computations",
+    "receptive aphasia",
+    "learning new languages",
+    "syntactic",
+    "left frontal lobe",
+    "neural networks",
+    "brain's capacity",
+    "visual cortex",
+    "acquisition",
+    "grammatical rules",
+    "arcuate fasciculus",
+    "frontal lobe",
+    "motor areas",
+    "communication disorders",
+    "neural pathways",
+    "left hemisphere",
+    "communication",
+    "premotor cortex",
+    "perception",
+    "human brain",
+    "auditory cortex"
+  ],
+  "relations": [
+    [
+      "comprehension",
+      "involves",
+      "syntactic"
+    ],
+    [
+      "perception",
+      "begins in",
+      "visual cortex"
+    ],
+    [
+      "production",
+      "involves",
+      "articulatory muscles"
+    ],
+    [
+      "Broca's area",
+      "involves",
+      "production"
+    ],
+    [
+      "Wernicke's area",
+      "located in",
+      "left temporal lobe"
+    ],
+    [
+      "perception",
+      "begins in",
+      "auditory cortex"
+    ],
+    [
+      "language processing",
+      "involves",
+      "regions"
+    ],
+    [
+      "processing of language",
+      "divided into",
+      "production"
+    ],
+    [
+      "comprehension",
+      "involves",
+      "angular gyrus"
+    ],
+    [
+      "perception",
+      "involves",
+      "speech sounds"
+    ],
+    [
+      "language acquisition",
+      "involves",
+      "learning new languages"
+    ],
+    [
+      "comprehension",
+      "involves",
+      "Broca's area"
+    ],
+    [
+      "Wernicke's area",
+      "involves",
+      "comprehension"
+    ],
+    [
+      "perception",
+      "involves",
+      "written symbols"
+    ],
+    [
+      "human brain",
+      "distinguish between",
+      "phonemes"
+    ],
+    [
+      "processing of language",
+      "divided into",
+      "acquisition"
+    ],
+    [
+      "production",
+      "involves",
+      "mental lexicon"
+    ],
+    [
+      "processing of language",
+      "divided into",
+      "comprehension"
+    ],
+    [
+      "arcuate fasciculus",
+      "involves",
+      "connecting Broca's area and Wernicke's area"
+    ],
+    [
+      "arcuate fasciculus",
+      "connects",
+      "Broca's area"
+    ],
+    [
+      "language processing",
+      "is a function of",
+      "human brain"
+    ],
+    [
+      "production",
+      "involves",
+      "motor areas"
+    ],
+    [
+      "children",
+      "have",
+      "developing brains"
+    ],
+    [
+      "comprehension",
+      "involves",
+      "phonological"
+    ],
+    [
+      "Wernicke's area",
+      "involves",
+      "linking words to meanings"
+    ],
+    [
+      "comprehension",
+      "involves",
+      "left hemisphere"
+    ],
+    [
+      "comprehension",
+      "involves",
+      "semantic"
+    ],
+    [
+      "production",
+      "generates",
+      "written language"
+    ],
+    [
+      "language acquisition",
+      "involves",
+      "grammatical rules"
+    ],
+    [
+      "production",
+      "involves",
+      "Broca's area"
+    ],
+    [
+      "comprehension",
+      "involves",
+      "linking words to meanings"
+    ],
+    [
+      "language processing",
+      "involves",
+      "neural pathways"
+    ],
+    [
+      "processing of language",
+      "divided into",
+      "perception"
+    ],
+    [
+      "developing brains",
+      "have",
+      "brain's plasticity"
+    ],
+    [
+      "information",
+      "processed and analyzed in",
+      "Wernicke's area"
+    ],
+    [
+      "human brain",
+      "distinguish between",
+      "graphemes"
+    ],
+    [
+      "production",
+      "involves",
+      "premotor cortex"
+    ],
+    [
+      "Broca's area",
+      "located in",
+      "left frontal lobe"
+    ],
+    [
+      "language acquisition",
+      "involves",
+      "language structures"
+    ],
+    [
+      "Broca's area",
+      "involves",
+      "processing grammatical rules"
+    ],
+    [
+      "arcuate fasciculus",
+      "connects",
+      "Wernicke's area"
+    ],
+    [
+      "production",
+      "generates",
+      "spoken language"
+    ],
+    [
+      "language acquisition",
+      "supported by",
+      "brain's plasticity"
+    ]
+  ],
+  "edges": [
+    "have",
+    "processed and analyzed in",
+    "involves",
+    "located in",
+    "begins in",
+    "divided into",
+    "supported by",
+    "is a function of",
+    "generates",
+    "connects",
+    "distinguish between"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

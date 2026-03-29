@@ -1,0 +1,221 @@
+{
+  "entities": [
+    "Arab Spring",
+    "2010",
+    "Rosa Parks",
+    "American Revolution",
+    "Belarus",
+    "Tunisia",
+    "dictators",
+    "China",
+    "fraternity",
+    "civil rights legislation",
+    "communist state",
+    "Romanov dynasty",
+    "Protests",
+    "French Revolution",
+    "Middle East",
+    "1917",
+    "Revolutions",
+    "Tiananmen Square massacre",
+    "systemic racism",
+    "Bolsheviks",
+    "ancient Egypt",
+    "Martin Luther King Jr.",
+    "Vladimir Lenin",
+    "liberty",
+    "pyramids",
+    "equality",
+    "Black Lives Matter movement",
+    "1789",
+    "civil rights movement",
+    "Declaration of Independence",
+    "1776",
+    "North Africa",
+    "police brutality",
+    "1960s",
+    "monarchy",
+    "Russian Revolution",
+    "republic",
+    "socialist movements",
+    "racial justice"
+  ],
+  "relations": [
+    [
+      "Black Lives Matter movement",
+      "emerged in response to",
+      "police brutality"
+    ],
+    [
+      "Tiananmen Square massacre",
+      "occurred in",
+      "China"
+    ],
+    [
+      "civil rights legislation",
+      "passed in",
+      "1960s"
+    ],
+    [
+      "civil rights movement",
+      "led by",
+      "Rosa Parks"
+    ],
+    [
+      "Black Lives Matter movement",
+      "has galvanized",
+      "racial justice"
+    ],
+    [
+      "French Revolution",
+      "occurred in",
+      "1789"
+    ],
+    [
+      "civil rights movement",
+      "led by",
+      "Martin Luther King Jr."
+    ],
+    [
+      "Revolutions",
+      "have played a role in shaping",
+      "the course of history"
+    ],
+    [
+      "Arab Spring",
+      "spread to",
+      "North Africa"
+    ],
+    [
+      "Arab Spring",
+      "spread to",
+      "Middle East"
+    ],
+    [
+      "French Revolution",
+      "established",
+      "republic"
+    ],
+    [
+      "Russian Revolution",
+      "occurred in",
+      "1917"
+    ],
+    [
+      "French Revolution",
+      "overthrew",
+      "monarchy"
+    ],
+    [
+      "republic",
+      "based on",
+      "liberty"
+    ],
+    [
+      "Russian Revolution",
+      "sparked",
+      "socialist movements"
+    ],
+    [
+      "Russian Revolution",
+      "established",
+      "communist state"
+    ],
+    [
+      "Black Lives Matter movement",
+      "has galvanized",
+      "equality"
+    ],
+    [
+      "Russian Revolution",
+      "ended",
+      "Romanov dynasty"
+    ],
+    [
+      "republic",
+      "based on",
+      "equality"
+    ],
+    [
+      "Protests",
+      "dates back to",
+      "ancient Egypt"
+    ],
+    [
+      "Russian Revolution",
+      "led by",
+      "Bolsheviks"
+    ],
+    [
+      "Arab Spring",
+      "led to the overthrow of",
+      "dictators"
+    ],
+    [
+      "Arab Spring",
+      "began in",
+      "Tunisia"
+    ],
+    [
+      "Arab Spring",
+      "began in",
+      "2010"
+    ],
+    [
+      "Bolsheviks",
+      "led by",
+      "Vladimir Lenin"
+    ],
+    [
+      "American Revolution",
+      "occurred in",
+      "1776"
+    ],
+    [
+      "Black Lives Matter movement",
+      "emerged in response to",
+      "systemic racism"
+    ],
+    [
+      "Declaration of Independence",
+      "was issued in",
+      "1776"
+    ],
+    [
+      "Protests",
+      "have played a role in shaping",
+      "the course of history"
+    ],
+    [
+      "crackdown on pro-democracy protesters",
+      "occurred in",
+      "Belarus"
+    ],
+    [
+      "republic",
+      "based on",
+      "fraternity"
+    ]
+  ],
+  "edges": [
+    "established",
+    "has galvanized",
+    "led by",
+    "passed in",
+    "occurred in",
+    "spread to",
+    "began in",
+    "have played a role in shaping",
+    "sparked",
+    "based on",
+    "ended",
+    "dates back to",
+    "was issued in",
+    "overthrew",
+    "led to the overthrow of",
+    "emerged in response to"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

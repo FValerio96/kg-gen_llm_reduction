@@ -1,0 +1,206 @@
+{
+  "entities": [
+    "Mars rovers",
+    "Yuri Gagarin",
+    "Blue Origin",
+    "Space Exploration",
+    "Habitable exoplanets",
+    "Human presence on Mars",
+    "Exoplanets",
+    "Virgin Galactic",
+    "Mars",
+    "International Space Station (ISS)",
+    "Perseverance rover",
+    "Reusable rockets",
+    "Soviet Union",
+    "NASA",
+    "Buzz Aldrin",
+    "Sputnik 1",
+    "Space tourism",
+    "Microgravity experiments",
+    "Apollo missions",
+    "Jupiter",
+    "Saturn",
+    "Suborbital spaceflights",
+    "Advanced materials",
+    "Space race",
+    "SpaceX",
+    "Commercial ventures",
+    "Outer planets",
+    "United States",
+    "Extraterrestrial life",
+    "International cooperation",
+    "Neil Armstrong",
+    "Apollo 11",
+    "Scientific research",
+    "Voyager missions",
+    "Ion propulsion systems"
+  ],
+  "relations": [
+    [
+      "Space race",
+      "involved",
+      "Soviet Union"
+    ],
+    [
+      "NASA",
+      "operates",
+      "Perseverance rover"
+    ],
+    [
+      "Reusable rockets",
+      "reduced cost of launching",
+      "payloads into space"
+    ],
+    [
+      "SpaceX",
+      "developed",
+      "Reusable rockets"
+    ],
+    [
+      "Future missions",
+      "planned to explore",
+      "Outer planets"
+    ],
+    [
+      "Mars rovers",
+      "launched to study",
+      "other planets"
+    ],
+    [
+      "Space Exploration",
+      "includes",
+      "Present"
+    ],
+    [
+      "Space Exploration",
+      "includes",
+      "Future"
+    ],
+    [
+      "International Space Station (ISS)",
+      "part of",
+      "International cooperation"
+    ],
+    [
+      "Future missions",
+      "focus on searching for",
+      "Habitable exoplanets"
+    ],
+    [
+      "Yuri Gagarin",
+      "first human to orbit Earth",
+      "1961"
+    ],
+    [
+      "Perseverance rover",
+      "landed on",
+      "Mars"
+    ],
+    [
+      "International Space Station (ISS)",
+      "serves as platform for",
+      "Microgravity experiments"
+    ],
+    [
+      "Neil Armstrong",
+      "walked on the moon",
+      "Apollo 11"
+    ],
+    [
+      "Blue Origin",
+      "offers",
+      "Suborbital spaceflights"
+    ],
+    [
+      "Sputnik 1",
+      "launched by",
+      "Soviet Union"
+    ],
+    [
+      "Apollo 11",
+      "part of",
+      "Apollo missions"
+    ],
+    [
+      "Virgin Galactic",
+      "offers",
+      "Suborbital spaceflights"
+    ],
+    [
+      "Ion propulsion systems",
+      "enable spacecraft to travel",
+      "faster and farther"
+    ],
+    [
+      "Buzz Aldrin",
+      "walked on the moon",
+      "Apollo 11"
+    ],
+    [
+      "Perseverance rover",
+      "conducts experiments to search for",
+      "signs of past life"
+    ],
+    [
+      "Voyager missions",
+      "launched to study",
+      "other planets"
+    ],
+    [
+      "SpaceX",
+      "plans to send humans to",
+      "Mars"
+    ],
+    [
+      "Space tourism",
+      "involves",
+      "Suborbital spaceflights"
+    ],
+    [
+      "International Space Station (ISS)",
+      "constructed by",
+      "International cooperation"
+    ],
+    [
+      "Space race",
+      "involved",
+      "United States"
+    ],
+    [
+      "Advanced materials",
+      "enable spacecraft to travel",
+      "faster and farther"
+    ],
+    [
+      "Space Exploration",
+      "includes",
+      "Past"
+    ]
+  ],
+  "edges": [
+    "landed on",
+    "focus on searching for",
+    "developed",
+    "part of",
+    "constructed by",
+    "includes",
+    "conducts experiments to search for",
+    "reduced cost of launching",
+    "serves as platform for",
+    "operates",
+    "involved",
+    "planned to explore",
+    "offers",
+    "enable spacecraft to travel",
+    "launched by",
+    "plans to send humans to",
+    "launched to study",
+    "involves",
+    "walked on the moon",
+    "first human to orbit Earth"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

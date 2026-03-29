@@ -1,0 +1,223 @@
+{
+  "entities": [
+    "sustainable future",
+    "conservation organizations",
+    "reproductive patterns",
+    "white-nose syndrome",
+    "bats",
+    "koalas",
+    "weather patterns",
+    "habitat loss",
+    "ecosystems",
+    "food sources",
+    "Australia",
+    "poleward",
+    "elevations",
+    "extreme weather events",
+    "droughts",
+    "biodiversity",
+    "climate change",
+    "reproductive success",
+    "sea ice",
+    "wildfires",
+    "food webs",
+    "individuals",
+    "behavior",
+    "Arctic",
+    "polar bears",
+    "ranges",
+    "hurricanes",
+    "governments",
+    "greenhouse gas emissions",
+    "plants",
+    "global temperatures",
+    "coral bleaching",
+    "diseases",
+    "habitats",
+    "parasites",
+    "fungal disease",
+    "coral reefs",
+    "fish",
+    "extinction",
+    "animals"
+  ],
+  "relations": [
+    [
+      "loss of sea ice",
+      "leads to decreased",
+      "reproductive success"
+    ],
+    [
+      "wildfires",
+      "decimate",
+      "koalas"
+    ],
+    [
+      "extreme weather events",
+      "destroy",
+      "habitats"
+    ],
+    [
+      "governments",
+      "take action to reduce",
+      "greenhouse gas emissions"
+    ],
+    [
+      "climate change",
+      "causes changes in",
+      "food sources"
+    ],
+    [
+      "climate change",
+      "causes",
+      "habitat loss"
+    ],
+    [
+      "climate change",
+      "causes changes in",
+      "behavior"
+    ],
+    [
+      "climate change",
+      "leads to",
+      "coral bleaching"
+    ],
+    [
+      "climate change",
+      "causes",
+      "loss of sea ice"
+    ],
+    [
+      "loss of sea ice",
+      "forces",
+      "polar bears to travel longer distances"
+    ],
+    [
+      "white-nose syndrome",
+      "affects",
+      "bats"
+    ],
+    [
+      "governments",
+      "implement strategies to help",
+      "animals adapt"
+    ],
+    [
+      "individuals",
+      "take action to reduce",
+      "greenhouse gas emissions"
+    ],
+    [
+      "extreme weather events",
+      "displace",
+      "animals"
+    ],
+    [
+      "coral bleaching",
+      "disrupts",
+      "food webs"
+    ],
+    [
+      "individuals",
+      "implement strategies to help",
+      "animals adapt"
+    ],
+    [
+      "climate change",
+      "causes changes in",
+      "reproductive patterns"
+    ],
+    [
+      "climate change",
+      "causes",
+      "extreme weather events"
+    ],
+    [
+      "climate change",
+      "threatens",
+      "biodiversity"
+    ],
+    [
+      "global temperatures",
+      "rise due to",
+      "climate change"
+    ],
+    [
+      "conservation organizations",
+      "take action to reduce",
+      "greenhouse gas emissions"
+    ],
+    [
+      "climate change",
+      "poses a threat to",
+      "animals"
+    ],
+    [
+      "habitat loss",
+      "impacts",
+      "animals"
+    ],
+    [
+      "climate change",
+      "alters",
+      "ecosystems"
+    ],
+    [
+      "changes in behavior",
+      "lead to shifts in",
+      "ranges"
+    ],
+    [
+      "climate change",
+      "facilitates spread of",
+      "white-nose syndrome"
+    ],
+    [
+      "weather patterns",
+      "become more erratic due to",
+      "climate change"
+    ],
+    [
+      "coral bleaching",
+      "reduces abundance of",
+      "fish"
+    ],
+    [
+      "climate change",
+      "reduces access to",
+      "food and water"
+    ],
+    [
+      "conservation organizations",
+      "implement strategies to help",
+      "animals adapt"
+    ]
+  ],
+  "edges": [
+    "causes",
+    "disrupts",
+    "facilitates spread of",
+    "leads to",
+    "become more erratic due to",
+    "leads to decreased",
+    "causes changes in",
+    "affects",
+    "poses a threat to",
+    "destroy",
+    "reduces access to",
+    "implement strategies to help",
+    "alters",
+    "reduces abundance of",
+    "take action to reduce",
+    "displace",
+    "forces",
+    "threatens",
+    "impacts",
+    "decimate",
+    "lead to shifts in",
+    "rise due to"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

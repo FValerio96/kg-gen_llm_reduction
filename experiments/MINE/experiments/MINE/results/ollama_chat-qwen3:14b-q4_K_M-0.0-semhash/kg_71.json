@@ -1,0 +1,182 @@
+{
+  "entities": [
+    "light rain",
+    "air currents",
+    "air",
+    "humidity",
+    "fair weather",
+    "ice crystals",
+    "thunderstorms",
+    "sun's rays",
+    "cirrus clouds",
+    "overcast skies",
+    "water vapor",
+    "temperature",
+    "Clouds",
+    "stratus clouds",
+    "natural phenomenon",
+    "cumulonimbus clouds",
+    "atmosphere",
+    "heavy rain",
+    "mare's tails",
+    "Earth's surface",
+    "dew point",
+    "condensation",
+    "cumulus clouds",
+    "natural world",
+    "sun"
+  ],
+  "relations": [
+    [
+      "sun's rays",
+      "heat",
+      "Earth's surface"
+    ],
+    [
+      "condensation",
+      "forms",
+      "cumulus clouds"
+    ],
+    [
+      "condensation",
+      "forms",
+      "stratus clouds"
+    ],
+    [
+      "water vapor",
+      "condenses into",
+      "ice crystals"
+    ],
+    [
+      "condensation",
+      "forms",
+      "cirrus clouds"
+    ],
+    [
+      "cumulonimbus clouds",
+      "bring",
+      "heavy rain"
+    ],
+    [
+      "humidity",
+      "influence",
+      "types of clouds"
+    ],
+    [
+      "cirrus clouds",
+      "are referred to as",
+      "mare's tails"
+    ],
+    [
+      "Cloud formation",
+      "involves",
+      "air currents"
+    ],
+    [
+      "air",
+      "reaches",
+      "dew point"
+    ],
+    [
+      "Cloud formation",
+      "involves",
+      "temperature"
+    ],
+    [
+      "air currents",
+      "influence",
+      "types of clouds"
+    ],
+    [
+      "cirrus clouds",
+      "are composed of",
+      "ice crystals"
+    ],
+    [
+      "stratus clouds",
+      "bring",
+      "light rain"
+    ],
+    [
+      "Cloud formation",
+      "involves",
+      "humidity"
+    ],
+    [
+      "temperature",
+      "influence",
+      "types of clouds"
+    ],
+    [
+      "condensation",
+      "is crucial to",
+      "cloud formation"
+    ],
+    [
+      "cumulonimbus clouds",
+      "bring",
+      "thunderstorms"
+    ],
+    [
+      "air",
+      "is warmed by",
+      "Earth's surface"
+    ],
+    [
+      "air",
+      "cools",
+      "atmosphere"
+    ],
+    [
+      "Clouds",
+      "are",
+      "natural phenomenon"
+    ],
+    [
+      "stratus clouds",
+      "bring",
+      "overcast skies"
+    ],
+    [
+      "air currents",
+      "play a role in",
+      "cloud formation"
+    ],
+    [
+      "condensation",
+      "forms",
+      "clouds"
+    ],
+    [
+      "cumulus clouds",
+      "are associated with",
+      "fair weather"
+    ],
+    [
+      "air",
+      "rises",
+      "atmosphere"
+    ]
+  ],
+  "edges": [
+    "is warmed by",
+    "play a role in",
+    "bring",
+    "heat",
+    "rises",
+    "are",
+    "condenses into",
+    "cools",
+    "involves",
+    "are associated with",
+    "are referred to as",
+    "is crucial to",
+    "forms",
+    "reaches",
+    "are composed of",
+    "influence"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

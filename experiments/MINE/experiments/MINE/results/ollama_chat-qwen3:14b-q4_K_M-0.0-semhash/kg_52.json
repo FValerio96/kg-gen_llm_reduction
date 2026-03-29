@@ -1,0 +1,169 @@
+{
+  "entities": [
+    "cold front",
+    "instability",
+    "meteorologists",
+    "satellite imagery",
+    "Enhanced Fujita (EF) scale",
+    "inflow of warm, moist air",
+    "preparedness",
+    "EF5",
+    "other parts of the world",
+    "mesocyclone",
+    "thunderstorms",
+    "tornadoes",
+    "Doppler radar",
+    "warm, moist air",
+    "cooler, drier air",
+    "ground observations",
+    "natural disasters",
+    "dry line",
+    "resilience",
+    "dust whirl stage",
+    "wind shear",
+    "atmospheric conditions",
+    "mature stage",
+    "cumulonimbus clouds",
+    "tornado warnings",
+    "EF0",
+    "United States",
+    "weather radar",
+    "tornado-prone regions",
+    "outflow boundary",
+    "dissipating stage"
+  ],
+  "relations": [
+    [
+      "meteorologists",
+      "use",
+      "satellite imagery"
+    ],
+    [
+      "tornadoes",
+      "require",
+      "wind shear"
+    ],
+    [
+      "tornado-prone regions",
+      "require",
+      "preparedness"
+    ],
+    [
+      "meteorologists",
+      "use",
+      "Doppler radar"
+    ],
+    [
+      "Enhanced Fujita (EF) scale",
+      "includes",
+      "EF0"
+    ],
+    [
+      "dry line",
+      "acts as focal point for",
+      "tornadoes"
+    ],
+    [
+      "tornadoes",
+      "have stage",
+      "mature stage"
+    ],
+    [
+      "instability",
+      "leads to formation of",
+      "cumulonimbus clouds"
+    ],
+    [
+      "outflow boundary",
+      "acts as focal point for",
+      "tornadoes"
+    ],
+    [
+      "tornado-prone regions",
+      "require",
+      "resilience"
+    ],
+    [
+      "dissipating stage",
+      "involves",
+      "inflow of warm, moist air"
+    ],
+    [
+      "Enhanced Fujita (EF) scale",
+      "includes",
+      "EF5"
+    ],
+    [
+      "tornadoes",
+      "have stage",
+      "dissipating stage"
+    ],
+    [
+      "meteorologists",
+      "use",
+      "weather radar"
+    ],
+    [
+      "wind shear",
+      "creates",
+      "mesocyclone"
+    ],
+    [
+      "instability",
+      "occurs when",
+      "warm, moist air"
+    ],
+    [
+      "cold front",
+      "acts as focal point for",
+      "tornadoes"
+    ],
+    [
+      "tornadoes",
+      "classified using",
+      "Enhanced Fujita (EF) scale"
+    ],
+    [
+      "Doppler radar",
+      "detects rotation in",
+      "thunderstorms"
+    ],
+    [
+      "tornadoes",
+      "have stage",
+      "dust whirl stage"
+    ],
+    [
+      "meteorologists",
+      "use",
+      "ground observations"
+    ],
+    [
+      "instability",
+      "occurs when",
+      "cooler, drier air"
+    ],
+    [
+      "tornadoes",
+      "form in",
+      "thunderstorms"
+    ]
+  ],
+  "edges": [
+    "includes",
+    "occurs when",
+    "have stage",
+    "classified using",
+    "require",
+    "involves",
+    "acts as focal point for",
+    "form in",
+    "leads to formation of",
+    "use",
+    "creates",
+    "detects rotation in"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "The human body has defense mechanisms to protect itself against harmful pathogens.",
+    "retrieved_context": "macrophages engulf pathogens. immune system fights infection. memory cells recognize pathogens. natural killer cells kill infected cells. white blood cells include macrophages. cells attack infected cells. acidic environment kill pathogens. immune system has immunological memory. human body is protected against bacteria. macrophages alert immune cells. immunological memory enables rapid response. human body is protected against parasites. cytokines coordinate immune response. dendritic cells present antigens. stomach has acidic environment. human body is protected against fungi. dendritic cells initiate immune response. mucous membranes produce mucus. white blood cells include lymphocytes. human body has defense mechanisms. skin prevents entry of pathogens. immune system involves tissues. immune system include white blood cells. vaccination is based on immunological memory. immune system involves organs. immune system involves cells. white blood cells include neutrophils. lymphocytes include cells. human body is protected against viruses. mucous membranes trap pathogens.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The immune system fights off infections to restore health.",
+    "retrieved_context": "macrophages engulf pathogens. immune system fights infection. memory cells recognize pathogens. natural killer cells kill infected cells. white blood cells include macrophages. cells attack infected cells. chronic inflammation contribute to diabetes. acidic environment kill pathogens. immune system has immunological memory. macrophages alert immune cells. immunological memory enables rapid response. chronic inflammation contribute to heart disease. cytokines coordinate immune response. dendritic cells present antigens. stomach has acidic environment. dendritic cells initiate immune response. immune system include white blood cells. white blood cells include lymphocytes. immune system involves tissues. skin prevents entry of pathogens. mucous membranes produce mucus. vaccination is based on immunological memory. immune system involves organs. immune system involves cells. white blood cells include neutrophils. chronic inflammation contribute to cancer. lymphocytes include cells. mucous membranes trap pathogens.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The immune response involves coordinated responses of cells, tissues, and organs.",
+    "retrieved_context": "macrophages engulf pathogens. immune system fights infection. natural killer cells kill infected cells. white blood cells include macrophages. cells attack infected cells. B cells produce antibodies. immune system has immunological memory. macrophages alert immune cells. lymphocytes include B cells. immunological memory enables rapid response. cytokines coordinate immune response. dendritic cells present antigens. dendritic cells initiate immune response. immune system include white blood cells. white blood cells include lymphocytes. immune system involves tissues. vaccination is based on immunological memory. immune system involves organs. immune system involves cells. white blood cells include neutrophils. lymphocytes include cells.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Physical barriers prevent pathogens from entering the body.",
+    "retrieved_context": "macrophages engulf pathogens. immune system fights infection. memory cells recognize pathogens. natural killer cells kill infected cells. white blood cells include macrophages. cells attack infected cells. acidic environment kill pathogens. immune system has immunological memory. human body is protected against bacteria. macrophages alert immune cells. immunological memory enables rapid response. cytokines coordinate immune response. human body is protected against parasites. dendritic cells present antigens. stomach has acidic environment. human body is protected against fungi. dendritic cells initiate immune response. mucous membranes produce mucus. white blood cells include lymphocytes. skin prevents entry of pathogens. immune system involves tissues. immune system include white blood cells. human body has defense mechanisms. vaccination is based on immunological memory. immune system involves organs. immune system involves cells. white blood cells include neutrophils. lymphocytes include cells. human body is protected against viruses. mucous membranes trap pathogens.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The skin acts as a protective barrier against pathogens.",
+    "retrieved_context": "macrophages engulf pathogens. immune system fights infection. memory cells recognize pathogens. natural killer cells kill infected cells. white blood cells include macrophages. cells attack infected cells. acidic environment kill pathogens. immune system has immunological memory. human body is protected against bacteria. macrophages alert immune cells. immunological memory enables rapid response. human body is protected against parasites. cytokines coordinate immune response. dendritic cells present antigens. stomach has acidic environment. human body is protected against fungi. dendritic cells initiate immune response. mucous membranes produce mucus. white blood cells include lymphocytes. skin prevents entry of pathogens. immune system involves tissues. immune system include white blood cells. human body has defense mechanisms. vaccination is based on immunological memory. immune system involves organs. immune system involves cells. white blood cells include neutrophils. lymphocytes include cells. human body is protected against viruses. mucous membranes trap pathogens.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Mucous membranes produce mucus to trap pathogens.",
+    "retrieved_context": "macrophages engulf pathogens. immune system fights infection. memory cells recognize pathogens. natural killer cells kill infected cells. neutrophils perform phagocytosis. white blood cells include macrophages. cells attack infected cells. acidic environment kill pathogens. immune system has immunological memory. macrophages alert immune cells. immunological memory enables rapid response. stomach has acidic environment. immune system involves tissues. skin prevents entry of pathogens. immune system include white blood cells. mucous membranes produce mucus. white blood cells include lymphocytes. immune system involves organs. vaccination is based on immunological memory. immune system involves cells. white blood cells include neutrophils. lymphocytes include cells. mucous membranes trap pathogens.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The acidic environment of the stomach can kill pathogens.",
+    "retrieved_context": "macrophages engulf pathogens. immune system fights infection. memory cells recognize pathogens. neutrophils perform phagocytosis. natural killer cells kill infected cells. white blood cells include macrophages. cells attack infected cells. acidic environment kill pathogens. immune system has immunological memory. human body is protected against bacteria. macrophages alert immune cells. human body is protected against parasites. stomach has acidic environment. human body is protected against fungi. mucous membranes produce mucus. immune system involves tissues. immune system include white blood cells. skin prevents entry of pathogens. human body has defense mechanisms. immune system involves organs. immune system involves cells. white blood cells include neutrophils. lymphocytes include cells. human body is protected against viruses. mucous membranes trap pathogens.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "White blood cells are key players in the immune response.",
+    "retrieved_context": "macrophages engulf pathogens. immune system fights infection. neutrophils perform phagocytosis. natural killer cells kill infected cells. white blood cells include macrophages. cells attack infected cells. B cells produce antibodies. immune system has immunological memory. macrophages alert immune cells. lymphocytes include B cells. immunological memory enables rapid response. cytokines coordinate immune response. dendritic cells present antigens. dendritic cells initiate immune response. immune system include white blood cells. white blood cells include lymphocytes. immune system involves tissues. immune system involves organs. vaccination is based on immunological memory. immune system involves cells. white blood cells include neutrophils. lymphocytes include cells.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Neutrophils are the first responders to infections.",
+    "retrieved_context": "macrophages engulf pathogens. immune system fights infection. memory cells recognize pathogens. neutrophils perform phagocytosis. natural killer cells kill infected cells. white blood cells include macrophages. cells attack infected cells. chronic inflammation contribute to diabetes. acidic environment kill pathogens. immune system has immunological memory. macrophages alert immune cells. immunological memory enables rapid response. chronic inflammation contribute to heart disease. cytokines coordinate immune response. dendritic cells present antigens. stomach has acidic environment. dendritic cells initiate immune response. mucous membranes produce mucus. white blood cells include lymphocytes. immune system involves tissues. skin prevents entry of pathogens. immune system include white blood cells. immune system involves organs. vaccination is based on immunological memory. immune system involves cells. white blood cells include neutrophils. chronic inflammation contribute to cancer. lymphocytes include cells. mucous membranes trap pathogens.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Macrophages patrol the body and alert other immune cells.",
+    "retrieved_context": "macrophages engulf pathogens. immune system fights infection. memory cells recognize pathogens. neutrophils perform phagocytosis. natural killer cells kill infected cells. white blood cells include macrophages. cells attack infected cells. acidic environment kill pathogens. immune system has immunological memory. macrophages alert immune cells. immunological memory enables rapid response. cytokines coordinate immune response. dendritic cells present antigens. dendritic cells initiate immune response. immune system involves tissues. white blood cells include lymphocytes. skin prevents entry of pathogens. immune system include white blood cells. vaccination is based on immunological memory. immune system involves organs. immune system involves cells. white blood cells include neutrophils. lymphocytes include cells. mucous membranes trap pathogens.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Lymphocytes mount a targeted immune response.",
+    "retrieved_context": "macrophages engulf pathogens. immune system fights infection. natural killer cells kill infected cells. white blood cells include macrophages. cells attack infected cells. B cells produce antibodies. immune system has immunological memory. macrophages alert immune cells. lymphocytes include B cells. immunological memory enables rapid response. cytokines coordinate immune response. dendritic cells present antigens. dendritic cells initiate immune response. immune system involves tissues. white blood cells include lymphocytes. immune system include white blood cells. vaccination is based on immunological memory. immune system involves organs. immune system involves cells. white blood cells include neutrophils. lymphocytes include cells.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Dendritic cells present antigens to T cells for a specific immune response.",
+    "retrieved_context": "macrophages engulf pathogens. immune system fights infection. natural killer cells kill infected cells. white blood cells include macrophages. cells attack infected cells. B cells produce antibodies. immune system has immunological memory. macrophages alert immune cells. lymphocytes include B cells. immunological memory enables rapid response. cytokines coordinate immune response. dendritic cells present antigens. dendritic cells initiate immune response. immune system include white blood cells. white blood cells include lymphocytes. immune system involves tissues. vaccination is based on immunological memory. immune system involves organs. immune system involves cells. white blood cells include neutrophils. lymphocytes include cells.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Natural killer cells can directly kill infected cells.",
+    "retrieved_context": "macrophages engulf pathogens. immune system fights infection. natural killer cells kill infected cells. white blood cells include macrophages. cells attack infected cells. B cells produce antibodies. immune system has immunological memory. macrophages alert immune cells. lymphocytes include B cells. immunological memory enables rapid response. cytokines coordinate immune response. dendritic cells present antigens. dendritic cells initiate immune response. immune system involves tissues. white blood cells include lymphocytes. immune system include white blood cells. immune system involves organs. vaccination is based on immunological memory. immune system involves cells. white blood cells include neutrophils. lymphocytes include cells.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Complement proteins enhance the ability of antibodies to destroy pathogens.",
+    "retrieved_context": "macrophages engulf pathogens. immune system fights infection. autoimmune diseases include multiple sclerosis. memory cells recognize pathogens. white blood cells include macrophages. cells attack infected cells. acidic environment kill pathogens. B cells produce antibodies. immune system has immunological memory. macrophages alert immune cells. lymphocytes include B cells. immunological memory enables rapid response. autoimmune diseases include lupus. complement proteins enhance antibodies. cytokines coordinate immune response. dendritic cells present antigens. stomach has acidic environment. dendritic cells initiate immune response. mucous membranes produce mucus. white blood cells include lymphocytes. skin prevents entry of pathogens. immune system involves tissues. immune system include white blood cells. autoimmune diseases include rheumatoid arthritis. vaccination is based on immunological memory. immune system involves organs. immune system involves cells. white blood cells include neutrophils. lymphocytes include cells. mucous membranes trap pathogens.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Cytokines coordinate the immune response and regulate immune cell activity.",
+    "retrieved_context": "macrophages engulf pathogens. immune system fights infection. natural killer cells kill infected cells. white blood cells include macrophages. cells attack infected cells. chronic inflammation contribute to diabetes. B cells produce antibodies. immune system has immunological memory. macrophages alert immune cells. lymphocytes include B cells. immunological memory enables rapid response. chronic inflammation contribute to heart disease. cytokines coordinate immune response. dendritic cells present antigens. dendritic cells initiate immune response. immune system include white blood cells. white blood cells include lymphocytes. immune system involves tissues. vaccination is based on immunological memory. immune system involves organs. immune system involves cells. white blood cells include neutrophils. chronic inflammation contribute to cancer. lymphocytes include cells.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "60.00%"
+  }
+]

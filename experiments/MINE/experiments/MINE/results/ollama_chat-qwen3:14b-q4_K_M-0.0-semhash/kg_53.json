@@ -1,0 +1,231 @@
+{
+  "entities": [
+    "human achievement",
+    "chariot racing",
+    "Citius, Altius, Fortius",
+    "1936 Berlin Olympics",
+    "sportsmanship",
+    "43 events",
+    "beach volleyball",
+    "Pierre de Coubertin",
+    "respect",
+    "fair play",
+    "wrestling",
+    "Olympia",
+    "1980 Moscow Olympics",
+    "Afghanistan",
+    "Zeus",
+    "14 countries",
+    "Athens",
+    "393 AD",
+    "776 BC",
+    "athletics",
+    "snowboarding",
+    "Nazi Germany",
+    "unity",
+    "Soviet Union",
+    "1894",
+    "international cooperation",
+    "boxing",
+    "Olympic Games",
+    "1896",
+    "doping scandals",
+    "ancient Greece",
+    "Theodosius",
+    "swimming",
+    "running"
+  ],
+  "relations": [
+    [
+      "ancient Olympic Games",
+      "abolished in year",
+      "393 AD"
+    ],
+    [
+      "modern Olympic Games",
+      "expanded to include",
+      "athletics"
+    ],
+    [
+      "modern Olympic Games",
+      "expanded to include",
+      "swimming"
+    ],
+    [
+      "Olympic Games",
+      "symbolize",
+      "fair play"
+    ],
+    [
+      "modern Olympic Games",
+      "first held in year",
+      "1896"
+    ],
+    [
+      "1980 Moscow Olympics",
+      "protest against",
+      "Soviet Union's invasion of Afghanistan"
+    ],
+    [
+      "ancient Olympic Games",
+      "included events",
+      "chariot racing"
+    ],
+    [
+      "Olympic Games",
+      "symbolize",
+      "sportsmanship"
+    ],
+    [
+      "ancient Olympic Games",
+      "abolished by",
+      "Theodosius"
+    ],
+    [
+      "Olympic Games",
+      "symbolize",
+      "unity"
+    ],
+    [
+      "modern Olympic Games",
+      "included events",
+      "43 events"
+    ],
+    [
+      "Olympic Games",
+      "represent",
+      "human achievement"
+    ],
+    [
+      "modern Olympic Games",
+      "first held in location",
+      "Athens"
+    ],
+    [
+      "Olympic Games",
+      "associated with",
+      "doping scandals"
+    ],
+    [
+      "modern Olympic Games",
+      "founded in year",
+      "1894"
+    ],
+    [
+      "1936 Berlin Olympics",
+      "used as propaganda tool by",
+      "Nazi Germany"
+    ],
+    [
+      "ancient Olympic Games",
+      "held in location",
+      "Olympia"
+    ],
+    [
+      "Olympic Games",
+      "symbolize",
+      "respect"
+    ],
+    [
+      "Olympic Games",
+      "originate in",
+      "Olympia"
+    ],
+    [
+      "modern Olympic Games",
+      "expanded to include",
+      "beach volleyball"
+    ],
+    [
+      "ancient Olympic Games",
+      "first held in year",
+      "776 BC"
+    ],
+    [
+      "modern Olympic Games",
+      "founded by",
+      "Pierre de Coubertin"
+    ],
+    [
+      "ancient Olympic Games",
+      "religious festival dedicated to",
+      "Zeus"
+    ],
+    [
+      "ancient Olympic Games",
+      "included events",
+      "wrestling"
+    ],
+    [
+      "modern Olympic Games",
+      "expanded to include",
+      "snowboarding"
+    ],
+    [
+      "Olympic Games",
+      "represent",
+      "international cooperation"
+    ],
+    [
+      "Olympic Games",
+      "held in honor of",
+      "Zeus"
+    ],
+    [
+      "1980 Moscow Olympics",
+      "boycotted by",
+      "Western countries"
+    ],
+    [
+      "modern Olympic Games",
+      "participated by",
+      "14 countries"
+    ],
+    [
+      "ancient Olympic Games",
+      "included events",
+      "running"
+    ],
+    [
+      "ancient Olympic Games",
+      "included events",
+      "boxing"
+    ],
+    [
+      "Olympic Games",
+      "motto",
+      "Citius, Altius, Fortius"
+    ],
+    [
+      "Olympic Games",
+      "date back to",
+      "ancient Greece"
+    ]
+  ],
+  "edges": [
+    "abolished in year",
+    "boycotted by",
+    "first held in location",
+    "used as propaganda tool by",
+    "expanded to include",
+    "associated with",
+    "included events",
+    "symbolize",
+    "founded in year",
+    "held in honor of",
+    "founded by",
+    "represent",
+    "abolished by",
+    "protest against",
+    "date back to",
+    "held in location",
+    "originate in",
+    "participated by",
+    "religious festival dedicated to",
+    "first held in year",
+    "motto"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

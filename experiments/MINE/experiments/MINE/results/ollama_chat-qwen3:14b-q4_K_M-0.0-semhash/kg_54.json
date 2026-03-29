@@ -1,0 +1,377 @@
+{
+  "entities": [
+    "creativity",
+    "lightweight",
+    "motorized assistance",
+    "pneumatic tires",
+    "high-wheel bicycle",
+    "chain drive system",
+    "late 20th century",
+    "sleek",
+    "safety bicycle",
+    "future",
+    "human power",
+    "steel",
+    "two-wheeled vehicle",
+    "commuting",
+    "velocipede",
+    "transportation",
+    "late 19th century",
+    "beloved two-wheeled vehicle",
+    "carbon fiber",
+    "titanium",
+    "draisine",
+    "Bicycle",
+    "cruisers",
+    "cars",
+    "recreation",
+    "human ingenuity",
+    "racing bikes",
+    "aluminum",
+    "Tour de France",
+    "culture",
+    "developments",
+    "exercise",
+    "20th century",
+    "dropped handlebars",
+    "eco-friendly alternative",
+    "advancements",
+    "boneshaker",
+    "mid-19th century",
+    "wooden contraption",
+    "high-tech racing machine",
+    "competitive sport",
+    "penny-farthing",
+    "innovation",
+    "electric bikes",
+    "public transportation",
+    "perseverance",
+    "sustainable",
+    "centuries",
+    "evolution",
+    "early 19th century",
+    "leisure",
+    "Baron Karl von Drais",
+    "upright seating"
+  ],
+  "relations": [
+    [
+      "Safety bicycle",
+      "has",
+      "two wheels of equal size"
+    ],
+    [
+      "Bicycle",
+      "has",
+      "evolution"
+    ],
+    [
+      "Draisine",
+      "has",
+      "limitations in practicality and efficiency"
+    ],
+    [
+      "Bicycle",
+      "has influenced",
+      "transportation"
+    ],
+    [
+      "Safety bicycle",
+      "is more efficient than",
+      "previous models"
+    ],
+    [
+      "Velocipede",
+      "was invented in",
+      "mid-19th century"
+    ],
+    [
+      "Bicycle",
+      "has influenced",
+      "recreation"
+    ],
+    [
+      "High-wheel bicycle",
+      "has",
+      "high center of gravity"
+    ],
+    [
+      "Bicycle",
+      "is used in",
+      "commuting"
+    ],
+    [
+      "Safety bicycle",
+      "has",
+      "chain drive system"
+    ],
+    [
+      "Safety bicycle",
+      "has",
+      "pneumatic tires"
+    ],
+    [
+      "Bicycle design",
+      "has evolved to include",
+      "sleek racing bikes with dropped handlebars"
+    ],
+    [
+      "Draisine",
+      "is a",
+      "prototype of bicycle"
+    ],
+    [
+      "Velocipede",
+      "has",
+      "heavy and cumbersome characteristics"
+    ],
+    [
+      "High-wheel bicycle",
+      "was invented in",
+      "late 19th century"
+    ],
+    [
+      "Bicycle",
+      "is a",
+      "two-wheeled vehicle"
+    ],
+    [
+      "Carbon fiber",
+      "is a",
+      "aerodynamic"
+    ],
+    [
+      "Racing bikes",
+      "are",
+      "more responsive"
+    ],
+    [
+      "Bicycle evolution",
+      "is a testament to",
+      "perseverance"
+    ],
+    [
+      "Draisine",
+      "is propelled by",
+      "pushing off the ground with feet"
+    ],
+    [
+      "Bicycle",
+      "is used in",
+      "exercise"
+    ],
+    [
+      "Bicycle evolution",
+      "is a testament to",
+      "creativity"
+    ],
+    [
+      "Future",
+      "will see",
+      "advancements in bicycle technology"
+    ],
+    [
+      "Electric bikes",
+      "have",
+      "motorized assistance"
+    ],
+    [
+      "High-wheel bicycle",
+      "has",
+      "dangerous and precarious design"
+    ],
+    [
+      "Velocipede",
+      "is an improvement over",
+      "draisine"
+    ],
+    [
+      "Bicycle",
+      "is used in",
+      "leisure"
+    ],
+    [
+      "Carbon fiber",
+      "is a",
+      "strong"
+    ],
+    [
+      "Bicycle",
+      "has",
+      "innovation"
+    ],
+    [
+      "Tour de France",
+      "is a",
+      "professional race in competitive sport"
+    ],
+    [
+      "Racing bikes",
+      "are",
+      "faster"
+    ],
+    [
+      "Bicycle",
+      "is an alternative to",
+      "public transportation"
+    ],
+    [
+      "Mid-20th century",
+      "saw the emergence of",
+      "aluminum and titanium in bicycle frames"
+    ],
+    [
+      "Bicycle",
+      "has influenced",
+      "culture"
+    ],
+    [
+      "Bicycle",
+      "is propelled by",
+      "human power"
+    ],
+    [
+      "Safety bicycle",
+      "is more stable than",
+      "previous models"
+    ],
+    [
+      "Cycling",
+      "is a",
+      "competitive sport"
+    ],
+    [
+      "Bicycle",
+      "is an alternative to",
+      "cars"
+    ],
+    [
+      "Bicycle design",
+      "has evolved to include",
+      "comfortable cruisers with upright seating"
+    ],
+    [
+      "Baron Karl von Drais",
+      "invented",
+      "draisine"
+    ],
+    [
+      "High-wheel bicycle",
+      "is also known as",
+      "penny-farthing"
+    ],
+    [
+      "Bicycle",
+      "spans",
+      "centuries"
+    ],
+    [
+      "Safety bicycle",
+      "was invented in",
+      "late 19th century"
+    ],
+    [
+      "Racing bikes",
+      "are",
+      "more agile"
+    ],
+    [
+      "Safety bicycle",
+      "is more comfortable than",
+      "previous models"
+    ],
+    [
+      "Bicycle",
+      "is a",
+      "high-tech racing machine"
+    ],
+    [
+      "Carbon fiber",
+      "is a",
+      "lightweight"
+    ],
+    [
+      "20th century",
+      "saw the use of",
+      "steel in bicycle frames"
+    ],
+    [
+      "Velocipede",
+      "is also known as",
+      "boneshaker"
+    ],
+    [
+      "High-wheel bicycle",
+      "has",
+      "large front wheel and small rear wheel"
+    ],
+    [
+      "High-wheel bicycle",
+      "is popular among",
+      "wealthy gentlemen"
+    ],
+    [
+      "Future",
+      "will see",
+      "developments in bicycle design"
+    ],
+    [
+      "Carbon fiber",
+      "is used in",
+      "racing bikes"
+    ],
+    [
+      "Bicycle",
+      "is a",
+      "sustainable and eco-friendly alternative"
+    ],
+    [
+      "Bicycle",
+      "is a",
+      "beloved two-wheeled vehicle"
+    ],
+    [
+      "Late 20th century",
+      "saw the introduction of",
+      "carbon fiber in bicycle construction"
+    ],
+    [
+      "Velocipede",
+      "has",
+      "pedals attached directly to the front wheel"
+    ],
+    [
+      "Bicycle evolution",
+      "is a testament to",
+      "human ingenuity"
+    ]
+  ],
+  "edges": [
+    "have",
+    "is more efficient than",
+    "is propelled by",
+    "has",
+    "is a",
+    "are",
+    "is an improvement over",
+    "saw the emergence of",
+    "has evolved to include",
+    "has influenced",
+    "will see",
+    "is more comfortable than",
+    "is a testament to",
+    "invented",
+    "is used in",
+    "saw the introduction of",
+    "was invented in",
+    "is an alternative to",
+    "spans",
+    "is also known as",
+    "is more stable than",
+    "is popular among",
+    "saw the use of"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,238 @@
+{
+  "entities": [
+    "Yuri Gagarin",
+    "Blue Origin",
+    "colonizing other planets",
+    "Columbia disaster",
+    "Mars",
+    "International Space Station (ISS)",
+    "advanced propulsion systems",
+    "April 12, 1961",
+    "Soviet Union",
+    "Vostok 1",
+    "NASA",
+    "1980s",
+    "moon",
+    "Buzz Aldrin",
+    "Challenger disaster",
+    "October 4, 1957",
+    "Sputnik 1",
+    "Russia",
+    "2003",
+    "space tourism",
+    "1986",
+    "space shuttle program",
+    "Elon Musk",
+    "July 20, 1969",
+    "United States",
+    "lunar bases",
+    "Neil Armstrong",
+    "Apollo 11",
+    "SpaceX"
+  ],
+  "relations": [
+    [
+      "advanced propulsion systems",
+      "are being developed for",
+      "future space travel"
+    ],
+    [
+      "Vostok 1",
+      "was the spacecraft used by",
+      "Yuri Gagarin"
+    ],
+    [
+      "Yuri Gagarin",
+      "traveled into space on",
+      "April 12, 1961"
+    ],
+    [
+      "Columbia disaster",
+      "occurred in",
+      "2003"
+    ],
+    [
+      "Blue Origin",
+      "entered space race",
+      "private company"
+    ],
+    [
+      "Soviet Union",
+      "launched",
+      "Yuri Gagarin"
+    ],
+    [
+      "Apollo 11",
+      "included",
+      "Buzz Aldrin"
+    ],
+    [
+      "Sputnik 1",
+      "marked the dawn of",
+      "space age"
+    ],
+    [
+      "Yuri Gagarin",
+      "was the first human to",
+      "travel into space"
+    ],
+    [
+      "SpaceX",
+      "has plans to send humans to",
+      "Mars"
+    ],
+    [
+      "Apollo 11",
+      "landed on",
+      "moon"
+    ],
+    [
+      "United States",
+      "launched space program under",
+      "NASA"
+    ],
+    [
+      "Sputnik 1",
+      "was launched by",
+      "Soviet Union"
+    ],
+    [
+      "International Space Station (ISS)",
+      "is a collaborative effort between",
+      "multiple countries"
+    ],
+    [
+      "Challenger disaster",
+      "occurred in",
+      "1986"
+    ],
+    [
+      "Apollo 11",
+      "included",
+      "Neil Armstrong"
+    ],
+    [
+      "lunar bases",
+      "are planned for",
+      "future exploration"
+    ],
+    [
+      "Apollo 11",
+      "is associated with",
+      "July 20, 1969"
+    ],
+    [
+      "space tourism",
+      "is a future possibility",
+      "for commercialization"
+    ],
+    [
+      "Soviet Union",
+      "launched",
+      "Sputnik 1"
+    ],
+    [
+      "Soviet Union",
+      "became",
+      "Russia"
+    ],
+    [
+      "NASA",
+      "is part of",
+      "United States"
+    ],
+    [
+      "Yuri Gagarin",
+      "flew aboard",
+      "Vostok 1"
+    ],
+    [
+      "SpaceX",
+      "launched crewed missions to",
+      "International Space Station (ISS)"
+    ],
+    [
+      "space shuttle program",
+      "enabled construction of",
+      "International Space Station (ISS)"
+    ],
+    [
+      "NASA",
+      "initiated",
+      "space shuttle program"
+    ],
+    [
+      "Blue Origin",
+      "is a private company",
+      "Blue Origin"
+    ],
+    [
+      "colonizing other planets",
+      "is a future goal",
+      "for human expansion"
+    ],
+    [
+      "Sputnik 1",
+      "ignited a race between",
+      "United States and Soviet Union"
+    ],
+    [
+      "Elon Musk",
+      "founded",
+      "SpaceX"
+    ],
+    [
+      "SpaceX",
+      "founded",
+      "Elon Musk"
+    ],
+    [
+      "Mars",
+      "is the target for",
+      "SpaceX's future missions"
+    ],
+    [
+      "SpaceX",
+      "is a private company",
+      "SpaceX"
+    ],
+    [
+      "Apollo 11",
+      "landed on",
+      "July 20, 1969"
+    ]
+  ],
+  "edges": [
+    "landed on",
+    "ignited a race between",
+    "was launched by",
+    "is a future possibility",
+    "founded",
+    "marked the dawn of",
+    "flew aboard",
+    "launched crewed missions to",
+    "traveled into space on",
+    "are being developed for",
+    "initiated",
+    "was the spacecraft used by",
+    "has plans to send humans to",
+    "is the target for",
+    "enabled construction of",
+    "entered space race",
+    "is a future goal",
+    "was the first human to",
+    "is part of",
+    "is a collaborative effort between",
+    "became",
+    "is a private company",
+    "launched space program under",
+    "are planned for",
+    "launched",
+    "included",
+    "occurred in",
+    "is associated with"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,189 @@
+{
+  "entities": [
+    "urgency",
+    "iconic red",
+    "orange",
+    "purity",
+    "differentiation",
+    "youth-oriented brand",
+    "mourning",
+    "white",
+    "McDonald's",
+    "muted color scheme",
+    "passion",
+    "calmness",
+    "bright yellow",
+    "luxury brand",
+    "branding",
+    "blue",
+    "cool colors",
+    "cultural associations",
+    "death",
+    "Coca-Cola",
+    "target audience",
+    "red",
+    "contextual associations",
+    "brand presence",
+    "color psychology",
+    "cleanliness",
+    "trust",
+    "impulse purchases",
+    "excitement",
+    "successful brand",
+    "brand identity",
+    "reliability",
+    "green",
+    "marketing strategies",
+    "warm colors",
+    "energy",
+    "sophisticated color scheme",
+    "consumer behavior"
+  ],
+  "relations": [
+    [
+      "bright yellow",
+      "is associated with",
+      "McDonald's"
+    ],
+    [
+      "blue",
+      "is associated with",
+      "calmness"
+    ],
+    [
+      "color psychology",
+      "helps with",
+      "differentiation"
+    ],
+    [
+      "white",
+      "is associated with",
+      "mourning"
+    ],
+    [
+      "color psychology",
+      "considers",
+      "luxury brand"
+    ],
+    [
+      "color psychology",
+      "considers",
+      "contextual associations"
+    ],
+    [
+      "red",
+      "is associated with",
+      "energy"
+    ],
+    [
+      "white",
+      "is associated with",
+      "death"
+    ],
+    [
+      "warm colors",
+      "is associated with",
+      "urgency"
+    ],
+    [
+      "color psychology",
+      "considers",
+      "cultural associations"
+    ],
+    [
+      "iconic red",
+      "is associated with",
+      "Coca-Cola"
+    ],
+    [
+      "color psychology",
+      "considers",
+      "youth-oriented brand"
+    ],
+    [
+      "color psychology",
+      "considers",
+      "target audience"
+    ],
+    [
+      "white",
+      "is associated with",
+      "cleanliness"
+    ],
+    [
+      "color psychology",
+      "considers",
+      "sophisticated color scheme"
+    ],
+    [
+      "color psychology",
+      "creates",
+      "brand identity"
+    ],
+    [
+      "red",
+      "is associated with",
+      "passion"
+    ],
+    [
+      "blue",
+      "is associated with",
+      "trust"
+    ],
+    [
+      "blue",
+      "is associated with",
+      "reliability"
+    ],
+    [
+      "white",
+      "is associated with",
+      "purity"
+    ],
+    [
+      "cool colors",
+      "is associated with",
+      "trust"
+    ],
+    [
+      "cool colors",
+      "is associated with",
+      "reliability"
+    ],
+    [
+      "color psychology",
+      "considers",
+      "muted color scheme"
+    ],
+    [
+      "color psychology",
+      "plays a role in",
+      "marketing strategies"
+    ],
+    [
+      "color psychology",
+      "plays a role in",
+      "branding"
+    ],
+    [
+      "warm colors",
+      "is associated with",
+      "impulse purchases"
+    ],
+    [
+      "red",
+      "is associated with",
+      "excitement"
+    ]
+  ],
+  "edges": [
+    "considers",
+    "is associated with",
+    "helps with",
+    "plays a role in",
+    "creates"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

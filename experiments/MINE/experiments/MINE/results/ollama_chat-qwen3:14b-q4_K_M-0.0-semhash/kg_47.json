@@ -1,0 +1,172 @@
+{
+  "entities": [
+    "creativity",
+    "transformative power",
+    "pacing",
+    "complexity",
+    "allegorical elements",
+    "empathy",
+    "events",
+    "tension",
+    "characters",
+    "beauty",
+    "symbolism",
+    "suspense",
+    "imagery",
+    "insights",
+    "structure",
+    "plot points",
+    "painting",
+    "emotions",
+    "descriptive language",
+    "compassion",
+    "narrative arc",
+    "setting",
+    "hidden truths",
+    "courage",
+    "multiple levels",
+    "diverse perspectives",
+    "audience",
+    "cultural divides",
+    "space",
+    "campfire",
+    "time",
+    "complex ideas",
+    "storytelling",
+    "metaphor",
+    "human culture",
+    "tolerance",
+    "communication",
+    "storyteller",
+    "song",
+    "acceptance",
+    "words"
+  ],
+  "relations": [
+    [
+      "storytelling",
+      "transcends",
+      "space"
+    ],
+    [
+      "storytelling",
+      "promotes",
+      "acceptance"
+    ],
+    [
+      "storytelling",
+      "relies on the use of",
+      "imagery"
+    ],
+    [
+      "storytelling",
+      "involves the use of",
+      "metaphor"
+    ],
+    [
+      "storytelling",
+      "involves the use of",
+      "symbolism"
+    ],
+    [
+      "storytelling",
+      "can be sung in",
+      "song"
+    ],
+    [
+      "storytelling",
+      "can be told around",
+      "campfire"
+    ],
+    [
+      "storytelling",
+      "creates a connection with",
+      "audience"
+    ],
+    [
+      "structure",
+      "used to build",
+      "tension"
+    ],
+    [
+      "storytelling",
+      "helps bridge",
+      "cultural divides"
+    ],
+    [
+      "storytelling",
+      "can be depicted in",
+      "painting"
+    ],
+    [
+      "storytelling",
+      "is a fundamental aspect of",
+      "human culture"
+    ],
+    [
+      "allegorical elements",
+      "used to explore",
+      "emotions"
+    ],
+    [
+      "storytelling",
+      "is a form of",
+      "communication"
+    ],
+    [
+      "storytelling",
+      "relies on the use of",
+      "descriptive language"
+    ],
+    [
+      "pacing",
+      "used to build",
+      "suspense"
+    ],
+    [
+      "storytelling",
+      "engages",
+      "audience"
+    ],
+    [
+      "storytelling",
+      "transcends",
+      "time"
+    ],
+    [
+      "allegorical elements",
+      "used to explore",
+      "complex ideas"
+    ],
+    [
+      "storytelling",
+      "promotes",
+      "tolerance"
+    ],
+    [
+      "structure",
+      "contributes to",
+      "narrative arc"
+    ]
+  ],
+  "edges": [
+    "relies on the use of",
+    "can be depicted in",
+    "contributes to",
+    "engages",
+    "used to build",
+    "involves the use of",
+    "promotes",
+    "helps bridge",
+    "used to explore",
+    "is a form of",
+    "is a fundamental aspect of",
+    "creates a connection with",
+    "can be sung in",
+    "transcends",
+    "can be told around"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

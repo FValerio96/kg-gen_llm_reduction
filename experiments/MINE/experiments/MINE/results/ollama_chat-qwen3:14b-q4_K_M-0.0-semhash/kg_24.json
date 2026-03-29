@@ -1,0 +1,219 @@
+{
+  "entities": [
+    "metal",
+    "guidelines",
+    "space exploration",
+    "hobbyists",
+    "payload",
+    "aspiring aerospace engineer",
+    "stability",
+    "fiberglass",
+    "safety",
+    "carbon fiber",
+    "test flights",
+    "parachutes",
+    "model rocket",
+    "onboard computers",
+    "ground tests",
+    "nose cones",
+    "aluminum",
+    "weight distribution",
+    "payload capacity",
+    "fuel system",
+    "aerospace engineer",
+    "science and engineering principles",
+    "sensors",
+    "hybrid engines",
+    "composite materials",
+    "Rocket",
+    "aerodynamics",
+    "electric propulsion",
+    "solid fuel engines",
+    "students",
+    "regulations",
+    "propulsion system",
+    "electronics",
+    "fins",
+    "liquid fuel engines",
+    "actuators"
+  ],
+  "relations": [
+    [
+      "students",
+      "are target audience for",
+      "rocket building"
+    ],
+    [
+      "Rocket",
+      "is made of",
+      "composite materials"
+    ],
+    [
+      "electronics",
+      "includes",
+      "actuators"
+    ],
+    [
+      "Rocket",
+      "has",
+      "fuel system"
+    ],
+    [
+      "Rocket building",
+      "is part of",
+      "space exploration"
+    ],
+    [
+      "Rocket",
+      "requires",
+      "science and engineering principles"
+    ],
+    [
+      "Rocket building",
+      "follows",
+      "guidelines"
+    ],
+    [
+      "propulsion system",
+      "can be",
+      "hybrid engines"
+    ],
+    [
+      "Rocket",
+      "has",
+      "electronics"
+    ],
+    [
+      "propulsion system",
+      "can be",
+      "electric propulsion"
+    ],
+    [
+      "Rocket",
+      "has",
+      "payload capacity"
+    ],
+    [
+      "Rocket design",
+      "considers",
+      "aerodynamics"
+    ],
+    [
+      "Rocket",
+      "is made of",
+      "metal"
+    ],
+    [
+      "Rocket building",
+      "follows",
+      "regulations"
+    ],
+    [
+      "Rocket design",
+      "considers",
+      "stability"
+    ],
+    [
+      "aspiring aerospace engineer",
+      "is involved in",
+      "rocket building"
+    ],
+    [
+      "propulsion system",
+      "can be",
+      "liquid fuel engines"
+    ],
+    [
+      "hobbyists",
+      "are target audience for",
+      "rocket building"
+    ],
+    [
+      "electronics",
+      "includes",
+      "onboard computers"
+    ],
+    [
+      "Rocket",
+      "has",
+      "fins"
+    ],
+    [
+      "electronics",
+      "includes",
+      "sensors"
+    ],
+    [
+      "Rocket body",
+      "is made of",
+      "carbon fiber"
+    ],
+    [
+      "Rocket",
+      "has",
+      "nose cones"
+    ],
+    [
+      "Rocket",
+      "has",
+      "propulsion system"
+    ],
+    [
+      "Rocket",
+      "undergoes",
+      "test flights"
+    ],
+    [
+      "Rocket",
+      "undergoes",
+      "ground tests"
+    ],
+    [
+      "Rocket",
+      "has",
+      "parachutes"
+    ],
+    [
+      "Rocket building",
+      "involves",
+      "safety"
+    ],
+    [
+      "Rocket body",
+      "is made of",
+      "fiberglass"
+    ],
+    [
+      "propulsion system",
+      "can be",
+      "solid fuel engines"
+    ],
+    [
+      "Rocket body",
+      "is made of",
+      "aluminum"
+    ],
+    [
+      "Rocket design",
+      "considers",
+      "weight distribution"
+    ]
+  ],
+  "edges": [
+    "includes",
+    "considers",
+    "follows",
+    "is involved in",
+    "undergoes",
+    "are target audience for",
+    "requires",
+    "involves",
+    "is part of",
+    "can be",
+    "has",
+    "is made of"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,259 @@
+{
+  "entities": [
+    "negative attitudes",
+    "endorsements",
+    "big-ticket purchase",
+    "information search",
+    "intrinsic motivation",
+    "evaluation of alternatives",
+    "product placements",
+    "limited-time discount",
+    "psychology",
+    "advertisements",
+    "behavioral factors",
+    "post-purchase evaluation",
+    "peer pressure",
+    "past experiences",
+    "emotions",
+    "personal preferences",
+    "behaviors",
+    "Consumer behavior",
+    "luxury brand",
+    "positive attitudes",
+    "individualistic cultures",
+    "values",
+    "customs",
+    "branding",
+    "social norms",
+    "beliefs",
+    "quality",
+    "situational factors",
+    "emotional factors",
+    "group harmony",
+    "decision-making processes",
+    "culture",
+    "target audience",
+    "sales",
+    "social relationships",
+    "cognitive processes",
+    "businesses",
+    "motivation",
+    "marketing messages",
+    "extrinsic motivation",
+    "brand",
+    "premium price",
+    "problem recognition",
+    "self-expression",
+    "impulse purchases",
+    "reputation",
+    "collectivist cultures",
+    "emotional triggers",
+    "social influences",
+    "norms",
+    "feelings",
+    "products",
+    "cultural factors",
+    "attitudes",
+    "cognitive factors",
+    "marketing strategies",
+    "brand loyalty",
+    "services",
+    "perception",
+    "purchase decision"
+  ],
+  "relations": [
+    [
+      "intrinsic motivation",
+      "include",
+      "personal preferences"
+    ],
+    [
+      "businesses",
+      "use",
+      "marketing strategies"
+    ],
+    [
+      "attitudes",
+      "are a combination of",
+      "beliefs"
+    ],
+    [
+      "decision-making processes",
+      "include",
+      "information search"
+    ],
+    [
+      "decision-making processes",
+      "involve",
+      "cognitive factors"
+    ],
+    [
+      "intrinsic motivation",
+      "include",
+      "emotions"
+    ],
+    [
+      "cultural factors",
+      "plays a significant role in",
+      "consumer behavior"
+    ],
+    [
+      "attitudes",
+      "are developed based on",
+      "social influences"
+    ],
+    [
+      "decision-making processes",
+      "include",
+      "problem recognition"
+    ],
+    [
+      "collectivist cultures",
+      "prioritize",
+      "group harmony"
+    ],
+    [
+      "businesses",
+      "harness",
+      "psychological factors"
+    ],
+    [
+      "extrinsic motivation",
+      "is influenced by",
+      "peer pressure"
+    ],
+    [
+      "collectivist cultures",
+      "prioritize",
+      "social relationships"
+    ],
+    [
+      "Consumer behavior",
+      "is a subfield of",
+      "psychology"
+    ],
+    [
+      "cultural factors",
+      "impact",
+      "consumer preferences"
+    ],
+    [
+      "attitudes",
+      "are developed based on",
+      "cognitive processes"
+    ],
+    [
+      "decision-making processes",
+      "involve",
+      "emotional factors"
+    ],
+    [
+      "perception",
+      "is influenced by",
+      "past experiences"
+    ],
+    [
+      "decision-making processes",
+      "involve",
+      "behavioral factors"
+    ],
+    [
+      "individualistic cultures",
+      "prioritize",
+      "self-expression"
+    ],
+    [
+      "intrinsic motivation",
+      "include",
+      "values"
+    ],
+    [
+      "decision-making processes",
+      "include",
+      "purchase decision"
+    ],
+    [
+      "individualistic cultures",
+      "prioritize",
+      "personal preferences"
+    ],
+    [
+      "attitudes",
+      "are a combination of",
+      "behaviors"
+    ],
+    [
+      "extrinsic motivation",
+      "is influenced by",
+      "social norms"
+    ],
+    [
+      "extrinsic motivation",
+      "is influenced by",
+      "marketing messages"
+    ],
+    [
+      "cultural factors",
+      "impact",
+      "decision-making processes"
+    ],
+    [
+      "decision-making processes",
+      "include",
+      "evaluation of alternatives"
+    ],
+    [
+      "motivation",
+      "plays a significant role in",
+      "consumer behavior"
+    ],
+    [
+      "perception",
+      "is influenced by",
+      "marketing messages"
+    ],
+    [
+      "attitudes",
+      "are a combination of",
+      "feelings"
+    ],
+    [
+      "attitudes",
+      "are developed based on",
+      "past experiences"
+    ],
+    [
+      "marketing strategies",
+      "influence",
+      "consumer behavior"
+    ],
+    [
+      "perception",
+      "shapes",
+      "consumer behavior"
+    ],
+    [
+      "decision-making processes",
+      "include",
+      "post-purchase evaluation"
+    ]
+  ],
+  "edges": [
+    "impact",
+    "is influenced by",
+    "is a subfield of",
+    "are a combination of",
+    "prioritize",
+    "involve",
+    "include",
+    "plays a significant role in",
+    "use",
+    "harness",
+    "are developed based on",
+    "influence",
+    "shapes"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

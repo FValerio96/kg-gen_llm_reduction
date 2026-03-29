@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Protests challenge oppressive regimes.",
+    "retrieved_context": "civil rights movement led by Rosa Parks. Arab Spring began in 2010. Russian Revolution established communist state. Tiananmen Square massacre occurred in China. crackdown on pro-democracy protesters occurred in Belarus. Revolutions have played a role in shaping the course of history. Black Lives Matter movement emerged in response to police brutality. Black Lives Matter movement emerged in response to systemic racism. Black Lives Matter movement has galvanized racial justice. Russian Revolution ended Romanov dynasty. Russian Revolution sparked socialist movements. Arab Spring led to the overthrow of dictators. Arab Spring spread to Middle East. Russian Revolution occurred in 1917. Arab Spring spread to North Africa. Russian Revolution led by Bolsheviks. Protests have played a role in shaping the course of history. civil rights movement led by Martin Luther King Jr.. Black Lives Matter movement has galvanized equality. Protests dates back to ancient Egypt. Arab Spring began in Tunisia.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Protests demand political rights.",
+    "retrieved_context": "civil rights movement led by Rosa Parks. Russian Revolution established communist state. Tiananmen Square massacre occurred in China. crackdown on pro-democracy protesters occurred in Belarus. Revolutions have played a role in shaping the course of history. republic based on equality. Black Lives Matter movement emerged in response to police brutality. Black Lives Matter movement emerged in response to systemic racism. Black Lives Matter movement has galvanized racial justice. Bolsheviks led by Vladimir Lenin. civil rights legislation passed in 1960s. Russian Revolution ended Romanov dynasty. Russian Revolution sparked socialist movements. Russian Revolution occurred in 1917. Russian Revolution led by Bolsheviks. Protests have played a role in shaping the course of history. civil rights movement led by Martin Luther King Jr.. Black Lives Matter movement has galvanized equality. Protests dates back to ancient Egypt.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Protests fight for social justice.",
+    "retrieved_context": "Russian Revolution led by Bolsheviks. civil rights movement led by Rosa Parks. crackdown on pro-democracy protesters occurred in Belarus. civil rights movement led by Martin Luther King Jr.. Protests have played a role in shaping the course of history. civil rights legislation passed in 1960s. Revolutions have played a role in shaping the course of history. Protests dates back to ancient Egypt. Russian Revolution established communist state. Russian Revolution ended Romanov dynasty. Black Lives Matter movement has galvanized equality. republic based on equality. Russian Revolution sparked socialist movements. Black Lives Matter movement emerged in response to police brutality. Black Lives Matter movement emerged in response to systemic racism. Black Lives Matter movement has galvanized racial justice. Russian Revolution occurred in 1917.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Protests can be peaceful demonstrations.",
+    "retrieved_context": "Russian Revolution led by Bolsheviks. crackdown on pro-democracy protesters occurred in Belarus. civil rights movement led by Rosa Parks. Protests have played a role in shaping the course of history. civil rights movement led by Martin Luther King Jr.. Revolutions have played a role in shaping the course of history. Protests dates back to ancient Egypt. Russian Revolution established communist state. Russian Revolution ended Romanov dynasty. Black Lives Matter movement has galvanized equality. republic based on equality. Russian Revolution sparked socialist movements. Tiananmen Square massacre occurred in China. Black Lives Matter movement emerged in response to police brutality. Black Lives Matter movement emerged in response to systemic racism. Black Lives Matter movement has galvanized racial justice. Russian Revolution occurred in 1917.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Protests can be violent uprisings.",
+    "retrieved_context": "Russian Revolution led by Bolsheviks. crackdown on pro-democracy protesters occurred in Belarus. civil rights movement led by Rosa Parks. Protests have played a role in shaping the course of history. civil rights movement led by Martin Luther King Jr.. Revolutions have played a role in shaping the course of history. Protests dates back to ancient Egypt. Black Lives Matter movement has galvanized equality. Russian Revolution established communist state. Russian Revolution ended Romanov dynasty. republic based on equality. Black Lives Matter movement emerged in response to police brutality. Russian Revolution sparked socialist movements. Tiananmen Square massacre occurred in China. Black Lives Matter movement emerged in response to systemic racism. Black Lives Matter movement has galvanized racial justice. Russian Revolution occurred in 1917.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "American Revolution inspired global fight for freedom.",
+    "retrieved_context": "republic based on liberty. Russian Revolution led by Bolsheviks. civil rights movement led by Rosa Parks. Protests have played a role in shaping the course of history. civil rights movement led by Martin Luther King Jr.. French Revolution overthrew monarchy. Revolutions have played a role in shaping the course of history. Russian Revolution established communist state. French Revolution established republic. Russian Revolution ended Romanov dynasty. republic based on equality. Russian Revolution sparked socialist movements. French Revolution occurred in 1789. Declaration of Independence was issued in 1776. Russian Revolution occurred in 1917. republic based on fraternity. American Revolution occurred in 1776. Bolsheviks led by Vladimir Lenin.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "French Revolution established a republic based on liberty.",
+    "retrieved_context": "republic based on liberty. Russian Revolution led by Bolsheviks. Protests have played a role in shaping the course of history. French Revolution overthrew monarchy. Revolutions have played a role in shaping the course of history. Black Lives Matter movement has galvanized equality. French Revolution established republic. Russian Revolution established communist state. Russian Revolution ended Romanov dynasty. republic based on equality. Russian Revolution sparked socialist movements. French Revolution occurred in 1789. Declaration of Independence was issued in 1776. Russian Revolution occurred in 1917. republic based on fraternity. American Revolution occurred in 1776. Bolsheviks led by Vladimir Lenin.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Russian Revolution led to the world's first communist state.",
+    "retrieved_context": "Russian Revolution led by Bolsheviks. crackdown on pro-democracy protesters occurred in Belarus. republic based on liberty. Protests have played a role in shaping the course of history. French Revolution overthrew monarchy. Revolutions have played a role in shaping the course of history. Russian Revolution established communist state. French Revolution established republic. Russian Revolution ended Romanov dynasty. republic based on equality. Russian Revolution sparked socialist movements. French Revolution occurred in 1789. Declaration of Independence was issued in 1776. Russian Revolution occurred in 1917. republic based on fraternity. American Revolution occurred in 1776. Bolsheviks led by Vladimir Lenin.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Civil rights movement challenged racial segregation.",
+    "retrieved_context": "civil rights movement led by Rosa Parks. civil rights movement led by Martin Luther King Jr.. Protests have played a role in shaping the course of history. civil rights legislation passed in 1960s. Black Lives Matter movement has galvanized equality. Protests dates back to ancient Egypt. Revolutions have played a role in shaping the course of history. republic based on equality. Black Lives Matter movement emerged in response to police brutality. Black Lives Matter movement emerged in response to systemic racism. Black Lives Matter movement has galvanized racial justice.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Arab Spring led to the overthrow of dictators.",
+    "retrieved_context": "republic based on liberty. Arab Spring began in 2010. Russian Revolution established communist state. Tiananmen Square massacre occurred in China. Revolutions have played a role in shaping the course of history. republic based on equality. republic based on fraternity. American Revolution occurred in 1776. Bolsheviks led by Vladimir Lenin. Russian Revolution ended Romanov dynasty. Russian Revolution sparked socialist movements. Arab Spring led to the overthrow of dictators. Arab Spring spread to Middle East. Russian Revolution occurred in 1917. Arab Spring spread to North Africa. Russian Revolution led by Bolsheviks. Protests have played a role in shaping the course of history. French Revolution overthrew monarchy. French Revolution established republic. Arab Spring began in Tunisia. French Revolution occurred in 1789. Declaration of Independence was issued in 1776.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Black Lives Matter demands racial justice.",
+    "retrieved_context": "republic based on liberty. civil rights movement led by Rosa Parks. crackdown on pro-democracy protesters occurred in Belarus. civil rights movement led by Martin Luther King Jr.. civil rights legislation passed in 1960s. Black Lives Matter movement has galvanized equality. French Revolution established republic. republic based on equality. Black Lives Matter movement emerged in response to police brutality. Black Lives Matter movement emerged in response to systemic racism. Black Lives Matter movement has galvanized racial justice. republic based on fraternity.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Governments use force to suppress protests.",
+    "retrieved_context": "civil rights movement led by Rosa Parks. Arab Spring began in 2010. Russian Revolution established communist state. Tiananmen Square massacre occurred in China. crackdown on pro-democracy protesters occurred in Belarus. Revolutions have played a role in shaping the course of history. Black Lives Matter movement emerged in response to police brutality. Black Lives Matter movement emerged in response to systemic racism. Black Lives Matter movement has galvanized racial justice. civil rights legislation passed in 1960s. Russian Revolution ended Romanov dynasty. Russian Revolution sparked socialist movements. Arab Spring led to the overthrow of dictators. Arab Spring spread to Middle East. Russian Revolution occurred in 1917. Arab Spring spread to North Africa. Russian Revolution led by Bolsheviks. Protests have played a role in shaping the course of history. civil rights movement led by Martin Luther King Jr.. Black Lives Matter movement has galvanized equality. Protests dates back to ancient Egypt. Arab Spring began in Tunisia.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Protests are a tool for social and political change.",
+    "retrieved_context": "civil rights movement led by Rosa Parks. Russian Revolution established communist state. crackdown on pro-democracy protesters occurred in Belarus. Revolutions have played a role in shaping the course of history. republic based on equality. Black Lives Matter movement emerged in response to police brutality. Black Lives Matter movement emerged in response to systemic racism. Black Lives Matter movement has galvanized racial justice. American Revolution occurred in 1776. civil rights legislation passed in 1960s. Russian Revolution ended Romanov dynasty. Russian Revolution sparked socialist movements. Russian Revolution occurred in 1917. Russian Revolution led by Bolsheviks. Protests have played a role in shaping the course of history. civil rights movement led by Martin Luther King Jr.. Black Lives Matter movement has galvanized equality. Protests dates back to ancient Egypt. Declaration of Independence was issued in 1776.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Protests inspire movements for democracy.",
+    "retrieved_context": "republic based on liberty. civil rights movement led by Rosa Parks. Russian Revolution established communist state. crackdown on pro-democracy protesters occurred in Belarus. Revolutions have played a role in shaping the course of history. republic based on equality. Black Lives Matter movement emerged in response to police brutality. Black Lives Matter movement emerged in response to systemic racism. Black Lives Matter movement has galvanized racial justice. republic based on fraternity. American Revolution occurred in 1776. Russian Revolution ended Romanov dynasty. Russian Revolution sparked socialist movements. Russian Revolution occurred in 1917. Russian Revolution led by Bolsheviks. Protests have played a role in shaping the course of history. civil rights movement led by Martin Luther King Jr.. French Revolution overthrew monarchy. Black Lives Matter movement has galvanized equality. Protests dates back to ancient Egypt. French Revolution established republic. French Revolution occurred in 1789. Declaration of Independence was issued in 1776.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Protests remind of the power of the human spirit.",
+    "retrieved_context": "Russian Revolution led by Bolsheviks. crackdown on pro-democracy protesters occurred in Belarus. civil rights movement led by Rosa Parks. Declaration of Independence was issued in 1776. Protests have played a role in shaping the course of history. civil rights movement led by Martin Luther King Jr.. Revolutions have played a role in shaping the course of history. Protests dates back to ancient Egypt. Russian Revolution established communist state. Russian Revolution ended Romanov dynasty. Black Lives Matter movement has galvanized equality. republic based on equality. Russian Revolution sparked socialist movements. Black Lives Matter movement emerged in response to police brutality. Black Lives Matter movement emerged in response to systemic racism. Black Lives Matter movement has galvanized racial justice. Russian Revolution occurred in 1917. American Revolution occurred in 1776.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "20.00%"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Hoaxes have been a part of human history for centuries.",
+    "retrieved_context": "Han van Meegeren active in 1940s. War of the Worlds broadcast in 1938. War of the Worlds created by Orson Welles. Piltdown Man discovered in England. Alan Sokal submitted Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity. War of the Worlds based on H.G. Wells. Piltdown Man consists of orangutan jawbone. Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity published by Social Text. Han van Meegeren active in 1930s. fake Vermeer paintings purchased by Hermann G\u00f6ring. Piltdown Man consists of human cranium. Piltdown Man discovered in 1912. Han van Meegeren created by fake Vermeer paintings. Piltdown Man revealed in 1953.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Individuals and groups perpetrate elaborate deceptions for various purposes.",
+    "retrieved_context": "Han van Meegeren active in 1940s. War of the Worlds broadcast in 1938. War of the Worlds created by Orson Welles. Piltdown Man discovered in England. Alan Sokal submitted Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity. War of the Worlds based on H.G. Wells. Piltdown Man consists of orangutan jawbone. Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity published by Social Text. Han van Meegeren active in 1930s. fake Vermeer paintings purchased by Hermann G\u00f6ring. Sokal Affair exposed shortcomings of postmodernist academic discourse. Piltdown Man discovered in 1912. Piltdown Man consists of human cranium. Sokal Affair occurred in 1996. Han van Meegeren created by fake Vermeer paintings. Piltdown Man revealed in 1953.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Hoaxes often capture the public's imagination.",
+    "retrieved_context": "Han van Meegeren active in 1940s. War of the Worlds based on H.G. Wells. fake Vermeer paintings purchased by Hermann G\u00f6ring. Sokal Affair occurred in 1996. Han van Meegeren created by fake Vermeer paintings. Piltdown Man consists of orangutan jawbone. Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity published by Social Text. Piltdown Man discovered in 1912. Piltdown Man revealed in 1953. War of the Worlds broadcast in 1938. Cardiff Giant discovered in 1869. War of the Worlds created by Orson Welles. Piltdown Man discovered in England. Sokal Affair exposed shortcomings of postmodernist academic discourse. Piltdown Man consists of human cranium. Alan Sokal submitted Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity. Han van Meegeren active in 1930s. George Hull created by Cardiff Giant. Cardiff Giant discovered in New York.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Hoaxes spark debate about the nature of truth and deception.",
+    "retrieved_context": "Han van Meegeren active in 1940s. War of the Worlds broadcast in 1938. War of the Worlds created by Orson Welles. Piltdown Man discovered in England. Alan Sokal submitted Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity. War of the Worlds based on H.G. Wells. Piltdown Man consists of orangutan jawbone. Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity published by Social Text. Han van Meegeren active in 1930s. fake Vermeer paintings purchased by Hermann G\u00f6ring. Sokal Affair exposed shortcomings of postmodernist academic discourse. Piltdown Man discovered in 1912. Piltdown Man consists of human cranium. Sokal Affair occurred in 1996. Han van Meegeren created by fake Vermeer paintings. Piltdown Man revealed in 1953.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The Piltdown Man hoax was discovered in England in 1912.",
+    "retrieved_context": "Han van Meegeren active in 1940s. War of the Worlds broadcast in 1938. Cardiff Giant discovered in 1869. Han van Meegeren created by fake Vermeer paintings. Piltdown Man discovered in England. War of the Worlds created by Orson Welles. War of the Worlds based on H.G. Wells. Piltdown Man consists of orangutan jawbone. fake Vermeer paintings purchased by Hermann G\u00f6ring. Han van Meegeren active in 1930s. Cardiff Giant discovered in New York. Piltdown Man consists of human cranium. Piltdown Man discovered in 1912. George Hull created by Cardiff Giant. Piltdown Man revealed in 1953.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The Piltdown Man was a supposed missing link between humans and apes.",
+    "retrieved_context": "Han van Meegeren active in 1940s. War of the Worlds broadcast in 1938. War of the Worlds created by Orson Welles. Piltdown Man discovered in England. War of the Worlds based on H.G. Wells. Alan Sokal submitted Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity. Piltdown Man consists of orangutan jawbone. Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity published by Social Text. Han van Meegeren active in 1930s. fake Vermeer paintings purchased by Hermann G\u00f6ring. Piltdown Man consists of human cranium. Piltdown Man discovered in 1912. Han van Meegeren created by fake Vermeer paintings. Piltdown Man revealed in 1953.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The Piltdown Man was revealed to be a forgery in 1953.",
+    "retrieved_context": "George Hull created by Cardiff Giant. Han van Meegeren active in 1940s. War of the Worlds broadcast in 1938. Cardiff Giant discovered in 1869. War of the Worlds created by Orson Welles. Piltdown Man discovered in England. War of the Worlds based on H.G. Wells. Piltdown Man consists of orangutan jawbone. fake Vermeer paintings purchased by Hermann G\u00f6ring. Han van Meegeren active in 1930s. Cardiff Giant discovered in New York. Piltdown Man consists of human cranium. Piltdown Man discovered in 1912. Han van Meegeren created by fake Vermeer paintings. Piltdown Man revealed in 1953.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The Cardiff Giant hoax was discovered in Cardiff, New York, in 1869.",
+    "retrieved_context": "Han van Meegeren active in 1940s. War of the Worlds broadcast in 1938. Cardiff Giant discovered in 1869. War of the Worlds created by Orson Welles. Piltdown Man discovered in England. War of the Worlds based on H.G. Wells. Piltdown Man revealed in 1953. Piltdown Man consists of orangutan jawbone. Han van Meegeren active in 1930s. Han van Meegeren created by fake Vermeer paintings. Piltdown Man consists of human cranium. Piltdown Man discovered in 1912. George Hull created by Cardiff Giant. Cardiff Giant discovered in New York.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The Cardiff Giant was later revealed to be a sculpture created by George Hull.",
+    "retrieved_context": "Han van Meegeren active in 1940s. War of the Worlds broadcast in 1938. Cardiff Giant discovered in 1869. War of the Worlds created by Orson Welles. Piltdown Man discovered in England. War of the Worlds based on H.G. Wells. Piltdown Man revealed in 1953. Alan Sokal submitted Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity. Piltdown Man consists of orangutan jawbone. Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity published by Social Text. Han van Meegeren active in 1930s. fake Vermeer paintings purchased by Hermann G\u00f6ring. Han van Meegeren created by fake Vermeer paintings. Piltdown Man consists of human cranium. Piltdown Man discovered in 1912. George Hull created by Cardiff Giant. Cardiff Giant discovered in New York.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The War of the Worlds radio broadcast by Orson Welles occurred in 1938.",
+    "retrieved_context": "Han van Meegeren active in 1940s. War of the Worlds broadcast in 1938. War of the Worlds created by Orson Welles. Piltdown Man discovered in England. War of the Worlds based on H.G. Wells. Piltdown Man consists of orangutan jawbone. Han van Meegeren active in 1930s. fake Vermeer paintings purchased by Hermann G\u00f6ring. Piltdown Man consists of human cranium. Piltdown Man discovered in 1912. Han van Meegeren created by fake Vermeer paintings. Piltdown Man revealed in 1953.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The War of the Worlds broadcast led to panic and confusion.",
+    "retrieved_context": "Han van Meegeren active in 1940s. War of the Worlds broadcast in 1938. War of the Worlds created by Orson Welles. Piltdown Man discovered in England. War of the Worlds based on H.G. Wells. Piltdown Man consists of orangutan jawbone. Han van Meegeren active in 1930s. Sokal Affair exposed shortcomings of postmodernist academic discourse. Sokal Affair occurred in 1996. Piltdown Man consists of human cranium. Piltdown Man discovered in 1912. Han van Meegeren created by fake Vermeer paintings. Piltdown Man revealed in 1953.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Han van Meegeren created and sold fake Vermeer paintings during the 1930s and 1940s.",
+    "retrieved_context": "Han van Meegeren active in 1940s. War of the Worlds broadcast in 1938. War of the Worlds created by Orson Welles. Piltdown Man discovered in England. War of the Worlds based on H.G. Wells. Piltdown Man consists of orangutan jawbone. Han van Meegeren active in 1930s. fake Vermeer paintings purchased by Hermann G\u00f6ring. Piltdown Man consists of human cranium. Piltdown Man discovered in 1912. Han van Meegeren created by fake Vermeer paintings. Piltdown Man revealed in 1953.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The Sokal Affair of 1996 exposed the shortcomings of postmodernist academic discourse.",
+    "retrieved_context": "War of the Worlds broadcast in 1938. Cardiff Giant discovered in 1869. War of the Worlds created by Orson Welles. Alan Sokal submitted Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity. War of the Worlds based on H.G. Wells. Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity published by Social Text. Sokal Affair exposed shortcomings of postmodernist academic discourse. Sokal Affair occurred in 1996. George Hull created by Cardiff Giant. Cardiff Giant discovered in New York.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Alan Sokal submitted a fake paper to the journal Social Text.",
+    "retrieved_context": "George Hull created by Cardiff Giant. Han van Meegeren active in 1940s. Cardiff Giant discovered in 1869. Alan Sokal submitted Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity. Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity published by Social Text. fake Vermeer paintings purchased by Hermann G\u00f6ring. Han van Meegeren active in 1930s. Sokal Affair exposed shortcomings of postmodernist academic discourse. Sokal Affair occurred in 1996. Han van Meegeren created by fake Vermeer paintings. Cardiff Giant discovered in New York.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Hoaxes have tested the boundaries of truth and fiction.",
+    "retrieved_context": "Han van Meegeren active in 1940s. War of the Worlds broadcast in 1938. War of the Worlds created by Orson Welles. Piltdown Man discovered in England. Alan Sokal submitted Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity. War of the Worlds based on H.G. Wells. Piltdown Man consists of orangutan jawbone. Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity published by Social Text. Han van Meegeren active in 1930s. fake Vermeer paintings purchased by Hermann G\u00f6ring. Sokal Affair exposed shortcomings of postmodernist academic discourse. Piltdown Man discovered in 1912. Piltdown Man consists of human cranium. Sokal Affair occurred in 1996. Han van Meegeren created by fake Vermeer paintings. Piltdown Man revealed in 1953.",
+    "evaluation": 1
+  },
+  {
+    "accuracy": "46.67%"
+  }
+]

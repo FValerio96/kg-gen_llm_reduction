@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Fashion trends reflect the values, beliefs, and attitudes of different eras.",
+    "retrieved_context": "Roaring Twenties characterized by relaxed clothing styles. Fashion trends evolve continuously ereras. social media revolutionize engagement with fashion. Renaissance influenced by culture. Fashion trends reflect attitudes. Roaring Twenties characterized by shorter hemlines. sustainable fashion practices include upcycling. post-World War II era bring about resurgence of luxury. sustainable fashion practices include recycling. Roaring Twenties characterized by more practical clothing. 20th century include Roaring Twenties. printing press allow magazines. Fashion trends reflect beliefs. Fashion trends reflect values. Fashion trends influenced by technology. Fashion trends influenced by culture. printing press allow dissemination of fashion plates. Fashion trends influenced by politics. Fashion trends played a significant role in society. sustainable fashion practices include ethical sourcing. Fashion trends influenced by economics. post-World War II era bring about resurgence of glamour. social media revolutionize discovery of fashion.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Fashion has been influenced by culture, technology, politics, and economics.",
+    "retrieved_context": "Roaring Twenties characterized by relaxed clothing styles. Fashion trends evolve continuously ereras. social media revolutionize engagement with fashion. Renaissance influenced by culture. Fashion trends reflect attitudes. Roaring Twenties characterized by shorter hemlines. sustainable fashion practices include upcycling. post-World War II era bring about resurgence of luxury. sustainable fashion practices include recycling. Roaring Twenties characterized by more practical clothing. 20th century include Roaring Twenties. printing press allow magazines. Fashion trends reflect beliefs. Fashion trends reflect values. Fashion trends influenced by technology. Fashion trends influenced by culture. printing press allow dissemination of fashion plates. Fashion trends influenced by politics. Fashion trends played a significant role in society. sustainable fashion practices include ethical sourcing. Fashion trends influenced by economics. post-World War II era bring about resurgence of glamour. social media revolutionize discovery of fashion.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Clothing in ancient civilizations symbolized status and identity.",
+    "retrieved_context": "Greece part of ancient civilizations. tailors create elaborate garments. clothing symbol of status. clothing symbol of identity. Roaring Twenties characterized by relaxed clothing styles. mass production allow ready-to-wear clothing. social media revolutionize engagement with fashion. designers create elaborate garments. Roaring Twenties characterized by more practical clothing. Roaring Twenties characterized by shorter hemlines. 20th century include Roaring Twenties. Catholic Church dictate appropriate attire. Rome part of ancient civilizations. Egypt part of ancient civilizations. wealthy elite commission elaborate garments. social media revolutionize discovery of fashion. Industrial Revolution bring about mass production.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Wealthy individuals in ancient times wore elaborate garments made from luxurious fabrics.",
+    "retrieved_context": "elite wear jewelry. tailors create elaborate garments. Roaring Twenties characterized by relaxed clothing styles. social media revolutionize engagement with fashion. wealthy wear jewelry. wealthy wear luxurious fabrics. elite wear luxurious fabrics. designers create elaborate garments. Roaring Twenties characterized by more practical clothing. Roaring Twenties characterized by shorter hemlines. 20th century include Roaring Twenties. post-World War II era bring about resurgence of luxury. post-World War II era bring about resurgence of glamour. wealthy elite commission elaborate garments. social media revolutionize discovery of fashion. elite wear intricate embroidery. wealthy wear intricate embroidery.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Common people in ancient times wore simpler clothing made from materials like linen and wool.",
+    "retrieved_context": "tailors create elaborate garments. clothing symbol of status. Roaring Twenties characterized by relaxed clothing styles. social media revolutionize engagement with fashion. Roaring Twenties characterized by shorter hemlines. Rome part of ancient civilizations. wealthy wear intricate embroidery. clothing symbol of identity. elite wear luxurious fabrics. Roaring Twenties characterized by more practical clothing. 20th century include Roaring Twenties. Greece part of ancient civilizations. common people wear wool. common people wear linen. elite wear jewelry. mass production allow ready-to-wear clothing. wealthy wear jewelry. designers create elaborate garments. wealthy wear luxurious fabrics. Egypt part of ancient civilizations. wealthy elite commission elaborate garments. social media revolutionize discovery of fashion. elite wear intricate embroidery. Industrial Revolution bring about mass production.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Fashion trends in the Middle Ages were influenced by religion and social hierarchy.",
+    "retrieved_context": "Roaring Twenties characterized by relaxed clothing styles. Fashion trends evolve continuously ereras. social media revolutionize engagement with fashion. Renaissance influenced by culture. Fashion trends reflect attitudes. Roaring Twenties characterized by shorter hemlines. sustainable fashion practices include upcycling. sustainable fashion practices include recycling. Roaring Twenties characterized by more practical clothing. 20th century include Roaring Twenties. printing press allow magazines. Fashion trends influenced by economics. Fashion trends reflect beliefs. Fashion trends reflect values. Fashion trends influenced by technology. Fashion trends influenced by culture. printing press allow dissemination of fashion plates. Fashion trends influenced by politics. Fashion trends played a significant role in society. sustainable fashion practices include ethical sourcing. Middle Ages influenced by social hierarchy. Middle Ages influenced by religion. social media revolutionize discovery of fashion.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Nobles and royalty in the Middle Ages wore garments made from expensive fabrics like silk and velvet.",
+    "retrieved_context": "sumptuary laws regulate royalty. tailors create elaborate garments. Roaring Twenties characterized by relaxed clothing styles. social media revolutionize engagement with fashion. Roaring Twenties characterized by shorter hemlines. sumptuary laws regulate nobles. wealthy wear intricate embroidery. elite wear luxurious fabrics. Roaring Twenties characterized by more practical clothing. royalty wear velvet. 20th century include Roaring Twenties. Middle Ages influenced by religion. royalty wear silk. nobles wear velvet. sumptuary laws regulate peasants. elite wear jewelry. nobles wear silk. mass production allow ready-to-wear clothing. wealthy wear jewelry. wealthy wear luxurious fabrics. designers create elaborate garments. Middle Ages influenced by social hierarchy. wealthy elite commission elaborate garments. social media revolutionize discovery of fashion. elite wear intricate embroidery. Industrial Revolution bring about mass production.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Peasants in the Middle Ages wore humble clothing made from rougher materials.",
+    "retrieved_context": "sumptuary laws regulate royalty. tailors create elaborate garments. clothing symbol of status. Roaring Twenties characterized by relaxed clothing styles. Roaring Twenties characterized by shorter hemlines. sumptuary laws regulate nobles. peasants wear rougher materials. clothing symbol of identity. Roaring Twenties characterized by more practical clothing. 20th century include Roaring Twenties. royalty wear velvet. royalty wear silk. nobles wear velvet. sumptuary laws regulate peasants. nobles wear silk. Middle Ages influenced by social hierarchy. designers create elaborate garments. Middle Ages influenced by religion. wealthy elite commission elaborate garments.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The Renaissance period saw a resurgence of interest in art, culture, and fashion.",
+    "retrieved_context": "Fashion trends influenced by politics. Fashion trends played a significant role in society. Fashion trends influenced by economics. Fashion trends evolve continuously ereras. social media revolutionize engagement with fashion. Renaissance influenced by culture. Fashion trends influenced by technology. Fashion trends reflect beliefs. Fashion trends reflect attitudes. mass production allow ready-to-wear clothing. Fashion trends influenced by culture. post-World War II era bring about resurgence of luxury. post-World War II era bring about resurgence of glamour. social media revolutionize discovery of fashion. Renaissance influenced by art. Fashion trends reflect values. Industrial Revolution bring about mass production.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The Industrial Revolution brought about mass production of ready-to-wear clothing.",
+    "retrieved_context": "Roaring Twenties characterized by relaxed clothing styles. Fashion trends evolve continuously ereras. social media revolutionize engagement with fashion. Renaissance influenced by culture. Fashion trends reflect attitudes. Roaring Twenties characterized by shorter hemlines. sustainable fashion practices include upcycling. sustainable fashion practices include recycling. Roaring Twenties characterized by more practical clothing. 20th century include Roaring Twenties. printing press allow magazines. Fashion trends reflect beliefs. Fashion trends reflect values. Fashion trends influenced by technology. Fashion trends influenced by culture. printing press allow dissemination of fashion plates. Fashion trends influenced by politics. Fashion trends played a significant role in society. sustainable fashion practices include ethical sourcing. mass production allow ready-to-wear clothing. Fashion trends influenced by economics. social media revolutionize discovery of fashion. Industrial Revolution bring about mass production.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Department stores and fashion magazines democratized fashion in the 18th and 19th centuries.",
+    "retrieved_context": "Fashion trends influenced by politics. sustainable fashion practices include recycling. Fashion trends played a significant role in society. sustainable fashion practices include ethical sourcing. Fashion trends evolve continuously ereras. social media revolutionize engagement with fashion. Fashion trends influenced by technology. Renaissance influenced by culture. Fashion trends reflect attitudes. Fashion trends influenced by culture. Fashion trends influenced by economics. Fashion trends reflect beliefs. printing press allow dissemination of fashion plates. social media revolutionize discovery of fashion. Fashion trends reflect values. printing press allow magazines. sustainable fashion practices include upcycling.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The Roaring Twenties marked a shift towards more relaxed and liberating clothing styles.",
+    "retrieved_context": "Roaring Twenties characterized by relaxed clothing styles. Fashion trends evolve continuously ereras. social media revolutionize engagement with fashion. Renaissance influenced by culture. Fashion trends reflect attitudes. Roaring Twenties characterized by shorter hemlines. sustainable fashion practices include upcycling. post-World War II era bring about resurgence of luxury. sustainable fashion practices include recycling. Roaring Twenties characterized by more practical clothing. 20th century include Roaring Twenties. Fashion trends reflect beliefs. Fashion trends reflect values. Fashion trends influenced by technology. Fashion trends influenced by culture. Fashion trends influenced by politics. Fashion trends played a significant role in society. sustainable fashion practices include ethical sourcing. Fashion trends influenced by economics. post-World War II era bring about resurgence of glamour. social media revolutionize discovery of fashion.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The Great Depression of the 1930s led to a more conservative approach to fashion.",
+    "retrieved_context": "Roaring Twenties characterized by relaxed clothing styles. Fashion trends evolve continuously ereras. social media revolutionize engagement with fashion. Renaissance influenced by culture. Fashion trends reflect attitudes. Roaring Twenties characterized by shorter hemlines. sustainable fashion practices include upcycling. post-World War II era bring about resurgence of luxury. sustainable fashion practices include recycling. Roaring Twenties characterized by more practical clothing. 20th century include Roaring Twenties. Fashion trends reflect beliefs. Fashion trends reflect values. Fashion trends influenced by technology. Fashion trends influenced by culture. Fashion trends influenced by politics. Fashion trends played a significant role in society. sustainable fashion practices include ethical sourcing. Fashion trends influenced by economics. post-World War II era bring about resurgence of glamour. social media revolutionize discovery of fashion.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The post-World War II era saw a resurgence of glamour and luxury in fashion.",
+    "retrieved_context": "Fashion trends evolve continuously ereras. social media revolutionize engagement with fashion. Renaissance influenced by culture. Fashion trends reflect attitudes. sustainable fashion practices include upcycling. post-World War II era bring about resurgence of luxury. wealthy wear intricate embroidery. sustainable fashion practices include recycling. elite wear luxurious fabrics. Fashion trends reflect beliefs. Fashion trends reflect values. Fashion trends influenced by technology. Fashion trends influenced by culture. Fashion trends influenced by politics. elite wear jewelry. Fashion trends played a significant role in society. sustainable fashion practices include ethical sourcing. wealthy wear jewelry. wealthy wear luxurious fabrics. Fashion trends influenced by economics. post-World War II era bring about resurgence of glamour. social media revolutionize discovery of fashion. elite wear intricate embroidery.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The 1950s saw the rise of iconic fashion figures like Audrey Hepburn and Marilyn Monroe.",
+    "retrieved_context": "Audrey Hepburn popularize feminine styles. Fashion trends evolve continuously ereras. social media revolutionize engagement with fashion. Renaissance influenced by culture. Fashion trends reflect attitudes. post-World War II era bring about resurgence of luxury. 1950s include Marilyn Monroe. Audrey Hepburn popularize full skirts. Fashion trends reflect beliefs. Fashion trends reflect values. 1950s include Audrey Hepburn. Fashion trends influenced by technology. Fashion trends influenced by culture. Marilyn Monroe popularize full skirts. Fashion trends influenced by politics. Fashion trends played a significant role in society. Marilyn Monroe popularize feminine styles. Fashion trends influenced by economics. post-World War II era bring about resurgence of glamour. social media revolutionize discovery of fashion.",
+    "evaluation": 1
+  },
+  {
+    "accuracy": "66.67%"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Political systems have evolved significantly over human history.",
+    "retrieved_context": "evolution of political systems reflects ongoing quest for effective and just governance. totalitarian regimes centralized power single party. democracy is founded on human rights. totalitarian regimes suppressed individual freedoms. totalitarian regimes suppressed human rights. totalitarian regimes included communism. totalitarian regimes centralized power leader. totalitarian regimes included fascism. Political systems evolved human history.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Political systems adapt to changing needs and values of societies.",
+    "retrieved_context": "evolution of political systems reflects ongoing quest for effective and just governance. French Revolution of 1789 led to establishment of democratic governments. French Revolution of 1789 inspired self-determination. French Revolution of 1789 led to establishment of republics. French Revolution of 1789 inspired movements for democracy. Political systems evolved human history.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Ancient forms of governance existed before modern democracies.",
+    "retrieved_context": "evolution of political systems reflects ongoing quest for effective and just governance. French Revolution of 1789 led to establishment of democratic governments. Montesquieu proposed separation of powers. democracy has challenges including inequality. French Revolution of 1789 inspired self-determination. democracy has challenges including polarization. democracy has challenges including corruption. democracy is founded on human rights. totalitarian regimes suppressed human rights. French Revolution of 1789 led to establishment of republics. French Revolution of 1789 inspired movements for democracy. democracy is founded on separation of powers. democracy is founded on rule of law.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Tribal system was one of the earliest forms of political organization.",
+    "retrieved_context": "evolution of political systems reflects ongoing quest for effective and just governance. Political systems evolved human history.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Leadership in tribal systems was based on personal characteristics like strength or wisdom.",
+    "retrieved_context": "evolution of political systems reflects ongoing quest for effective and just governance. French Revolution of 1789 led to establishment of democratic governments. totalitarian regimes centralized power single party. French Revolution of 1789 inspired self-determination. totalitarian regimes suppressed individual freedoms. leadership was based on wisdom. totalitarian regimes suppressed human rights. totalitarian regimes included communism. totalitarian regimes centralized power leader. French Revolution of 1789 inspired movements for democracy. French Revolution of 1789 led to establishment of republics. leadership was based on strength. totalitarian regimes included fascism. Political systems evolved human history.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Decision-making in tribal systems was decentralized among community members.",
+    "retrieved_context": "centralized authority maintained stability. centralized authority maintained order. monarchies provided centralized authority. monarchies evolved to include constitutional monarchies. monarchies evolved to include checks and balances. Political systems evolved human history.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Monarchies emerged as societies grew in size and complexity.",
+    "retrieved_context": "evolution of political systems reflects ongoing quest for effective and just governance. centralized authority maintained stability. Enlightenment era marked turning point. centralized authority maintained order. monarchies provided centralized authority. monarchies evolved to include constitutional monarchies. monarchies evolved to include checks and balances. Political systems evolved human history.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Monarchies concentrated power in the hands of a single ruler or ruling family.",
+    "retrieved_context": "Montesquieu proposed separation of powers. centralized authority maintained stability. democracy has challenges including inequality. democracy has challenges including polarization. democracy has challenges including corruption. centralized authority maintained order. democracy is founded on human rights. monarchies provided centralized authority. monarchies evolved to include constitutional monarchies. monarchies evolved to include checks and balances. democracy is founded on separation of powers. democracy is founded on rule of law.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Monarchies evolved to include systems of checks and balances over time.",
+    "retrieved_context": "evolution of political systems reflects ongoing quest for effective and just governance. totalitarian regimes centralized power leader. centralized authority maintained stability. totalitarian regimes centralized power single party. centralized authority maintained order. democracy is founded on human rights. monarchies provided centralized authority. monarchies evolved to include constitutional monarchies. monarchies evolved to include checks and balances. totalitarian regimes suppressed individual freedoms. totalitarian regimes suppressed human rights. totalitarian regimes included communism. totalitarian regimes included fascism. Political systems evolved human history.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Enlightenment era marked a turning point in political systems evolution.",
+    "retrieved_context": "evolution of political systems reflects ongoing quest for effective and just governance. French Revolution of 1789 led to establishment of democratic governments. Enlightenment era marked turning point. French Revolution of 1789 inspired self-determination. French Revolution of 1789 led to establishment of republics. French Revolution of 1789 inspired movements for democracy. Political systems evolved human history.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Modern democratic systems are based on ideas of social contract and separation of powers.",
+    "retrieved_context": "evolution of political systems reflects ongoing quest for effective and just governance. French Revolution of 1789 led to establishment of democratic governments. Montesquieu proposed separation of powers. democracy has challenges including inequality. French Revolution of 1789 inspired self-determination. democracy has challenges including polarization. democracy has challenges including corruption. democracy is founded on human rights. totalitarian regimes suppressed human rights. French Revolution of 1789 led to establishment of republics. French Revolution of 1789 inspired movements for democracy. democracy is founded on separation of powers. Political systems evolved human history. democracy is founded on rule of law.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "French Revolution inspired movements for democracy and self-determination worldwide.",
+    "retrieved_context": "French Revolution of 1789 led to establishment of democratic governments. Montesquieu proposed separation of powers. totalitarian regimes centralized power leader. Enlightenment era marked turning point. totalitarian regimes centralized power single party. democracy has challenges including inequality. French Revolution of 1789 inspired self-determination. democracy has challenges including polarization. democracy has challenges including corruption. democracy is founded on human rights. totalitarian regimes suppressed human rights. French Revolution of 1789 led to establishment of republics. French Revolution of 1789 inspired movements for democracy. totalitarian regimes suppressed individual freedoms. totalitarian regimes included communism. democracy is founded on separation of powers. totalitarian regimes included fascism. democracy is founded on rule of law.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Totalitarian regimes like fascism and communism centralized power in a single party or leader.",
+    "retrieved_context": "French Revolution of 1789 led to establishment of democratic governments. centralized authority maintained stability. totalitarian regimes centralized power single party. French Revolution of 1789 inspired self-determination. democracy is founded on human rights. centralized authority maintained order. totalitarian regimes suppressed individual freedoms. totalitarian regimes suppressed human rights. totalitarian regimes included communism. French Revolution of 1789 inspired movements for democracy. totalitarian regimes centralized power leader. French Revolution of 1789 led to establishment of republics. monarchies provided centralized authority. monarchies evolved to include constitutional monarchies. totalitarian regimes included fascism. monarchies evolved to include checks and balances. Political systems evolved human history.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Democracy is the most prevalent form of political system in the world today.",
+    "retrieved_context": "evolution of political systems reflects ongoing quest for effective and just governance. French Revolution of 1789 led to establishment of democratic governments. Montesquieu proposed separation of powers. democracy has challenges including inequality. French Revolution of 1789 inspired self-determination. democracy has challenges including corruption. democracy has challenges including polarization. democracy is founded on human rights. totalitarian regimes suppressed human rights. French Revolution of 1789 led to establishment of republics. French Revolution of 1789 inspired movements for democracy. democracy is founded on separation of powers. Political systems evolved human history. democracy is founded on rule of law.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Democracy is founded on principles of rule of law, separation of powers, and respect for human rights.",
+    "retrieved_context": "French Revolution of 1789 led to establishment of democratic governments. Montesquieu proposed separation of powers. democracy has challenges including inequality. French Revolution of 1789 inspired self-determination. democracy has challenges including corruption. democracy has challenges including polarization. democracy is founded on human rights. totalitarian regimes suppressed human rights. French Revolution of 1789 led to establishment of republics. French Revolution of 1789 inspired movements for democracy. democracy is founded on separation of powers. democracy is founded on rule of law.",
+    "evaluation": 1
+  },
+  {
+    "accuracy": "40.00%"
+  }
+]

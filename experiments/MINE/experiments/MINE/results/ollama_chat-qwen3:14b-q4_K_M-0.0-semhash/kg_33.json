@@ -1,0 +1,174 @@
+{
+  "entities": [
+    "computer science",
+    "algorithms",
+    "science",
+    "computational geometry",
+    "proportion",
+    "Euclidean geometry",
+    "robotics",
+    "geometry",
+    "art",
+    "deployable solar panels",
+    "graph theory",
+    "technology",
+    "engineering",
+    "artificial intelligence",
+    "material science",
+    "origami",
+    "medical devices",
+    "software programs",
+    "mathematics",
+    "computational origami",
+    "ratio",
+    "architecture",
+    "symmetry"
+  ],
+  "relations": [
+    [
+      "symmetry",
+      "ensures",
+      "stability"
+    ],
+    [
+      "computer science",
+      "involves",
+      "computational origami"
+    ],
+    [
+      "mathematics",
+      "leads to",
+      "theorems"
+    ],
+    [
+      "origami",
+      "has applications in",
+      "engineering"
+    ],
+    [
+      "computational origami",
+      "uses",
+      "algorithms"
+    ],
+    [
+      "computational origami",
+      "applies",
+      "computational geometry"
+    ],
+    [
+      "origami",
+      "has applications in",
+      "architecture"
+    ],
+    [
+      "origami",
+      "applies",
+      "Euclidean geometry"
+    ],
+    [
+      "mathematics of origami",
+      "combines",
+      "science"
+    ],
+    [
+      "origami",
+      "involves",
+      "symmetry"
+    ],
+    [
+      "mathematics of origami",
+      "combines",
+      "technology"
+    ],
+    [
+      "computational origami",
+      "uses",
+      "software programs"
+    ],
+    [
+      "mathematics of origami",
+      "combines",
+      "art"
+    ],
+    [
+      "engineering",
+      "develops",
+      "deployable solar panels"
+    ],
+    [
+      "origami",
+      "has applications in",
+      "material science"
+    ],
+    [
+      "mathematics",
+      "has applications in",
+      "engineering"
+    ],
+    [
+      "mathematics",
+      "leads to",
+      "geometric concepts"
+    ],
+    [
+      "proportion",
+      "helps maintain",
+      "integrity of structure"
+    ],
+    [
+      "symmetry",
+      "contributes to",
+      "beauty"
+    ],
+    [
+      "origami",
+      "uses",
+      "proportion"
+    ],
+    [
+      "mathematics",
+      "has applications in",
+      "computer science"
+    ],
+    [
+      "origami",
+      "involves",
+      "geometry"
+    ],
+    [
+      "origami",
+      "uses",
+      "ratio"
+    ],
+    [
+      "origami",
+      "involves",
+      "mathematics"
+    ],
+    [
+      "computational origami",
+      "applies",
+      "graph theory"
+    ],
+    [
+      "engineering",
+      "develops",
+      "medical devices"
+    ]
+  ],
+  "edges": [
+    "contributes to",
+    "applies",
+    "helps maintain",
+    "has applications in",
+    "leads to",
+    "uses",
+    "involves",
+    "combines",
+    "develops",
+    "ensures"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,242 @@
+{
+  "entities": [
+    "mysteries of the past",
+    "Demotic texts",
+    "Ptolemaic dynasty",
+    "ancient Egyptian hieroglyphs",
+    "Linear B",
+    "history",
+    "cuneiform",
+    "religious beliefs",
+    "scholars",
+    "science",
+    "Jean-Fran\u00e7ois Champollion",
+    "decree",
+    "ancient Egyptian civilization",
+    "196 BC",
+    "archaeology",
+    "King Ptolemy V",
+    "archaeologists",
+    "written word",
+    "French soldiers",
+    "art",
+    "political structures",
+    "monuments",
+    "ancient Egyptian culture",
+    "human curiosity",
+    "Egyptology",
+    "Napoleon",
+    "Mayan hieroglyphs",
+    "hieroglyphic text",
+    "modern scholars",
+    "Rosetta Stone",
+    "artifacts",
+    "linguistics",
+    "1799",
+    "Greek",
+    "1822",
+    "language",
+    "architecture",
+    "perseverance",
+    "ancient civilizations",
+    "daily life",
+    "Demotic script",
+    "collaboration"
+  ],
+  "relations": [
+    [
+      "Rosetta Stone",
+      "led to deciphering of",
+      "ancient Egyptian hieroglyphs"
+    ],
+    [
+      "translation of hieroglyphic texts",
+      "revealed insights into",
+      "religious beliefs"
+    ],
+    [
+      "Champollion's work",
+      "led to understanding of",
+      "history"
+    ],
+    [
+      "Rosetta Stone",
+      "inspired study of",
+      "Mayan hieroglyphs"
+    ],
+    [
+      "ancient Egyptian hieroglyphs",
+      "fell out of use after fall of",
+      "ancient Egyptian civilization"
+    ],
+    [
+      "Rosetta Stone",
+      "symbolizes",
+      "collaboration"
+    ],
+    [
+      "Jean-Fran\u00e7ois Champollion",
+      "deciphered",
+      "hieroglyphic text"
+    ],
+    [
+      "ancient Egyptian hieroglyphs",
+      "were a mystery until",
+      "discovery of Rosetta Stone"
+    ],
+    [
+      "Jean-Fran\u00e7ois Champollion",
+      "compared",
+      "Demotic texts"
+    ],
+    [
+      "translation of hieroglyphic texts",
+      "revealed insights into",
+      "political structures"
+    ],
+    [
+      "Rosetta Stone",
+      "symbolizes",
+      "human curiosity"
+    ],
+    [
+      "Rosetta Stone",
+      "is an artifact in",
+      "linguistics"
+    ],
+    [
+      "Jean-Fran\u00e7ois Champollion",
+      "compared",
+      "Greek text"
+    ],
+    [
+      "decree",
+      "issued by",
+      "King Ptolemy V"
+    ],
+    [
+      "Rosetta Stone",
+      "discovered",
+      "1799"
+    ],
+    [
+      "decree",
+      "dated",
+      "196 BC"
+    ],
+    [
+      "Rosetta Stone",
+      "symbolizes",
+      "perseverance"
+    ],
+    [
+      "King Ptolemy V",
+      "belonged to",
+      "Ptolemaic dynasty"
+    ],
+    [
+      "Rosetta Stone",
+      "contains",
+      "decree"
+    ],
+    [
+      "Rosetta Stone",
+      "inspired study of",
+      "cuneiform"
+    ],
+    [
+      "decree",
+      "written in",
+      "Greek"
+    ],
+    [
+      "Rosetta Stone",
+      "inspired study of",
+      "Linear B"
+    ],
+    [
+      "Rosetta Stone",
+      "is an artifact in",
+      "archaeology"
+    ],
+    [
+      "Rosetta Stone",
+      "serves as bridge between",
+      "modern scholars"
+    ],
+    [
+      "Rosetta Stone",
+      "is significant in",
+      "archaeology"
+    ],
+    [
+      "French soldiers",
+      "discovered",
+      "Rosetta Stone"
+    ],
+    [
+      "Rosetta Stone",
+      "is significant in",
+      "linguistics"
+    ],
+    [
+      "Champollion's work",
+      "led to understanding of",
+      "language"
+    ],
+    [
+      "Champollion's work",
+      "led to understanding of",
+      "ancient Egyptian culture"
+    ],
+    [
+      "Jean-Fran\u00e7ois Champollion",
+      "did deciphering in",
+      "1822"
+    ],
+    [
+      "Rosetta Stone",
+      "serves as bridge between",
+      "ancient civilizations"
+    ],
+    [
+      "translation of hieroglyphic texts",
+      "revealed insights into",
+      "daily life"
+    ],
+    [
+      "decree",
+      "written in",
+      "Demotic script"
+    ],
+    [
+      "decree",
+      "written in",
+      "ancient Egyptian hieroglyphs"
+    ]
+  ],
+  "edges": [
+    "contains",
+    "deciphered",
+    "compared",
+    "serves as bridge between",
+    "symbolizes",
+    "belonged to",
+    "led to deciphering of",
+    "dated",
+    "revealed insights into",
+    "led to understanding of",
+    "fell out of use after fall of",
+    "is significant in",
+    "inspired study of",
+    "issued by",
+    "discovered",
+    "is an artifact in",
+    "written in",
+    "were a mystery until",
+    "did deciphering in"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

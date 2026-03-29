@@ -17,3 +17,15 @@ PYTHONPATH=src .venv/bin/python experiments/MINE/_1_evaluation.py \
   --api-key-env LLM_API_KEY \
   --evaluation-model local \
   --deduplication-method semhash
+
+
+COMANDO D'ESECUZIONE con timeout base:
+cd /home/flalerio/flavio/Kggen_llm_reduction/kg-gen_llm_reduction/experiments/MINE
+source ../../.venv/bin/activate
+python _1_evaluation.py \
+  --model ollama_chat/qwen3:14b-q4_K_M \
+  --api-base-url http://127.0.0.1:11434 \
+  --temperature 0.0 \
+  --evaluation-model local \
+  --deduplication-method semhash \
+  --max-workers 1

@@ -1,0 +1,280 @@
+{
+  "entities": [
+    "legal research",
+    "customer service",
+    "automation",
+    "income inequality",
+    "AI-powered machines",
+    "critical thinking",
+    "digital literacy",
+    "software",
+    "AI research",
+    "lawyers",
+    "chatbots",
+    "unemployment",
+    "logistics",
+    "AI-powered tools",
+    "problem-solving",
+    "low-skilled workers",
+    "education",
+    "AI technologies",
+    "hazardous tasks",
+    "data science",
+    "efficiency",
+    "customer service representatives",
+    "doctors",
+    "policymakers",
+    "machine learning",
+    "virtual assistants",
+    "workplace safety",
+    "social unrest",
+    "sustainable employment",
+    "businesses",
+    "job displacement",
+    "engineers",
+    "diagnosing diseases",
+    "designing complex systems",
+    "robots",
+    "truck drivers",
+    "job insecurity",
+    "innovation",
+    "productivity",
+    "employment",
+    "physically demanding tasks",
+    "educators",
+    "Artificial intelligence (AI)",
+    "economic growth",
+    "training programs",
+    "autonomous vehicles",
+    "manufacturing"
+  ],
+  "relations": [
+    [
+      "AI",
+      "lead to",
+      "creation of sustainable employment"
+    ],
+    [
+      "AI",
+      "has potential to create",
+      "new jobs in data science"
+    ],
+    [
+      "job displacement",
+      "lead to",
+      "job insecurity"
+    ],
+    [
+      "AI",
+      "can enhance",
+      "efficiency"
+    ],
+    [
+      "AI-powered tools",
+      "can help",
+      "lawyers"
+    ],
+    [
+      "AI",
+      "lead to",
+      "innovation"
+    ],
+    [
+      "low-skilled workers",
+      "are at risk of being displaced by",
+      "AI technologies"
+    ],
+    [
+      "AI",
+      "lead to",
+      "improvement of job satisfaction"
+    ],
+    [
+      "AI",
+      "lead to",
+      "economic growth"
+    ],
+    [
+      "AI",
+      "lead to",
+      "sustainable employment"
+    ],
+    [
+      "AI",
+      "lead to",
+      "creation of new job opportunities"
+    ],
+    [
+      "AI",
+      "can enhance",
+      "productivity"
+    ],
+    [
+      "virtual assistants",
+      "are replacing",
+      "customer service representatives"
+    ],
+    [
+      "automation",
+      "has led to",
+      "automation of repetitive and routine jobs"
+    ],
+    [
+      "Artificial intelligence (AI)",
+      "has revolutionized",
+      "the way we live and work"
+    ],
+    [
+      "AI-powered machines",
+      "are increasingly capable of performing",
+      "tasks that were once exclusive to human workers"
+    ],
+    [
+      "Artificial intelligence (AI)",
+      "has impact on",
+      "employment"
+    ],
+    [
+      "job displacement",
+      "lead to",
+      "social unrest"
+    ],
+    [
+      "AI",
+      "lead to",
+      "enhancement of human capabilities"
+    ],
+    [
+      "AI technologies",
+      "lead to",
+      "job displacement"
+    ],
+    [
+      "AI",
+      "can take on",
+      "physically demanding tasks"
+    ],
+    [
+      "AI",
+      "can lead to creation of",
+      "new job roles"
+    ],
+    [
+      "AI technologies",
+      "are capable of performing",
+      "tasks that were once exclusive to human workers"
+    ],
+    [
+      "AI",
+      "has potential to create",
+      "new jobs in machine learning"
+    ],
+    [
+      "AI",
+      "lead to",
+      "augmentation of human capabilities"
+    ],
+    [
+      "AI",
+      "can take on",
+      "hazardous tasks"
+    ],
+    [
+      "AI",
+      "lead to",
+      "reduction of risk of injury for human workers"
+    ],
+    [
+      "autonomous vehicles",
+      "threaten to replace",
+      "truck drivers"
+    ],
+    [
+      "AI technologies",
+      "lead to",
+      "unemployment"
+    ],
+    [
+      "AI",
+      "lead to",
+      "enhancement of productivity"
+    ],
+    [
+      "AI",
+      "lead to",
+      "improvement of performance"
+    ],
+    [
+      "automation",
+      "has led to",
+      "job displacement"
+    ],
+    [
+      "AI technologies",
+      "are increasingly capable of performing",
+      "tasks that were once exclusive to human workers"
+    ],
+    [
+      "job displacement",
+      "lead to",
+      "income inequality"
+    ],
+    [
+      "chatbots",
+      "are replacing",
+      "customer service representatives"
+    ],
+    [
+      "AI",
+      "has potential to create",
+      "new jobs in AI research"
+    ],
+    [
+      "AI-powered tools",
+      "can assist",
+      "doctors"
+    ],
+    [
+      "AI-powered tools",
+      "are increasingly capable of performing",
+      "tasks that were once exclusive to human workers"
+    ],
+    [
+      "AI",
+      "lead to",
+      "improvement of workplace safety"
+    ],
+    [
+      "AI",
+      "can improve",
+      "workplace safety"
+    ],
+    [
+      "AI-powered tools",
+      "can support",
+      "engineers"
+    ]
+  ],
+  "edges": [
+    "lead to",
+    "threaten to replace",
+    "has potential to create",
+    "has led to",
+    "are capable of performing",
+    "are increasingly capable of performing",
+    "has impact on",
+    "has revolutionized",
+    "can improve",
+    "can assist",
+    "are replacing",
+    "can support",
+    "can help",
+    "are at risk of being displaced by",
+    "can enhance",
+    "can lead to creation of",
+    "can take on"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

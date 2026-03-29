@@ -1,0 +1,196 @@
+{
+  "entities": [
+    "Time-Turner",
+    "determinism",
+    "fiction",
+    "time travel",
+    "film",
+    "parallel universes",
+    "H.G. Wells",
+    "Fringe",
+    "Looper",
+    "TARDIS",
+    "alternate timelines",
+    "causality",
+    "mystical forces",
+    "Groundhog Day",
+    "changing the past",
+    "spells",
+    "DeLorean",
+    "Harry Potter",
+    "J.K. Rowling",
+    "The Time Machine",
+    "literature",
+    "The Butterfly Effect",
+    "supernatural means",
+    "ethical implications",
+    "The Flash",
+    "Back to the Future",
+    "artifacts",
+    "television",
+    "Doctor Who"
+  ],
+  "relations": [
+    [
+      "Looper",
+      "features",
+      "changing the past"
+    ],
+    [
+      "time travel",
+      "is portrayed through",
+      "alternate timelines"
+    ],
+    [
+      "Groundhog Day",
+      "features",
+      "time loop"
+    ],
+    [
+      "The Time Machine",
+      "is featured in",
+      "The Time Machine"
+    ],
+    [
+      "time travel",
+      "is a popular concept in",
+      "fiction"
+    ],
+    [
+      "time travel",
+      "is portrayed through",
+      "parallel universes"
+    ],
+    [
+      "The Time Machine",
+      "has limitation",
+      "inability to change certain events in the past"
+    ],
+    [
+      "J.K. Rowling",
+      "authored",
+      "Harry Potter"
+    ],
+    [
+      "time travel",
+      "is often achieved through",
+      "The Time Machine"
+    ],
+    [
+      "Time-Turner",
+      "is used in",
+      "Harry Potter"
+    ],
+    [
+      "time travel",
+      "is portrayed in",
+      "film"
+    ],
+    [
+      "time travel",
+      "can be achieved through",
+      "supernatural means"
+    ],
+    [
+      "The Time Machine",
+      "is used in",
+      "Back to the Future"
+    ],
+    [
+      "The Flash",
+      "explores",
+      "alternate timelines"
+    ],
+    [
+      "time travel",
+      "is portrayed in",
+      "literature"
+    ],
+    [
+      "time travel",
+      "raises questions about",
+      "causality"
+    ],
+    [
+      "H.G. Wells",
+      "authored",
+      "The Time Machine"
+    ],
+    [
+      "Fringe",
+      "explores",
+      "parallel universes"
+    ],
+    [
+      "The Time Machine",
+      "requires",
+      "power source"
+    ],
+    [
+      "changing the past",
+      "has",
+      "ethical implications"
+    ],
+    [
+      "The Time Machine",
+      "is used in",
+      "Doctor Who"
+    ],
+    [
+      "supernatural means",
+      "include",
+      "artifacts"
+    ],
+    [
+      "The Butterfly Effect",
+      "features",
+      "changing the past"
+    ],
+    [
+      "supernatural means",
+      "include",
+      "spells"
+    ],
+    [
+      "supernatural means",
+      "include",
+      "mystical forces"
+    ],
+    [
+      "time travel",
+      "raises questions about",
+      "determinism"
+    ],
+    [
+      "changing the past",
+      "is a theme in",
+      "time travel fiction"
+    ],
+    [
+      "time travel",
+      "is portrayed in",
+      "television"
+    ]
+  ],
+  "edges": [
+    "is portrayed through",
+    "has limitation",
+    "can be achieved through",
+    "requires",
+    "features",
+    "is a theme in",
+    "is a popular concept in",
+    "is often achieved through",
+    "has",
+    "is used in",
+    "include",
+    "raises questions about",
+    "authored",
+    "explores",
+    "is featured in",
+    "is portrayed in"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

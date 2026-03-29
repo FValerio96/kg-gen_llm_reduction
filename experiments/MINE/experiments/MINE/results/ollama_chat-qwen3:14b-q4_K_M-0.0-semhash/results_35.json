@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Tattoos are a form of self-expression and body art for centuries.",
+    "retrieved_context": "tattoos serve as symbols of personal identity. tattoos believed to have magical properties. memorial tattoos honor loved ones who have passed away. tattoos symbolize spiritual connection. tattoos symbolize loyalty. pe'a symbolize adulthood. tattoos signify social status. tattoos used in religious ceremonies. tattoos commemorate life changes. tattoos symbolize strength. tattoos commemorate important achievements. tattoos symbolize courage. tattoos foster a sense of belonging and connection within communities. tattoos signify rank. tattoos serve as symbols of identity. tattoos symbolize ancestors. pe'a symbolize commitment. tattoos associated with yakuza. tattoos connect individuals to cultural heritage. tattoos signify achievements. tattoos connect individuals to community traditions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Tattoos have a rich cultural history that varies across different societies and time periods.",
+    "retrieved_context": "tattoos serve as symbols of personal identity. tattoos believed to have magical properties. memorial tattoos honor loved ones who have passed away. tattoos symbolize spiritual connection. tattoos symbolize loyalty. tattoos signify social status. tattoos used in religious ceremonies. tattoos commemorate life changes. tattoos symbolize strength. tattoos commemorate important achievements. tattoos symbolize courage. tattoos foster a sense of belonging and connection within communities. tattoos signify rank. tattoos serve as symbols of identity. tattoos symbolize ancestors. tattoos associated with yakuza. tattoos connect individuals to cultural heritage. tattoos signify achievements. tattoos connect individuals to community traditions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Tattoos' significance remains deeply rooted in cultural traditions and personal meanings.",
+    "retrieved_context": "tattoos serve as symbols of personal identity. tattoos believed to have magical properties. memorial tattoos honor loved ones who have passed away. tattoos symbolize spiritual connection. tattoos symbolize loyalty. tattoos signify social status. tattoos used in religious ceremonies. tattoos commemorate life changes. tattoos symbolize strength. tattoos commemorate important achievements. tattoos symbolize courage. tattoos foster a sense of belonging and connection within communities. tattoos signify rank. tattoos serve as symbols of identity. tattoos symbolize ancestors. tattoos associated with yakuza. tattoos connect individuals to cultural heritage. tattoos signify achievements. tattoos connect individuals to community traditions.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Tattoos have been used as symbols of identity, belonging, and ritual in various cultures around the world.",
+    "retrieved_context": "tattoos serve as symbols of personal identity. tattoos believed to have magical properties. memorial tattoos honor loved ones who have passed away. tattoos symbolize spiritual connection. tattoos symbolize loyalty. tattoos signify social status. tattoos used in religious ceremonies. tattoos commemorate life changes. tattoos symbolize strength. tattoos commemorate important achievements. tattoos symbolize courage. tattoos foster a sense of belonging and connection within communities. tattoos signify rank. tattoos serve as symbols of identity. tattoos symbolize ancestors. tattoos associated with yakuza. tattoos connect individuals to cultural heritage. tattoos signify achievements. tattoos connect individuals to community traditions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "In many cultures, tattoos are a way for individuals to express their unique identities, beliefs, and experiences.",
+    "retrieved_context": "tattoos serve as symbols of personal identity. tattoos believed to have magical properties. memorial tattoos honor loved ones who have passed away. tattoos symbolize spiritual connection. tattoos symbolize loyalty. tattoos signify social status. tattoos used in religious ceremonies. tattoos commemorate life changes. tattoos symbolize strength. tattoos commemorate important achievements. tattoos symbolize courage. tattoos foster a sense of belonging and connection within communities. tattoos signify rank. tattoos serve as symbols of identity. tattoos symbolize ancestors. tattoos associated with yakuza. tattoos connect individuals to cultural heritage. tattoos signify achievements. tattoos connect individuals to community traditions.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Ancient Polynesian cultures used tattoos to signify social status, rank, and achievements.",
+    "retrieved_context": "tattoos serve as symbols of personal identity. tattoos believed to have magical properties. memorial tattoos honor loved ones who have passed away. tattoos symbolize spiritual connection. tattoos symbolize loyalty. tattoos signify social status. tattoos used in religious ceremonies. tattoos commemorate life changes. tattoos symbolize strength. tattoos commemorate important achievements. tattoos symbolize courage. tattoos foster a sense of belonging and connection within communities. tattoos signify rank. tattoos serve as symbols of identity. tattoos symbolize ancestors. tattoos associated with yakuza. tattoos connect individuals to cultural heritage. tattoos signify achievements. tattoos connect individuals to community traditions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Maori culture used tattoos known as 'moko' to denote lineage, tribal affiliations, and life story.",
+    "retrieved_context": "tattoos serve as symbols of personal identity. tattoos believed to have magical properties. memorial tattoos honor loved ones who have passed away. tattoos symbolize spiritual connection. tattoos symbolize loyalty. tattoos signify social status. tattoos used in religious ceremonies. moko denote life story. tattoos commemorate life changes. tattoos symbolize strength. tattoos commemorate important achievements. tattoos symbolize courage. tattoos foster a sense of belonging and connection within communities. moko denote lineage. tattoos serve as symbols of identity. tattoos signify rank. tattoos symbolize ancestors. tattoos associated with yakuza. tattoos connect individuals to cultural heritage. moko denote tribal affiliations. tattoos signify achievements. tattoos connect individuals to community traditions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Tattoos in contemporary Western societies represent personal identity and self-expression.",
+    "retrieved_context": "tattoos serve as symbols of personal identity. tattoos believed to have magical properties. memorial tattoos honor loved ones who have passed away. tattoos symbolize spiritual connection. tattoos symbolize loyalty. tattoos signify social status. tattoos used in religious ceremonies. tattoos commemorate life changes. moko denote life story. tattoos symbolize strength. tattoos commemorate important achievements. tattoos symbolize courage. tattoos foster a sense of belonging and connection within communities. moko denote lineage. tattoos signify rank. tattoos serve as symbols of identity. tattoos symbolize ancestors. tattoos associated with yakuza. tattoos connect individuals to cultural heritage. moko denote tribal affiliations. tattoos signify achievements. tattoos connect individuals to community traditions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Tattoos in indigenous cultures connect individuals to their cultural heritage and community traditions.",
+    "retrieved_context": "tattoos serve as symbols of personal identity. tattoos believed to have magical properties. memorial tattoos honor loved ones who have passed away. tattoos symbolize spiritual connection. tattoos symbolize loyalty. tattoos signify social status. tattoos used in religious ceremonies. tattoos commemorate life changes. moko denote life story. tattoos symbolize strength. tattoos commemorate important achievements. tattoos symbolize courage. tattoos foster a sense of belonging and connection within communities. moko denote lineage. tattoos signify rank. tattoos serve as symbols of identity. tattoos symbolize ancestors. tattoos associated with yakuza. tattoos connect individuals to cultural heritage. moko denote tribal affiliations. tattoos signify achievements. tattoos connect individuals to community traditions.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Among the Ainu people of Japan, tattoos symbolize a person's spiritual connection to nature and ancestors.",
+    "retrieved_context": "tattoos serve as symbols of personal identity. tattoos believed to have magical properties. memorial tattoos honor loved ones who have passed away. tattoos symbolize spiritual connection. tattoos symbolize loyalty. tattoos signify social status. tattoos used in religious ceremonies. tattoos commemorate life changes. tattoos symbolize strength. tattoos commemorate important achievements. tattoos symbolize courage. tattoos foster a sense of belonging and connection within communities. tattoos signify rank. tattoos serve as symbols of identity. tattoos symbolize ancestors. tattoos associated with yakuza. tattoos connect individuals to cultural heritage. tattoos signify achievements. tattoos connect individuals to community traditions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "In Samoan culture, tattoos known as 'pe'a' symbolize a rite of passage for young men.",
+    "retrieved_context": "tattoos serve as symbols of personal identity. tattoos believed to have magical properties. memorial tattoos honor loved ones who have passed away. tattoos symbolize spiritual connection. tattoos symbolize loyalty. pe'a symbolize adulthood. tattoos signify social status. tattoos used in religious ceremonies. tattoos commemorate life changes. tattoos symbolize strength. tattoos commemorate important achievements. tattoos symbolize courage. tattoos foster a sense of belonging and connection within communities. tattoos signify rank. tattoos serve as symbols of identity. tattoos symbolize ancestors. pe'a symbolize commitment. tattoos associated with yakuza. tattoos connect individuals to cultural heritage. tattoos signify achievements. tattoos connect individuals to community traditions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Tattoos have been used as a form of ritual and ceremony in many cultures.",
+    "retrieved_context": "tattoos serve as symbols of personal identity. tattoos believed to have magical properties. memorial tattoos honor loved ones who have passed away. tattoos symbolize spiritual connection. tattoos symbolize loyalty. tattoos signify social status. tattoos used in religious ceremonies. tattoos commemorate life changes. tattoos symbolize strength. tattoos commemorate important achievements. tattoos symbolize courage. tattoos foster a sense of belonging and connection within communities. tattoos signify rank. tattoos serve as symbols of identity. tattoos symbolize ancestors. tattoos associated with yakuza. tattoos connect individuals to cultural heritage. tattoos signify achievements. tattoos connect individuals to community traditions.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "In ancient Egypt, tattoos were believed to have magical properties and used in religious ceremonies.",
+    "retrieved_context": "tattoos serve as symbols of personal identity. tattoos believed to have magical properties. memorial tattoos honor loved ones who have passed away. tattoos symbolize spiritual connection. tattoos symbolize loyalty. tattoos signify social status. tattoos used in religious ceremonies. tattoos commemorate life changes. tattoos symbolize strength. tattoos commemorate important achievements. tattoos symbolize courage. tattoos foster a sense of belonging and connection within communities. tattoos signify rank. tattoos serve as symbols of identity. tattoos symbolize ancestors. tattoos associated with yakuza. tattoos connect individuals to cultural heritage. tattoos signify achievements. tattoos connect individuals to community traditions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "In traditional Japanese culture, tattoos were associated with the yakuza and symbolized loyalty, courage, and strength.",
+    "retrieved_context": "tattoos serve as symbols of personal identity. tattoos believed to have magical properties. memorial tattoos honor loved ones who have passed away. tattoos symbolize spiritual connection. tattoos symbolize loyalty. tattoos signify social status. tattoos used in religious ceremonies. tattoos commemorate life changes. tattoos symbolize strength. tattoos commemorate important achievements. tattoos symbolize courage. tattoos foster a sense of belonging and connection within communities. tattoos signify rank. tattoos serve as symbols of identity. tattoos symbolize ancestors. tattoos associated with yakuza. tattoos connect individuals to cultural heritage. tattoos signify achievements. tattoos connect individuals to community traditions.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Tattoos in contemporary society mark significant life events and milestones.",
+    "retrieved_context": "tattoos serve as symbols of personal identity. memorial tattoos honor loved ones who have passed away. tattoos believed to have magical properties. tattoos symbolize spiritual connection. tattoos symbolize loyalty. pe'a symbolize adulthood. tattoos signify social status. tattoos used in religious ceremonies. tattoos commemorate life changes. tattoos symbolize strength. tattoos commemorate important achievements. tattoos symbolize courage. tattoos foster a sense of belonging and connection within communities. tattoos signify rank. tattoos serve as symbols of identity. tattoos symbolize ancestors. pe'a symbolize commitment. tattoos associated with yakuza. tattoos connect individuals to cultural heritage. tattoos signify achievements. tattoos connect individuals to community traditions.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "26.67%"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Spiders build intricate webs.",
+    "retrieved_context": "silk composed of protein molecules. spiders test silk. spiders anchor anchor line. spiders build webs. spiders place trap line. spiders lay down spiral lines. spiders have spinnerets. spiders construct radial lines. silk used for mating rituals.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Webs serve as homes and hunting grounds for spiders.",
+    "retrieved_context": "silk composed of protein molecules. spiders test silk. spiders anchor anchor line. spiders build webs. spiders place trap line. spiders lay down spiral lines. spiders have spinnerets. spiders construct radial lines. silk used for mating rituals.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Spiders catch prey efficiently using their webs.",
+    "retrieved_context": "silk composed of protein molecules. spiders test silk. spiders anchor anchor line. spiders build webs. spiders place trap line. spiders lay down spiral lines. spiders have spinnerets. spiders construct radial lines. silk used for mating rituals.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Spiders select suitable locations for web-building.",
+    "retrieved_context": "silk composed of protein molecules. spiders test silk. spiders anchor anchor line. spiders build webs. spiders place trap line. spiders lay down spiral lines. spiders have spinnerets. spiders construct radial lines. silk used for mating rituals.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Spiders produce silk from spinnerets.",
+    "retrieved_context": "silk composed of protein molecules. spiders test silk. spiders anchor anchor line. spiders build webs. spiders place trap line. spiders lay down spiral lines. spiders have spinnerets. spiders construct radial lines. silk used for mating rituals.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Spider silk is strong and elastic.",
+    "retrieved_context": "silk composed of protein molecules. spiders test silk. spiders anchor anchor line. spiders build webs. spiders place trap line. spiders lay down spiral lines. spiders have spinnerets. spiders construct radial lines. silk used for mating rituals.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Spider silk is composed of protein molecules.",
+    "retrieved_context": "silk composed of protein molecules. spiders test silk. spiders anchor anchor line. spiders build webs. spiders place trap line. spiders lay down spiral lines. spiders have spinnerets. spiders construct radial lines. silk used for mating rituals.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Spiders can produce different types of silk.",
+    "retrieved_context": "silk composed of protein molecules. spiders test silk. spiders anchor anchor line. spiders build webs. spiders place trap line. spiders lay down spiral lines. spiders have spinnerets. spiders construct radial lines. silk used for mating rituals.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Spiders anchor silk strands to surfaces to build webs.",
+    "retrieved_context": "silk composed of protein molecules. spiders test silk. spiders anchor anchor line. spiders build webs. spiders place trap line. spiders lay down spiral lines. spiders have spinnerets. spiders construct radial lines. silk used for mating rituals.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Spiders construct radial lines as the framework of the web.",
+    "retrieved_context": "silk composed of protein molecules. spiders test silk. spiders anchor anchor line. spiders build webs. spiders place trap line. spiders lay down spiral lines. spiders have spinnerets. spiders construct radial lines. silk used for mating rituals.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Spiders lay down sticky spiral lines on the web.",
+    "retrieved_context": "silk composed of protein molecules. spiders test silk. spiders anchor anchor line. spiders build webs. spiders place trap line. spiders lay down spiral lines. spiders have spinnerets. spiders construct radial lines. silk used for mating rituals.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Spiders periodically test the tension of silk strands.",
+    "retrieved_context": "silk composed of protein molecules. spiders test silk. spiders anchor anchor line. spiders build webs. spiders place trap line. spiders lay down spiral lines. spiders have spinnerets. spiders construct radial lines. silk used for mating rituals.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Spiders have an innate sense of how to build webs.",
+    "retrieved_context": "silk composed of protein molecules. spiders test silk. spiders anchor anchor line. spiders build webs. spiders place trap line. spiders lay down spiral lines. spiders have spinnerets. spiders construct radial lines. silk used for mating rituals.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Spiders place a trap line in the web to signal prey.",
+    "retrieved_context": "silk composed of protein molecules. spiders test silk. spiders anchor anchor line. spiders build webs. spiders place trap line. spiders lay down spiral lines. spiders have spinnerets. spiders construct radial lines. silk used for mating rituals.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Spiders immobilize prey with a bite and wrap it in silk.",
+    "retrieved_context": "silk composed of protein molecules. spiders test silk. spiders anchor anchor line. spiders build webs. spiders place trap line. spiders lay down spiral lines. spiders have spinnerets. spiders construct radial lines. silk used for mating rituals.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "20.00%"
+  }
+]

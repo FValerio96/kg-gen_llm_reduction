@@ -1,0 +1,205 @@
+{
+  "entities": [
+    "memory consolidation",
+    "immune function",
+    "adenosine",
+    "serotonin",
+    "sleep",
+    "emotional processing",
+    "insomnia",
+    "circadian rhythm",
+    "N1",
+    "cardiovascular disease",
+    "lifestyle choices",
+    "metabolism",
+    "blue light",
+    "slow-wave sleep",
+    "diabetes",
+    "REM sleep",
+    "suprachiasmatic nucleus",
+    "light exposure",
+    "mental health disorders",
+    "temperature",
+    "noise",
+    "N3",
+    "obesity",
+    "sleep cycle",
+    "sleep-wake cycle",
+    "N2",
+    "non-REM sleep",
+    "narcolepsy",
+    "dopamine",
+    "cognitive function",
+    "sleep apnea",
+    "melatonin"
+  ],
+  "relations": [
+    [
+      "lifestyle choices",
+      "affects",
+      "sleep quality"
+    ],
+    [
+      "noise",
+      "affects",
+      "sleep quality"
+    ],
+    [
+      "light exposure",
+      "interferes with",
+      "melatonin production"
+    ],
+    [
+      "dopamine",
+      "plays a role in the regulation of",
+      "sleep"
+    ],
+    [
+      "sleep",
+      "is divided into",
+      "non-REM sleep"
+    ],
+    [
+      "REM sleep",
+      "plays a crucial role in",
+      "memory consolidation"
+    ],
+    [
+      "sleep cycle",
+      "progresses through",
+      "REM sleep"
+    ],
+    [
+      "non-REM sleep",
+      "is divided into",
+      "N3"
+    ],
+    [
+      "REM sleep",
+      "is characterized by",
+      "muscle paralysis"
+    ],
+    [
+      "REM sleep",
+      "is characterized by",
+      "rapid eye movements"
+    ],
+    [
+      "adenosine",
+      "promotes",
+      "sleep"
+    ],
+    [
+      "sleep",
+      "is divided into",
+      "REM sleep"
+    ],
+    [
+      "suprachiasmatic nucleus",
+      "regulates the release of",
+      "melatonin"
+    ],
+    [
+      "chronic sleep deprivation",
+      "is linked to",
+      "cardiovascular disease"
+    ],
+    [
+      "sleep",
+      "plays a crucial role in",
+      "cognitive function"
+    ],
+    [
+      "chronic sleep deprivation",
+      "is linked to",
+      "mental health disorders"
+    ],
+    [
+      "chronic sleep deprivation",
+      "is linked to",
+      "obesity"
+    ],
+    [
+      "serotonin",
+      "plays a role in the regulation of",
+      "sleep"
+    ],
+    [
+      "REM sleep",
+      "plays a crucial role in",
+      "emotional processing"
+    ],
+    [
+      "REM sleep",
+      "is characterized by",
+      "increased brain activity"
+    ],
+    [
+      "circadian rhythm",
+      "is controlled by",
+      "suprachiasmatic nucleus"
+    ],
+    [
+      "chronic sleep deprivation",
+      "is linked to",
+      "diabetes"
+    ],
+    [
+      "non-REM sleep",
+      "is divided into",
+      "N2"
+    ],
+    [
+      "sleep",
+      "plays a crucial role in",
+      "immune function"
+    ],
+    [
+      "non-REM sleep",
+      "is divided into",
+      "N1"
+    ],
+    [
+      "temperature",
+      "affects",
+      "sleep quality"
+    ],
+    [
+      "N3",
+      "is also known as",
+      "slow-wave sleep"
+    ],
+    [
+      "blue light",
+      "interferes with",
+      "melatonin production"
+    ],
+    [
+      "sleep",
+      "plays a crucial role in",
+      "metabolism"
+    ],
+    [
+      "sleep cycle",
+      "progresses through",
+      "non-REM sleep"
+    ]
+  ],
+  "edges": [
+    "interferes with",
+    "is controlled by",
+    "is divided into",
+    "plays a crucial role in",
+    "promotes",
+    "plays a role in the regulation of",
+    "regulates the release of",
+    "is also known as",
+    "affects",
+    "is characterized by",
+    "progresses through",
+    "is linked to"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

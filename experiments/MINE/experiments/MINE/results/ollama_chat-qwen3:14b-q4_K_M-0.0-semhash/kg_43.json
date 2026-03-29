@@ -1,0 +1,466 @@
+{
+  "entities": [
+    "social media",
+    "designers",
+    "simple designs",
+    "opulence",
+    "Cindy Crawford",
+    "recycling",
+    "sumptuary laws",
+    "mass production",
+    "wool",
+    "economics",
+    "Audrey Hepburn",
+    "magazines",
+    "printing press",
+    "religion",
+    "diversity",
+    "politics",
+    "bloggers",
+    "exaggerated silhouettes",
+    "velvet",
+    "youth culture",
+    "cat-eye sunglasses",
+    "ereras",
+    "1990s",
+    "fitted bodices",
+    "experimentation",
+    "jewelry",
+    "bell-bottoms",
+    "psychedelic prints",
+    "common people",
+    "TikTok",
+    "high-end fashion labels",
+    "intricate embroidery",
+    "Egypt",
+    "society",
+    "values",
+    "technology",
+    "bold colors",
+    "Great Depression",
+    "luxury",
+    "elite",
+    "culture",
+    "Middle Ages",
+    "20th century",
+    "fashion plates",
+    "Naomi Campbell",
+    "status",
+    "boyish cuts",
+    "supermodels",
+    "Roaring Twenties",
+    "shorter hemlines",
+    "Industrial Revolution",
+    "Greece",
+    "post-World War II era",
+    "body positivity",
+    "Marilyn Monroe",
+    "Catholic Church",
+    "environmental impact",
+    "royalty",
+    "rebellion",
+    "linen",
+    "flashy accessories",
+    "art",
+    "Rome",
+    "Instagram",
+    "1980s",
+    "influencers",
+    "glamour",
+    "Fashion trends",
+    "identity",
+    "1970s",
+    "luxurious fabrics",
+    "relaxed clothing styles",
+    "1950s",
+    "1960s",
+    "ethical sourcing",
+    "excess",
+    "mini skirts",
+    "feminine styles",
+    "social hierarchy",
+    "full skirts",
+    "wealthy",
+    "loose-fitting silhouettes",
+    "designer brands",
+    "21st century",
+    "silk",
+    "beliefs",
+    "department stores",
+    "ready-to-wear clothing",
+    "nobles",
+    "peasants",
+    "tailors",
+    "inclusivity",
+    "attitudes",
+    "conservative fashion",
+    "Renaissance",
+    "sustainability",
+    "upcycling"
+  ],
+  "relations": [
+    [
+      "1950s",
+      "include",
+      "Marilyn Monroe"
+    ],
+    [
+      "printing press",
+      "allow",
+      "magazines"
+    ],
+    [
+      "influencers",
+      "shape",
+      "trends"
+    ],
+    [
+      "sustainable fashion practices",
+      "include",
+      "recycling"
+    ],
+    [
+      "Cindy Crawford",
+      "popularize",
+      "designer brands"
+    ],
+    [
+      "designers",
+      "create",
+      "elaborate garments"
+    ],
+    [
+      "sumptuary laws",
+      "regulate",
+      "peasants"
+    ],
+    [
+      "peasants",
+      "wear",
+      "rougher materials"
+    ],
+    [
+      "Industrial Revolution",
+      "bring about",
+      "mass production"
+    ],
+    [
+      "Roaring Twenties",
+      "characterized by",
+      "shorter hemlines"
+    ],
+    [
+      "post-World War II era",
+      "bring about",
+      "resurgence of luxury"
+    ],
+    [
+      "tailors",
+      "create",
+      "elaborate garments"
+    ],
+    [
+      "social media",
+      "revolutionize",
+      "discovery of fashion"
+    ],
+    [
+      "Greece",
+      "part of",
+      "ancient civilizations"
+    ],
+    [
+      "1990s",
+      "include",
+      "supermodels"
+    ],
+    [
+      "Roaring Twenties",
+      "characterized by",
+      "more practical clothing"
+    ],
+    [
+      "Fashion trends",
+      "influenced by",
+      "culture"
+    ],
+    [
+      "mass production",
+      "allow",
+      "ready-to-wear clothing"
+    ],
+    [
+      "wealthy elite",
+      "commission",
+      "elaborate garments"
+    ],
+    [
+      "wealthy",
+      "wear",
+      "jewelry"
+    ],
+    [
+      "Marilyn Monroe",
+      "popularize",
+      "full skirts"
+    ],
+    [
+      "Fashion trends",
+      "reflect",
+      "values"
+    ],
+    [
+      "Fashion trends",
+      "influenced by",
+      "economics"
+    ],
+    [
+      "nobles",
+      "wear",
+      "silk"
+    ],
+    [
+      "social media platforms",
+      "include",
+      "TikTok"
+    ],
+    [
+      "elite",
+      "wear",
+      "jewelry"
+    ],
+    [
+      "20th century",
+      "include",
+      "Roaring Twenties"
+    ],
+    [
+      "social media platforms",
+      "include",
+      "Instagram"
+    ],
+    [
+      "Fashion trends",
+      "reflect",
+      "beliefs"
+    ],
+    [
+      "Egypt",
+      "part of",
+      "ancient civilizations"
+    ],
+    [
+      "Fashion trends",
+      "influenced by",
+      "technology"
+    ],
+    [
+      "Catholic Church",
+      "dictate",
+      "appropriate attire"
+    ],
+    [
+      "nobles",
+      "wear",
+      "velvet"
+    ],
+    [
+      "Fashion trends",
+      "influenced by",
+      "politics"
+    ],
+    [
+      "Fashion trends",
+      "played a significant role in",
+      "society"
+    ],
+    [
+      "common people",
+      "wear",
+      "wool"
+    ],
+    [
+      "Renaissance",
+      "influenced by",
+      "art"
+    ],
+    [
+      "Audrey Hepburn",
+      "popularize",
+      "full skirts"
+    ],
+    [
+      "clothing",
+      "symbol of",
+      "status"
+    ],
+    [
+      "Marilyn Monroe",
+      "popularize",
+      "feminine styles"
+    ],
+    [
+      "sustainable fashion practices",
+      "include",
+      "ethical sourcing"
+    ],
+    [
+      "Fashion trends",
+      "reflect",
+      "attitudes"
+    ],
+    [
+      "social media",
+      "revolutionize",
+      "engagement with fashion"
+    ],
+    [
+      "clothing",
+      "symbol of",
+      "identity"
+    ],
+    [
+      "sumptuary laws",
+      "regulate",
+      "nobles"
+    ],
+    [
+      "royalty",
+      "wear",
+      "silk"
+    ],
+    [
+      "Roaring Twenties",
+      "characterized by",
+      "relaxed clothing styles"
+    ],
+    [
+      "Audrey Hepburn",
+      "popularize",
+      "feminine styles"
+    ],
+    [
+      "sustainable fashion practices",
+      "include",
+      "upcycling"
+    ],
+    [
+      "Naomi Campbell",
+      "popularize",
+      "designer brands"
+    ],
+    [
+      "wealthy",
+      "wear",
+      "luxurious fabrics"
+    ],
+    [
+      "Fashion trends",
+      "evolve continuously",
+      "ereras"
+    ],
+    [
+      "bloggers",
+      "shape",
+      "trends"
+    ],
+    [
+      "printing press",
+      "allow",
+      "dissemination of fashion plates"
+    ],
+    [
+      "post-World War II era",
+      "bring about",
+      "resurgence of glamour"
+    ],
+    [
+      "21st century",
+      "include",
+      "social media platforms"
+    ],
+    [
+      "elite",
+      "wear",
+      "luxurious fabrics"
+    ],
+    [
+      "Middle Ages",
+      "influenced by",
+      "social hierarchy"
+    ],
+    [
+      "sumptuary laws",
+      "regulate",
+      "royalty"
+    ],
+    [
+      "royalty",
+      "wear",
+      "velvet"
+    ],
+    [
+      "Middle Ages",
+      "influenced by",
+      "religion"
+    ],
+    [
+      "1980s",
+      "include",
+      "supermodels"
+    ],
+    [
+      "wealthy",
+      "wear",
+      "intricate embroidery"
+    ],
+    [
+      "Renaissance",
+      "influenced by",
+      "culture"
+    ],
+    [
+      "elite",
+      "wear",
+      "intricate embroidery"
+    ],
+    [
+      "1950s",
+      "include",
+      "Audrey Hepburn"
+    ],
+    [
+      "Rome",
+      "part of",
+      "ancient civilizations"
+    ],
+    [
+      "common people",
+      "wear",
+      "linen"
+    ]
+  ],
+  "edges": [
+    "played a significant role in",
+    "regulate",
+    "create",
+    "evolve continuously",
+    "revolutionize",
+    "commission",
+    "part of",
+    "dictate",
+    "characterized by",
+    "bring about",
+    "influenced by",
+    "include",
+    "wear",
+    "reflect",
+    "allow",
+    "popularize",
+    "shape",
+    "symbol of"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

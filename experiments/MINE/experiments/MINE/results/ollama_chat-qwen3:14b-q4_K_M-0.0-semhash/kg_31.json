@@ -1,0 +1,76 @@
+{
+  "entities": [
+    "Mediterranean Sea",
+    "Antarctica",
+    "Strait of Gibraltar",
+    "Plato",
+    "Atlantic Ocean",
+    "Pillars of Hercules",
+    "Timaeus",
+    "Critias",
+    "Atlanteans",
+    "Atlantis"
+  ],
+  "relations": [
+    [
+      "Atlantis",
+      "speculated to be located in",
+      "Atlantic Ocean"
+    ],
+    [
+      "Atlantis",
+      "located beyond",
+      "Pillars of Hercules"
+    ],
+    [
+      "Atlantis",
+      "mentioned in",
+      "Plato"
+    ],
+    [
+      "Atlantis",
+      "speculated to be located in",
+      "Antarctica"
+    ],
+    [
+      "Atlantis",
+      "mentioned in",
+      "Critias"
+    ],
+    [
+      "Atlantis",
+      "mentioned in",
+      "Timaeus"
+    ],
+    [
+      "Pillars of Hercules",
+      "identified as",
+      "Strait of Gibraltar"
+    ],
+    [
+      "Atlantis",
+      "speculated to be located in",
+      "Mediterranean Sea"
+    ],
+    [
+      "Plato",
+      "wrote",
+      "Timaeus"
+    ],
+    [
+      "Plato",
+      "wrote",
+      "Critias"
+    ]
+  ],
+  "edges": [
+    "mentioned in",
+    "speculated to be located in",
+    "identified as",
+    "located beyond",
+    "wrote"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

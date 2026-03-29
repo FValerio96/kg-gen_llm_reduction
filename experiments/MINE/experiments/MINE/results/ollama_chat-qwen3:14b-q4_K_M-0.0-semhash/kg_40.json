@@ -1,0 +1,326 @@
+{
+  "entities": [
+    "adaptability",
+    "flashlight",
+    "characteristics of zombies",
+    "visibility of surroundings",
+    "skills and abilities",
+    "essential supplies",
+    "trustworthy individuals",
+    "zombie apocalypse",
+    "meditation",
+    "contaminated food",
+    "first aid kit",
+    "coping mechanisms",
+    "planning",
+    "communication system",
+    "survival kit",
+    "joyful activities",
+    "adequate rest",
+    "ease of defense",
+    "roles and responsibilities",
+    "batteries",
+    "fortify",
+    "learning new skills",
+    "brain destruction",
+    "weapons",
+    "multi-tool",
+    "safe location",
+    "survival",
+    "behaviors of zombies",
+    "physical health",
+    "unnecessary confrontations",
+    "deep breathing exercises",
+    "access to food and water",
+    "escape plan",
+    "preparation",
+    "mental health",
+    "physical fitness",
+    "knowledge",
+    "adjusting plans",
+    "food",
+    "Surviving a Zombie Apocalypse",
+    "water",
+    "contaminated water",
+    "positive mindset",
+    "headshots",
+    "quick decisions",
+    "teamwork",
+    "medical supplies",
+    "proper nutrition",
+    "mental resilience",
+    "non-perishable food",
+    "clean water"
+  ],
+  "relations": [
+    [
+      "roles and responsibilities",
+      "are assigned based on",
+      "skills and abilities"
+    ],
+    [
+      "trustworthy individuals",
+      "is part of",
+      "group"
+    ],
+    [
+      "learning new skills",
+      "is part of",
+      "adaptability"
+    ],
+    [
+      "mental health",
+      "is part of",
+      "Surviving a Zombie Apocalypse"
+    ],
+    [
+      "adequate rest",
+      "is essential for",
+      "physical health"
+    ],
+    [
+      "unnecessary confrontations",
+      "should be avoided",
+      "for safety"
+    ],
+    [
+      "survival kit",
+      "include",
+      "flashlight"
+    ],
+    [
+      "survival kit",
+      "include",
+      "first aid kit"
+    ],
+    [
+      "coping mechanisms",
+      "include",
+      "joyful activities"
+    ],
+    [
+      "mental resilience",
+      "is important for",
+      "Surviving a Zombie Apocalypse"
+    ],
+    [
+      "essential supplies",
+      "include",
+      "food"
+    ],
+    [
+      "positive mindset",
+      "helps maintain",
+      "mental resilience"
+    ],
+    [
+      "knowledge",
+      "is power for",
+      "dealing with zombies"
+    ],
+    [
+      "planning",
+      "is part of",
+      "preparation"
+    ],
+    [
+      "contaminated water",
+      "should be avoided",
+      "for health"
+    ],
+    [
+      "adaptability",
+      "is key for",
+      "Surviving a Zombie Apocalypse"
+    ],
+    [
+      "coping mechanisms",
+      "include",
+      "deep breathing exercises"
+    ],
+    [
+      "headshots",
+      "are effective for",
+      "brain destruction"
+    ],
+    [
+      "non-perishable food",
+      "is part of",
+      "essential supplies"
+    ],
+    [
+      "safe location",
+      "requires",
+      "ease of defense"
+    ],
+    [
+      "teamwork",
+      "is essential for",
+      "Surviving a Zombie Apocalypse"
+    ],
+    [
+      "coping mechanisms",
+      "include",
+      "meditation"
+    ],
+    [
+      "survival",
+      "requires",
+      "physical health"
+    ],
+    [
+      "clean water",
+      "is part of",
+      "essential supplies"
+    ],
+    [
+      "proper nutrition",
+      "is essential for",
+      "physical health"
+    ],
+    [
+      "contaminated food",
+      "should be avoided",
+      "for health"
+    ],
+    [
+      "quick decisions",
+      "is part of",
+      "adaptability"
+    ],
+    [
+      "knowledge",
+      "is part of",
+      "Surviving a Zombie Apocalypse"
+    ],
+    [
+      "survival",
+      "requires",
+      "teamwork"
+    ],
+    [
+      "survival kit",
+      "include",
+      "batteries"
+    ],
+    [
+      "survival kit",
+      "include",
+      "multi-tool"
+    ],
+    [
+      "physical fitness",
+      "is crucial for",
+      "Surviving a Zombie Apocalypse"
+    ],
+    [
+      "survival",
+      "requires",
+      "planning"
+    ],
+    [
+      "characteristics of zombies",
+      "are understood through",
+      "knowledge"
+    ],
+    [
+      "escape plan",
+      "is part of",
+      "plan in place"
+    ],
+    [
+      "essential supplies",
+      "include",
+      "medical supplies"
+    ],
+    [
+      "behaviors of zombies",
+      "are understood through",
+      "knowledge"
+    ],
+    [
+      "adjusting plans",
+      "is part of",
+      "adaptability"
+    ],
+    [
+      "Surviving a Zombie Apocalypse",
+      "is about",
+      "zombie apocalypse"
+    ],
+    [
+      "safe location",
+      "requires",
+      "access to food and water"
+    ],
+    [
+      "essential supplies",
+      "include",
+      "water"
+    ],
+    [
+      "physical health",
+      "is part of",
+      "Surviving a Zombie Apocalypse"
+    ],
+    [
+      "communication system",
+      "is part of",
+      "plan in place"
+    ],
+    [
+      "survival",
+      "requires",
+      "preparation"
+    ],
+    [
+      "survival",
+      "requires",
+      "knowledge"
+    ],
+    [
+      "preparation",
+      "is key for",
+      "Surviving a Zombie Apocalypse"
+    ],
+    [
+      "teamwork",
+      "is part of",
+      "Surviving a Zombie Apocalypse"
+    ],
+    [
+      "survival",
+      "requires",
+      "mental health"
+    ],
+    [
+      "safe location",
+      "requires",
+      "visibility of surroundings"
+    ],
+    [
+      "essential supplies",
+      "include",
+      "weapons"
+    ]
+  ],
+  "edges": [
+    "helps maintain",
+    "should be avoided",
+    "is power for",
+    "requires",
+    "is about",
+    "are effective for",
+    "is crucial for",
+    "is part of",
+    "are understood through",
+    "is key for",
+    "is important for",
+    "include",
+    "are assigned based on",
+    "is essential for"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

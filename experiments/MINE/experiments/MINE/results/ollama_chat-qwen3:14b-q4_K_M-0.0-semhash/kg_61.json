@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "internet",
+    "Tim Berners-Lee",
+    "telephone",
+    "Thomas Newcomen",
+    "James Watt",
+    "Johannes Gutenberg",
+    "printing press",
+    "Mesopotamia",
+    "Thomas Edison",
+    "Alexander Graham Bell",
+    "light bulb",
+    "steam engine",
+    "wheel",
+    "computer",
+    "ENIAC"
+  ],
+  "relations": [
+    [
+      "ENIAC",
+      "is the first electronic digital computer",
+      "computer"
+    ],
+    [
+      "wheel",
+      "invented in",
+      "Mesopotamia"
+    ],
+    [
+      "light bulb",
+      "invented in",
+      "Thomas Edison"
+    ],
+    [
+      "internet",
+      "developed by",
+      "Tim Berners-Lee"
+    ],
+    [
+      "steam engine",
+      "developed by",
+      "James Watt"
+    ],
+    [
+      "printing press",
+      "invented in",
+      "Johannes Gutenberg"
+    ],
+    [
+      "telephone",
+      "invented in",
+      "Alexander Graham Bell"
+    ],
+    [
+      "steam engine",
+      "developed by",
+      "Thomas Newcomen"
+    ]
+  ],
+  "edges": [
+    "developed by",
+    "invented in",
+    "is the first electronic digital computer"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

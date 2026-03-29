@@ -1,0 +1,109 @@
+{
+  "entities": [
+    "Tortuga",
+    "France",
+    "Britain",
+    "anti-piracy laws",
+    "naval patrols",
+    "Pirates",
+    "Atlantic Ocean",
+    "Pirate Code",
+    "Calico Jack",
+    "Barbary pirates",
+    "Spanish Empire",
+    "Caribbean",
+    "decline of piracy",
+    "Sea Peoples",
+    "Captain Kidd",
+    "Nassau",
+    "Mediterranean region",
+    "harsh punishments",
+    "legacy of pirates",
+    "History of Pirates",
+    "North Africa",
+    "Blackbeard",
+    "Golden Age of Piracy"
+  ],
+  "relations": [
+    [
+      "Golden Age of Piracy",
+      "had as notable pirates",
+      "Captain Kidd"
+    ],
+    [
+      "Golden Age of Piracy",
+      "had as notable pirates",
+      "Blackbeard"
+    ],
+    [
+      "Pirates",
+      "operated in",
+      "Atlantic Ocean"
+    ],
+    [
+      "decline of piracy",
+      "caused by",
+      "harsh punishments"
+    ],
+    [
+      "decline of piracy",
+      "caused by",
+      "France"
+    ],
+    [
+      "Sea Peoples",
+      "operated in",
+      "Mediterranean region"
+    ],
+    [
+      "decline of piracy",
+      "caused by",
+      "Britain"
+    ],
+    [
+      "decline of piracy",
+      "caused by",
+      "naval patrols"
+    ],
+    [
+      "decline of piracy",
+      "caused by",
+      "anti-piracy laws"
+    ],
+    [
+      "Golden Age of Piracy",
+      "had as notable pirates",
+      "Calico Jack"
+    ],
+    [
+      "Pirates",
+      "operated in",
+      "Caribbean"
+    ],
+    [
+      "History of Pirates",
+      "has legacy",
+      "legacy of pirates"
+    ],
+    [
+      "Barbary pirates",
+      "operated in",
+      "North Africa"
+    ],
+    [
+      "Golden Age of Piracy",
+      "established",
+      "Pirate Code"
+    ]
+  ],
+  "edges": [
+    "established",
+    "operated in",
+    "has legacy",
+    "had as notable pirates",
+    "caused by"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Coffee is a cultural phenomenon in society.",
+    "retrieved_context": "global coffee trade has economic implications. cafe culture emphasizes ethical sourcing. Starbucks popularized coffee culture. Coffee originated in Ethiopia. cafe culture emphasizes sustainability. Paris associated with cafe culture. qahveh khaneh facilitates social gatherings.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Coffee is an integral part of people's daily lives.",
+    "retrieved_context": "global coffee trade has economic implications. cafe culture emphasizes ethical sourcing. Starbucks popularized coffee culture. Coffee originated in Ethiopia. cafe culture emphasizes sustainability. Paris associated with cafe culture.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Coffee's history dates back to ancient times.",
+    "retrieved_context": "global coffee trade has economic implications. cafe culture emphasizes ethical sourcing. Starbucks popularized coffee culture. Coffee originated in Ethiopia. cafe culture emphasizes sustainability. Paris associated with cafe culture.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Coffee originated from the Ethiopian plateau.",
+    "retrieved_context": "global coffee trade has economic implications. cafe culture emphasizes ethical sourcing. Starbucks popularized coffee culture. Coffee originated in Ethiopia. cafe culture emphasizes sustainability. Paris associated with cafe culture.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Coffee was discovered by a goat herder named Kaldi.",
+    "retrieved_context": "global coffee trade has economic implications. cafe culture emphasizes ethical sourcing. Starbucks popularized coffee culture. Coffee originated in Ethiopia. cafe culture emphasizes sustainability. Paris associated with cafe culture. qahveh khaneh facilitates social gatherings.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Coffee spread to the Arabian Peninsula.",
+    "retrieved_context": "global coffee trade has economic implications. cafe culture emphasizes ethical sourcing. Starbucks popularized coffee culture. Coffee originated in Ethiopia. cafe culture emphasizes sustainability. Paris associated with cafe culture.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Coffee houses emerged in the Middle East as social spaces.",
+    "retrieved_context": "global coffee trade has economic implications. cafe culture emphasizes ethical sourcing. Starbucks popularized coffee culture. Coffee originated in Ethiopia. cafe culture emphasizes sustainability. Paris associated with cafe culture. qahveh khaneh facilitates social gatherings.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Coffee reached Europe by the 17th century.",
+    "retrieved_context": "global coffee trade has economic implications. cafe culture emphasizes ethical sourcing. Starbucks popularized coffee culture. Coffee originated in Ethiopia. cafe culture emphasizes sustainability. Paris associated with cafe culture.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Coffee houses in Europe were hubs for social interaction.",
+    "retrieved_context": "global coffee trade has economic implications. cafe culture emphasizes ethical sourcing. Starbucks popularized coffee culture. Coffee originated in Ethiopia. cafe culture emphasizes sustainability. Paris associated with cafe culture. qahveh khaneh facilitates social gatherings.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Coffee played a pivotal role in the Enlightenment period.",
+    "retrieved_context": "global coffee trade has economic implications. cafe culture emphasizes ethical sourcing. Starbucks popularized coffee culture. Coffee originated in Ethiopia. cafe culture emphasizes sustainability. Paris associated with cafe culture.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Coffee consumption is global in the modern era.",
+    "retrieved_context": "global coffee trade has economic implications. cafe culture emphasizes ethical sourcing. Starbucks popularized coffee culture. Coffee originated in Ethiopia. cafe culture emphasizes sustainability. Paris associated with cafe culture.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Coffee chains like Starbucks have transformed coffee consumption.",
+    "retrieved_context": "global coffee trade has economic implications. cafe culture emphasizes ethical sourcing. Starbucks popularized coffee culture. Coffee originated in Ethiopia. cafe culture emphasizes sustainability. supply chain involves consumers. Paris associated with cafe culture.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Coffee is a symbol of social status and lifestyle.",
+    "retrieved_context": "global coffee trade has economic implications. cafe culture emphasizes ethical sourcing. Starbucks popularized coffee culture. Coffee originated in Ethiopia. cafe culture emphasizes sustainability. Paris associated with cafe culture.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Coffee is associated with productivity and focus.",
+    "retrieved_context": "global coffee trade has economic implications. cafe culture emphasizes ethical sourcing. Starbucks popularized coffee culture. Coffee originated in Ethiopia. cafe culture emphasizes sustainability. Paris associated with cafe culture.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Coffee breaks are opportunities for socializing.",
+    "retrieved_context": "global coffee trade has economic implications. cafe culture emphasizes ethical sourcing. Starbucks popularized coffee culture. Coffee originated in Ethiopia. cafe culture emphasizes sustainability. Paris associated with cafe culture. qahveh khaneh facilitates social gatherings.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "20.00%"
+  }
+]

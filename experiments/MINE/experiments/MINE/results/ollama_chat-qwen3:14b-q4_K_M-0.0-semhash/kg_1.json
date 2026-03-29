@@ -1,0 +1,125 @@
+{
+  "entities": [
+    "haunted houses with dark pasts",
+    "escaped criminal",
+    "haunted houses",
+    "bloody hook",
+    "internet",
+    "Hook Man",
+    "mysterious creatures",
+    "strangers luring children with candy",
+    "cursed objects",
+    "urban legends",
+    "young couple",
+    "supernatural or paranormal",
+    "popular culture",
+    "social media",
+    "ghostly apparitions"
+  ],
+  "relations": [
+    [
+      "urban legends",
+      "serve as cautionary tales about",
+      "haunted houses with dark pasts"
+    ],
+    [
+      "Hook Man",
+      "involves",
+      "young couple"
+    ],
+    [
+      "Hook Man",
+      "involves",
+      "escaped criminal"
+    ],
+    [
+      "urban legends",
+      "blur line between",
+      "fact and fiction"
+    ],
+    [
+      "urban legends",
+      "include",
+      "mysterious creatures"
+    ],
+    [
+      "urban legends",
+      "spread through",
+      "social media"
+    ],
+    [
+      "urban legends",
+      "include",
+      "Hook Man"
+    ],
+    [
+      "Hook Man",
+      "involves",
+      "bloody hook"
+    ],
+    [
+      "urban legends",
+      "include",
+      "ghostly apparitions"
+    ],
+    [
+      "urban legends",
+      "include",
+      "supernatural or paranormal"
+    ],
+    [
+      "young couple",
+      "hear about",
+      "escaped criminal"
+    ],
+    [
+      "urban legends",
+      "include",
+      "cursed objects"
+    ],
+    [
+      "urban legends",
+      "serve as cautionary tales about",
+      "strangers luring children with candy"
+    ],
+    [
+      "urban legends",
+      "include",
+      "haunted houses"
+    ],
+    [
+      "urban legends",
+      "originate from",
+      "ancient times"
+    ],
+    [
+      "urban legends",
+      "proliferate in",
+      "popular culture"
+    ],
+    [
+      "urban legends",
+      "spread through",
+      "internet"
+    ],
+    [
+      "young couple",
+      "discover",
+      "bloody hook"
+    ]
+  ],
+  "edges": [
+    "serve as cautionary tales about",
+    "discover",
+    "spread through",
+    "originate from",
+    "blur line between",
+    "include",
+    "proliferate in",
+    "hear about",
+    "involves"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

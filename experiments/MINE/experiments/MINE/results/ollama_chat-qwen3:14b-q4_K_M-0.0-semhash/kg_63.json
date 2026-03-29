@@ -1,0 +1,185 @@
+{
+  "entities": [
+    "the Beast",
+    "Charles Perrault",
+    "Snow White",
+    "the glass slipper",
+    "Cinderella",
+    "the witch",
+    "Beauty",
+    "Ovid",
+    "the stroke of midnight",
+    "Ancient Greece",
+    "the seven dwarfs",
+    "folklore",
+    "Beauty and the Beast",
+    "the fairy godmother",
+    "Pygmalion and Galatea",
+    "Jacob and Wilhelm Grimm",
+    "cultural myths",
+    "the evil queen",
+    "oral traditions",
+    "Rhodopis",
+    "Brothers Grimm",
+    "Hansel and Gretel",
+    "Grimm's Fairy Tales",
+    "the prince",
+    "German, Italian, and Slavic traditions"
+  ],
+  "relations": [
+    [
+      "Beauty and the Beast",
+      "theme",
+      "love and transformation"
+    ],
+    [
+      "Brothers Grimm",
+      "gathered stories from",
+      "German countryside peasants and villagers"
+    ],
+    [
+      "Beauty and the Beast",
+      "includes characters",
+      "the Beast"
+    ],
+    [
+      "Hansel and Gretel",
+      "collected",
+      "Brothers Grimm"
+    ],
+    [
+      "Cinderella",
+      "current version based on",
+      "Charles Perrault's version"
+    ],
+    [
+      "Cinderella (1697 version)",
+      "includes",
+      "the glass slipper"
+    ],
+    [
+      "Cinderella",
+      "originated in",
+      "Ancient Greece"
+    ],
+    [
+      "Snow White",
+      "has antagonist",
+      "the evil queen"
+    ],
+    [
+      "Brothers Grimm",
+      "collected",
+      "Snow White"
+    ],
+    [
+      "Beauty and the Beast",
+      "includes characters",
+      "Beauty"
+    ],
+    [
+      "Charles Perrault",
+      "introduced elements into",
+      "Cinderella (1697 version)"
+    ],
+    [
+      "Beauty and the Beast",
+      "features",
+      "the prince"
+    ],
+    [
+      "Brothers Grimm",
+      "created",
+      "Grimm's Fairy Tales"
+    ],
+    [
+      "Hansel and Gretel",
+      "features",
+      "the witch"
+    ],
+    [
+      "Hansel and Gretel",
+      "involves",
+      "children outsmarting witches"
+    ],
+    [
+      "Hansel and Gretel",
+      "originated in",
+      "European folklore"
+    ],
+    [
+      "Beauty and the Beast",
+      "inspired by",
+      "Pygmalion and Galatea"
+    ],
+    [
+      "Fairytales",
+      "rooted in",
+      "oral traditions"
+    ],
+    [
+      "Snow White",
+      "aided by",
+      "the seven dwarfs"
+    ],
+    [
+      "Grimm's Fairy Tales",
+      "part of",
+      "cultural myths"
+    ],
+    [
+      "Cinderella (1697 version)",
+      "includes",
+      "the stroke of midnight"
+    ],
+    [
+      "Fairytales",
+      "rooted in",
+      "folklore"
+    ],
+    [
+      "Cinderella (1697 version)",
+      "includes",
+      "the fairy godmother"
+    ],
+    [
+      "Snow White",
+      "found in",
+      "German, Italian, and Slavic traditions"
+    ],
+    [
+      "Cinderella",
+      "has version published by",
+      "Charles Perrault"
+    ],
+    [
+      "Snow White",
+      "published by",
+      "Brothers Grimm"
+    ]
+  ],
+  "edges": [
+    "has version published by",
+    "part of",
+    "collected",
+    "originated in",
+    "includes",
+    "current version based on",
+    "found in",
+    "created",
+    "aided by",
+    "has antagonist",
+    "includes characters",
+    "inspired by",
+    "introduced elements into",
+    "rooted in",
+    "features",
+    "gathered stories from",
+    "involves",
+    "theme",
+    "published by"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

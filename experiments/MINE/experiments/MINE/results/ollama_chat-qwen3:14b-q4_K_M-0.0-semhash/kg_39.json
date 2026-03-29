@@ -1,0 +1,199 @@
+{
+  "entities": [
+    "emotional centers of the brain",
+    "memory consolidation",
+    "creativity",
+    "stress",
+    "human behavior",
+    "science",
+    "psychological understanding",
+    "cognition",
+    "lucid dreaming",
+    "psychology",
+    "insights",
+    "emotions",
+    "problem-solving",
+    "memories",
+    "art",
+    "nightmares",
+    "dreams",
+    "repressed desires",
+    "literature",
+    "unconscious mind",
+    "anxiety",
+    "Sigmund Freud",
+    "personal growth",
+    "learning process",
+    "self-reflection",
+    "memory performance",
+    "advancements in psychology",
+    "psychoanalysis"
+  ],
+  "relations": [
+    [
+      "lucid dreaming",
+      "is studied as a tool for",
+      "enhancing problem-solving skills"
+    ],
+    [
+      "memory consolidation",
+      "is part of",
+      "learning process"
+    ],
+    [
+      "dreams",
+      "lead to breakthroughs in",
+      "art"
+    ],
+    [
+      "dreams",
+      "provide insights into",
+      "psychological understanding"
+    ],
+    [
+      "Sigmund Freud",
+      "is the founder of",
+      "psychoanalysis"
+    ],
+    [
+      "dreams",
+      "relate to",
+      "cognition"
+    ],
+    [
+      "dreams",
+      "play a role in",
+      "memory consolidation"
+    ],
+    [
+      "dreams",
+      "are symbolic expressions of",
+      "fears"
+    ],
+    [
+      "dreams",
+      "lead to breakthroughs in",
+      "literature"
+    ],
+    [
+      "dreams",
+      "relate to",
+      "human behavior"
+    ],
+    [
+      "dreams",
+      "are studied in",
+      "psychology"
+    ],
+    [
+      "dreams",
+      "are symbolic expressions of",
+      "conflicts"
+    ],
+    [
+      "dreams",
+      "are the royal road to",
+      "unconscious mind"
+    ],
+    [
+      "anxiety",
+      "lead to",
+      "nightmares"
+    ],
+    [
+      "dreams",
+      "serve as a tool for",
+      "self-reflection"
+    ],
+    [
+      "dreams",
+      "foster",
+      "creativity"
+    ],
+    [
+      "dreams",
+      "contribute to",
+      "personal growth"
+    ],
+    [
+      "dreams",
+      "process",
+      "emotions"
+    ],
+    [
+      "emotions",
+      "are reflected in",
+      "dreams"
+    ],
+    [
+      "dreams",
+      "are linked to",
+      "emotional centers of the brain"
+    ],
+    [
+      "stress",
+      "lead to",
+      "nightmares"
+    ],
+    [
+      "insights",
+      "lead to",
+      "advancements in psychology"
+    ],
+    [
+      "dreams",
+      "are symbolic expressions of",
+      "repressed desires"
+    ],
+    [
+      "lucid dreaming",
+      "is studied as a tool for",
+      "enhancing creativity"
+    ],
+    [
+      "dreams",
+      "lead to breakthroughs in",
+      "science"
+    ],
+    [
+      "dreams",
+      "are associated with",
+      "memory performance"
+    ],
+    [
+      "dreams",
+      "provide",
+      "insights"
+    ],
+    [
+      "dreams",
+      "aid in",
+      "problem-solving"
+    ]
+  ],
+  "edges": [
+    "lead to",
+    "process",
+    "provide insights into",
+    "are reflected in",
+    "contribute to",
+    "play a role in",
+    "are associated with",
+    "provide",
+    "are symbolic expressions of",
+    "serve as a tool for",
+    "is the founder of",
+    "are the royal road to",
+    "lead to breakthroughs in",
+    "is part of",
+    "are linked to",
+    "aid in",
+    "foster",
+    "are studied in",
+    "relate to",
+    "is studied as a tool for"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

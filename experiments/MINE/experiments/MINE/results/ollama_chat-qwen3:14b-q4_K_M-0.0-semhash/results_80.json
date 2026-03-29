@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Sputnik 1 was the first artificial satellite launched by the Soviet Union on October 4, 1957.",
+    "retrieved_context": "SpaceX founded Elon Musk. Vostok 1 was the spacecraft used by Yuri Gagarin. space shuttle program enabled construction of International Space Station (ISS). Yuri Gagarin was the first human to travel into space. Soviet Union launched Yuri Gagarin. Yuri Gagarin traveled into space on April 12, 1961. SpaceX is a private company SpaceX. Soviet Union launched Sputnik 1. SpaceX has plans to send humans to Mars. International Space Station (ISS) is a collaborative effort between multiple countries. Yuri Gagarin flew aboard Vostok 1. Elon Musk founded SpaceX. NASA initiated space shuttle program. SpaceX launched crewed missions to International Space Station (ISS). Sputnik 1 ignited a race between United States and Soviet Union. Sputnik 1 marked the dawn of space age. Soviet Union became Russia. Sputnik 1 was launched by Soviet Union.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The launch of Sputnik 1 marked the beginning of the space age.",
+    "retrieved_context": "SpaceX founded Elon Musk. advanced propulsion systems are being developed for future space travel. Vostok 1 was the spacecraft used by Yuri Gagarin. International Space Station (ISS) is a collaborative effort between multiple countries. Elon Musk founded SpaceX. Soviet Union became Russia. Sputnik 1 was launched by Soviet Union. Apollo 11 included Buzz Aldrin. NASA is part of United States. United States launched space program under NASA. Yuri Gagarin traveled into space on April 12, 1961. Soviet Union launched Sputnik 1. SpaceX launched crewed missions to International Space Station (ISS). Yuri Gagarin was the first human to travel into space. Sputnik 1 marked the dawn of space age. Apollo 11 included Neil Armstrong. SpaceX has plans to send humans to Mars. SpaceX is a private company SpaceX. space tourism is a future possibility for commercialization. Yuri Gagarin flew aboard Vostok 1. NASA initiated space shuttle program. Apollo 11 landed on July 20, 1969. Apollo 11 landed on moon. space shuttle program enabled construction of International Space Station (ISS). Mars is the target for SpaceX's future missions. Sputnik 1 ignited a race between United States and Soviet Union. Soviet Union launched Yuri Gagarin.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The United States and the Soviet Union engaged in a race to explore space after the launch of Sputnik 1.",
+    "retrieved_context": "NASA is part of United States. Vostok 1 was the spacecraft used by Yuri Gagarin. space shuttle program enabled construction of International Space Station (ISS). Yuri Gagarin was the first human to travel into space. Soviet Union launched Yuri Gagarin. United States launched space program under NASA. Yuri Gagarin traveled into space on April 12, 1961. Soviet Union launched Sputnik 1. space tourism is a future possibility for commercialization. Yuri Gagarin flew aboard Vostok 1. NASA initiated space shuttle program. Sputnik 1 ignited a race between United States and Soviet Union. Sputnik 1 marked the dawn of space age. Soviet Union became Russia. Sputnik 1 was launched by Soviet Union.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Yuri Gagarin was the first human to travel into space on April 12, 1961.",
+    "retrieved_context": "advanced propulsion systems are being developed for future space travel. Vostok 1 was the spacecraft used by Yuri Gagarin. Soviet Union became Russia. Sputnik 1 was launched by Soviet Union. NASA is part of United States. Apollo 11 included Buzz Aldrin. United States launched space program under NASA. Yuri Gagarin traveled into space on April 12, 1961. Soviet Union launched Sputnik 1. Sputnik 1 marked the dawn of space age. Yuri Gagarin was the first human to travel into space. Apollo 11 included Neil Armstrong. space tourism is a future possibility for commercialization. Yuri Gagarin flew aboard Vostok 1. NASA initiated space shuttle program. Apollo 11 landed on July 20, 1969. Apollo 11 landed on moon. space shuttle program enabled construction of International Space Station (ISS). Sputnik 1 ignited a race between United States and Soviet Union. Soviet Union launched Yuri Gagarin.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Yuri Gagarin's flight aboard Vostok 1 was a significant milestone in human history.",
+    "retrieved_context": "NASA is part of United States. advanced propulsion systems are being developed for future space travel. Vostok 1 was the spacecraft used by Yuri Gagarin. space shuttle program enabled construction of International Space Station (ISS). United States launched space program under NASA. Soviet Union launched Yuri Gagarin. Yuri Gagarin traveled into space on April 12, 1961. Sputnik 1 marked the dawn of space age. Soviet Union launched Sputnik 1. space tourism is a future possibility for commercialization. Yuri Gagarin flew aboard Vostok 1. NASA initiated space shuttle program. Sputnik 1 ignited a race between United States and Soviet Union. Yuri Gagarin was the first human to travel into space. Soviet Union became Russia. Sputnik 1 was launched by Soviet Union.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "NASA is the National Aeronautics and Space Administration of the United States.",
+    "retrieved_context": "SpaceX founded Elon Musk. advanced propulsion systems are being developed for future space travel. Vostok 1 was the spacecraft used by Yuri Gagarin. International Space Station (ISS) is a collaborative effort between multiple countries. Elon Musk founded SpaceX. Sputnik 1 was launched by Soviet Union. NASA is part of United States. Apollo 11 included Buzz Aldrin. United States launched space program under NASA. Yuri Gagarin traveled into space on April 12, 1961. Soviet Union launched Sputnik 1. SpaceX launched crewed missions to International Space Station (ISS). Sputnik 1 marked the dawn of space age. Apollo 11 included Neil Armstrong. Yuri Gagarin was the first human to travel into space. SpaceX is a private company SpaceX. SpaceX has plans to send humans to Mars. space tourism is a future possibility for commercialization. Yuri Gagarin flew aboard Vostok 1. NASA initiated space shuttle program. Apollo 11 landed on July 20, 1969. Apollo 11 landed on moon. space shuttle program enabled construction of International Space Station (ISS). Mars is the target for SpaceX's future missions. Sputnik 1 ignited a race between United States and Soviet Union. Soviet Union launched Yuri Gagarin.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Apollo 11 landed on the moon on July 20, 1969.",
+    "retrieved_context": "Apollo 11 included Buzz Aldrin. NASA is part of United States. Apollo 11 landed on moon. Vostok 1 was the spacecraft used by Yuri Gagarin. space shuttle program enabled construction of International Space Station (ISS). United States launched space program under NASA. Yuri Gagarin traveled into space on April 12, 1961. Yuri Gagarin flew aboard Vostok 1. lunar bases are planned for future exploration. NASA initiated space shuttle program. Apollo 11 landed on July 20, 1969. Yuri Gagarin was the first human to travel into space. Apollo 11 included Neil Armstrong. Soviet Union launched Yuri Gagarin.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Neil Armstrong and Buzz Aldrin were the first humans to set foot on the moon during the Apollo 11 mission.",
+    "retrieved_context": "Apollo 11 included Buzz Aldrin. NASA is part of United States. Apollo 11 landed on moon. Vostok 1 was the spacecraft used by Yuri Gagarin. space shuttle program enabled construction of International Space Station (ISS). United States launched space program under NASA. Yuri Gagarin traveled into space on April 12, 1961. Yuri Gagarin flew aboard Vostok 1. lunar bases are planned for future exploration. NASA initiated space shuttle program. Apollo 11 landed on July 20, 1969. Yuri Gagarin was the first human to travel into space. Apollo 11 included Neil Armstrong. Soviet Union launched Yuri Gagarin.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The space shuttle program was initiated by NASA in the 1980s.",
+    "retrieved_context": "NASA is part of United States. Challenger disaster occurred in 1986. advanced propulsion systems are being developed for future space travel. Vostok 1 was the spacecraft used by Yuri Gagarin. space shuttle program enabled construction of International Space Station (ISS). United States launched space program under NASA. Yuri Gagarin was the first human to travel into space. Soviet Union launched Yuri Gagarin. Yuri Gagarin traveled into space on April 12, 1961. Soviet Union launched Sputnik 1. International Space Station (ISS) is a collaborative effort between multiple countries. space tourism is a future possibility for commercialization. Yuri Gagarin flew aboard Vostok 1. NASA initiated space shuttle program. SpaceX launched crewed missions to International Space Station (ISS). Sputnik 1 ignited a race between United States and Soviet Union. Sputnik 1 marked the dawn of space age. Sputnik 1 was launched by Soviet Union.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The space shuttle program provided a reusable spacecraft for multiple missions.",
+    "retrieved_context": "SpaceX founded Elon Musk. advanced propulsion systems are being developed for future space travel. Vostok 1 was the spacecraft used by Yuri Gagarin. International Space Station (ISS) is a collaborative effort between multiple countries. Elon Musk founded SpaceX. Sputnik 1 was launched by Soviet Union. NASA is part of United States. United States launched space program under NASA. Yuri Gagarin traveled into space on April 12, 1961. Soviet Union launched Sputnik 1. SpaceX launched crewed missions to International Space Station (ISS). Sputnik 1 marked the dawn of space age. Yuri Gagarin was the first human to travel into space. SpaceX has plans to send humans to Mars. SpaceX is a private company SpaceX. space tourism is a future possibility for commercialization. Yuri Gagarin flew aboard Vostok 1. NASA initiated space shuttle program. space shuttle program enabled construction of International Space Station (ISS). Mars is the target for SpaceX's future missions. Sputnik 1 ignited a race between United States and Soviet Union. Soviet Union launched Yuri Gagarin.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The International Space Station (ISS) was constructed as a collaborative effort between multiple countries.",
+    "retrieved_context": "NASA is part of United States. SpaceX founded Elon Musk. space shuttle program enabled construction of International Space Station (ISS). United States launched space program under NASA. Soviet Union launched Yuri Gagarin. SpaceX has plans to send humans to Mars. SpaceX is a private company SpaceX. International Space Station (ISS) is a collaborative effort between multiple countries. Elon Musk founded SpaceX. space tourism is a future possibility for commercialization. Mars is the target for SpaceX's future missions. NASA initiated space shuttle program. SpaceX launched crewed missions to International Space Station (ISS). Soviet Union launched Sputnik 1. Sputnik 1 ignited a race between United States and Soviet Union. Sputnik 1 marked the dawn of space age. Soviet Union became Russia. Sputnik 1 was launched by Soviet Union.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "SpaceX is a private company founded by Elon Musk.",
+    "retrieved_context": "SpaceX founded Elon Musk. Blue Origin entered space race private company. International Space Station (ISS) is a collaborative effort between multiple countries. Elon Musk founded SpaceX. Soviet Union became Russia. Sputnik 1 was launched by Soviet Union. NASA is part of United States. United States launched space program under NASA. Soviet Union launched Sputnik 1. SpaceX launched crewed missions to International Space Station (ISS). Sputnik 1 marked the dawn of space age. SpaceX has plans to send humans to Mars. SpaceX is a private company SpaceX. space tourism is a future possibility for commercialization. NASA initiated space shuttle program. space shuttle program enabled construction of International Space Station (ISS). Mars is the target for SpaceX's future missions. Blue Origin is a private company Blue Origin. Sputnik 1 ignited a race between United States and Soviet Union. Soviet Union launched Yuri Gagarin.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "SpaceX has successfully launched multiple crewed missions to the ISS.",
+    "retrieved_context": "NASA is part of United States. SpaceX founded Elon Musk. advanced propulsion systems are being developed for future space travel. Vostok 1 was the spacecraft used by Yuri Gagarin. space shuttle program enabled construction of International Space Station (ISS). United States launched space program under NASA. Yuri Gagarin traveled into space on April 12, 1961. SpaceX has plans to send humans to Mars. Mars is the target for SpaceX's future missions. International Space Station (ISS) is a collaborative effort between multiple countries. Elon Musk founded SpaceX. SpaceX is a private company SpaceX. space tourism is a future possibility for commercialization. NASA initiated space shuttle program. SpaceX launched crewed missions to International Space Station (ISS). Yuri Gagarin flew aboard Vostok 1. Yuri Gagarin was the first human to travel into space. Soviet Union launched Yuri Gagarin.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The space shuttle Challenger disaster occurred in 1986.",
+    "retrieved_context": "NASA is part of United States. Challenger disaster occurred in 1986. space shuttle program enabled construction of International Space Station (ISS). Columbia disaster occurred in 2003. United States launched space program under NASA. Soviet Union launched Sputnik 1. International Space Station (ISS) is a collaborative effort between multiple countries. NASA initiated space shuttle program. SpaceX launched crewed missions to International Space Station (ISS). Sputnik 1 ignited a race between United States and Soviet Union. Sputnik 1 marked the dawn of space age. Sputnik 1 was launched by Soviet Union.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Plans for manned missions to Mars and the establishment of lunar bases are part of the future of human space travel.",
+    "retrieved_context": "NASA is part of United States. Apollo 11 included Buzz Aldrin. SpaceX founded Elon Musk. advanced propulsion systems are being developed for future space travel. Apollo 11 landed on moon. space shuttle program enabled construction of International Space Station (ISS). United States launched space program under NASA. SpaceX has plans to send humans to Mars. Mars is the target for SpaceX's future missions. SpaceX is a private company SpaceX. Elon Musk founded SpaceX. space tourism is a future possibility for commercialization. lunar bases are planned for future exploration. NASA initiated space shuttle program. SpaceX launched crewed missions to International Space Station (ISS). Apollo 11 landed on July 20, 1969. Apollo 11 included Neil Armstrong.",
+    "evaluation": 1
+  },
+  {
+    "accuracy": "53.33%"
+  }
+]

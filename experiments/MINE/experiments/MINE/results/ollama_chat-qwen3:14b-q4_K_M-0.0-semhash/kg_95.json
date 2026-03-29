@@ -1,0 +1,114 @@
+{
+  "entities": [
+    "spatial reasoning",
+    "researchers",
+    "emotional intelligence",
+    "empathy",
+    "sound patterns",
+    "children",
+    "cognitive functioning",
+    "problem-solving skills",
+    "rhythms",
+    "pattern recognition",
+    "discipline",
+    "concentration",
+    "instruments",
+    "memory",
+    "Music",
+    "studies",
+    "emotional development",
+    "cognitive development",
+    "music therapy",
+    "coordination",
+    "adults",
+    "language skills",
+    "Alzheimer's disease"
+  ],
+  "relations": [
+    [
+      "researchers",
+      "conduct",
+      "studies"
+    ],
+    [
+      "Music",
+      "enhances",
+      "empathy"
+    ],
+    [
+      "Music",
+      "enhances",
+      "pattern recognition"
+    ],
+    [
+      "Music",
+      "enhances",
+      "emotional intelligence"
+    ],
+    [
+      "Music",
+      "influences",
+      "cognitive development"
+    ],
+    [
+      "Music",
+      "influences",
+      "emotional development"
+    ],
+    [
+      "Music",
+      "enhances",
+      "memory"
+    ],
+    [
+      "Music",
+      "enhances",
+      "spatial reasoning"
+    ],
+    [
+      "Music",
+      "enhances",
+      "language skills"
+    ],
+    [
+      "Music",
+      "enhances",
+      "cognitive functioning"
+    ],
+    [
+      "Music",
+      "involves",
+      "rhythms"
+    ],
+    [
+      "emotional development",
+      "influences",
+      "cognitive abilities"
+    ],
+    [
+      "Music therapy",
+      "helps",
+      "Alzheimer's disease"
+    ],
+    [
+      "Music",
+      "involves",
+      "sound patterns"
+    ],
+    [
+      "Music",
+      "enhances",
+      "problem-solving skills"
+    ]
+  ],
+  "edges": [
+    "helps",
+    "involves",
+    "conduct",
+    "enhances",
+    "influences"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

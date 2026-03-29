@@ -1,0 +1,245 @@
+{
+  "entities": [
+    "individual rights",
+    "environment",
+    "commodification of human life",
+    "genetic disorders",
+    "health",
+    "future generations",
+    "ecosystems",
+    "food production",
+    "playing god",
+    "consent",
+    "wealthy",
+    "education",
+    "genome",
+    "genetic enhancements",
+    "safety",
+    "scientists",
+    "predictive purposes",
+    "agriculture",
+    "unintended consequences",
+    "ethical concerns",
+    "Genetic engineering",
+    "policymakers",
+    "environmental sustainability",
+    "industries",
+    "equity",
+    "ethical decision-making",
+    "genetically modified organisms (GMOs)",
+    "genetically engineered animals",
+    "autonomy",
+    "genetic testing",
+    "opportunities",
+    "genetic manipulation",
+    "responsible use",
+    "social justice",
+    "medicine",
+    "privacy",
+    "designer babies",
+    "genetically modified crops",
+    "discrimination",
+    "social inequalities",
+    "long-term implications"
+  ],
+  "relations": [
+    [
+      "Genetic engineering",
+      "has potential to revolutionize",
+      "medicine"
+    ],
+    [
+      "Genetic engineering",
+      "raises",
+      "ethical concerns"
+    ],
+    [
+      "scientists",
+      "must consider",
+      "ethical concerns"
+    ],
+    [
+      "policymakers",
+      "must consider",
+      "ethical concerns"
+    ],
+    [
+      "genetic enhancements",
+      "reserved for",
+      "wealthy"
+    ],
+    [
+      "Genetic engineering",
+      "raises concerns about",
+      "opportunities"
+    ],
+    [
+      "responsible use",
+      "promotes",
+      "environmental sustainability"
+    ],
+    [
+      "Genetic engineering",
+      "raises issues of",
+      "consent"
+    ],
+    [
+      "Genetic engineering",
+      "could lead to",
+      "unintended consequences"
+    ],
+    [
+      "Genetic engineering",
+      "enables",
+      "genetically modified crops"
+    ],
+    [
+      "Genetic engineering",
+      "has potential to treat",
+      "genetic disorders"
+    ],
+    [
+      "Genetic engineering",
+      "has potential to improve",
+      "food production"
+    ],
+    [
+      "Genetic engineering",
+      "has potential to revolutionize",
+      "agriculture"
+    ],
+    [
+      "Genetic engineering",
+      "involves",
+      "genetic manipulation"
+    ],
+    [
+      "genetically modified organisms (GMOs)",
+      "sparked debates about",
+      "safety for human consumption"
+    ],
+    [
+      "Genetic engineering",
+      "enables",
+      "designer babies"
+    ],
+    [
+      "Genetic engineering",
+      "raises questions about",
+      "environmental sustainability"
+    ],
+    [
+      "Genetic engineering",
+      "raises concerns about",
+      "equity"
+    ],
+    [
+      "Genetic engineering",
+      "relies on understanding of",
+      "genome"
+    ],
+    [
+      "Genetic engineering",
+      "raises questions about",
+      "commodification of human life"
+    ],
+    [
+      "Genetic engineering",
+      "enables",
+      "genetically engineered animals"
+    ],
+    [
+      "genetic manipulation",
+      "has potential for",
+      "unintended consequences"
+    ],
+    [
+      "Genetic engineering",
+      "raises issues of",
+      "autonomy"
+    ],
+    [
+      "genetically modified organisms (GMOs)",
+      "sparked debates about",
+      "impact on the environment"
+    ],
+    [
+      "Genetic engineering",
+      "raises questions about",
+      "long-term implications"
+    ],
+    [
+      "Genetic engineering",
+      "raises concerns about",
+      "privacy"
+    ],
+    [
+      "Genetic engineering",
+      "has potential to revolutionize",
+      "industries"
+    ],
+    [
+      "Genetic engineering",
+      "raises questions about",
+      "individual rights"
+    ],
+    [
+      "Genetic engineering",
+      "raises concerns about",
+      "discrimination"
+    ],
+    [
+      "Genetic engineering",
+      "could exacerbate",
+      "social inequalities"
+    ],
+    [
+      "Genetic engineering",
+      "involves",
+      "playing god"
+    ],
+    [
+      "Genetic engineering",
+      "raises concerns about",
+      "education"
+    ],
+    [
+      "genetic testing",
+      "used for",
+      "predictive purposes"
+    ],
+    [
+      "Genetic engineering",
+      "raises concerns about",
+      "health"
+    ],
+    [
+      "Genetic engineering",
+      "raises concerns about",
+      "social justice"
+    ]
+  ],
+  "edges": [
+    "has potential to improve",
+    "promotes",
+    "raises concerns about",
+    "reserved for",
+    "involves",
+    "could exacerbate",
+    "enables",
+    "used for",
+    "raises",
+    "must consider",
+    "has potential to revolutionize",
+    "raises issues of",
+    "sparked debates about",
+    "has potential for",
+    "raises questions about",
+    "relies on understanding of",
+    "has potential to treat",
+    "could lead to"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Tornadoes are powerful and destructive natural phenomena on Earth.",
+    "retrieved_context": "Enhanced Fujita (EF) scale includes EF0. tornado-prone regions require resilience. wind shear creates mesocyclone. tornadoes classified using Enhanced Fujita (EF) scale. tornado-prone regions require preparedness. outflow boundary acts as focal point for tornadoes. tornadoes require wind shear. Doppler radar detects rotation in thunderstorms. tornadoes have stage dust whirl stage. tornadoes form in thunderstorms. Enhanced Fujita (EF) scale includes EF5. meteorologists use ground observations. meteorologists use satellite imagery. dry line acts as focal point for tornadoes. cold front acts as focal point for tornadoes. tornadoes have stage dissipating stage. meteorologists use weather radar. dissipating stage involves inflow of warm, moist air. meteorologists use Doppler radar. tornadoes have stage mature stage.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Tornadoes can cause immense damage to buildings, trees, and anything in their path.",
+    "retrieved_context": "Enhanced Fujita (EF) scale includes EF0. tornado-prone regions require resilience. wind shear creates mesocyclone. tornadoes classified using Enhanced Fujita (EF) scale. tornado-prone regions require preparedness. outflow boundary acts as focal point for tornadoes. tornadoes require wind shear. Doppler radar detects rotation in thunderstorms. tornadoes have stage dust whirl stage. tornadoes form in thunderstorms. Enhanced Fujita (EF) scale includes EF5. meteorologists use ground observations. meteorologists use satellite imagery. dry line acts as focal point for tornadoes. cold front acts as focal point for tornadoes. tornadoes have stage dissipating stage. meteorologists use weather radar. dissipating stage involves inflow of warm, moist air. meteorologists use Doppler radar. tornadoes have stage mature stage.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Tornadoes form in severe thunderstorms when specific atmospheric conditions are present.",
+    "retrieved_context": "Enhanced Fujita (EF) scale includes EF0. tornado-prone regions require resilience. wind shear creates mesocyclone. tornadoes classified using Enhanced Fujita (EF) scale. tornado-prone regions require preparedness. outflow boundary acts as focal point for tornadoes. tornadoes require wind shear. Doppler radar detects rotation in thunderstorms. tornadoes have stage dust whirl stage. tornadoes form in thunderstorms. Enhanced Fujita (EF) scale includes EF5. meteorologists use ground observations. meteorologists use satellite imagery. dry line acts as focal point for tornadoes. cold front acts as focal point for tornadoes. tornadoes have stage dissipating stage. meteorologists use weather radar. dissipating stage involves inflow of warm, moist air. meteorologists use Doppler radar. tornadoes have stage mature stage.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Wind shear is a key ingredient for tornado formation.",
+    "retrieved_context": "Enhanced Fujita (EF) scale includes EF0. tornado-prone regions require resilience. wind shear creates mesocyclone. tornadoes classified using Enhanced Fujita (EF) scale. tornado-prone regions require preparedness. outflow boundary acts as focal point for tornadoes. tornadoes require wind shear. Doppler radar detects rotation in thunderstorms. tornadoes have stage dust whirl stage. tornadoes form in thunderstorms. Enhanced Fujita (EF) scale includes EF5. meteorologists use ground observations. meteorologists use satellite imagery. dry line acts as focal point for tornadoes. cold front acts as focal point for tornadoes. tornadoes have stage dissipating stage. meteorologists use weather radar. dissipating stage involves inflow of warm, moist air. meteorologists use Doppler radar. tornadoes have stage mature stage.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Wind shear creates a rotating column of air known as a mesocyclone within a thunderstorm.",
+    "retrieved_context": "Enhanced Fujita (EF) scale includes EF0. tornado-prone regions require resilience. wind shear creates mesocyclone. tornadoes classified using Enhanced Fujita (EF) scale. tornado-prone regions require preparedness. outflow boundary acts as focal point for tornadoes. tornadoes require wind shear. Doppler radar detects rotation in thunderstorms. tornadoes have stage dust whirl stage. tornadoes form in thunderstorms. Enhanced Fujita (EF) scale includes EF5. meteorologists use ground observations. meteorologists use satellite imagery. dry line acts as focal point for tornadoes. cold front acts as focal point for tornadoes. tornadoes have stage dissipating stage. meteorologists use weather radar. dissipating stage involves inflow of warm, moist air. meteorologists use Doppler radar. tornadoes have stage mature stage.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Instability in the atmosphere is another important factor in tornado formation.",
+    "retrieved_context": "Enhanced Fujita (EF) scale includes EF0. tornado-prone regions require resilience. wind shear creates mesocyclone. tornadoes classified using Enhanced Fujita (EF) scale. tornado-prone regions require preparedness. outflow boundary acts as focal point for tornadoes. tornadoes require wind shear. Doppler radar detects rotation in thunderstorms. tornadoes have stage dust whirl stage. tornadoes form in thunderstorms. Enhanced Fujita (EF) scale includes EF5. meteorologists use ground observations. instability occurs when warm, moist air. meteorologists use satellite imagery. dry line acts as focal point for tornadoes. cold front acts as focal point for tornadoes. tornadoes have stage dissipating stage. meteorologists use weather radar. instability leads to formation of cumulonimbus clouds. dissipating stage involves inflow of warm, moist air. meteorologists use Doppler radar. tornadoes have stage mature stage. instability occurs when cooler, drier air.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Instability occurs when warm, moist air near the surface is overlaid by cooler, drier air aloft.",
+    "retrieved_context": "instability leads to formation of cumulonimbus clouds. tornadoes classified using Enhanced Fujita (EF) scale. tornado-prone regions require preparedness. dissipating stage involves inflow of warm, moist air. instability occurs when warm, moist air. outflow boundary acts as focal point for tornadoes. dry line acts as focal point for tornadoes. cold front acts as focal point for tornadoes. tornadoes have stage dissipating stage. tornadoes require wind shear. tornado-prone regions require resilience. tornadoes have stage dust whirl stage. tornadoes have stage mature stage. wind shear creates mesocyclone. tornadoes form in thunderstorms. instability occurs when cooler, drier air.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "A trigger mechanism, such as a cold front, dry line, or outflow boundary, is needed for tornado formation.",
+    "retrieved_context": "Enhanced Fujita (EF) scale includes EF0. tornado-prone regions require resilience. wind shear creates mesocyclone. tornadoes classified using Enhanced Fujita (EF) scale. tornado-prone regions require preparedness. outflow boundary acts as focal point for tornadoes. tornadoes require wind shear. Doppler radar detects rotation in thunderstorms. tornadoes have stage dust whirl stage. tornadoes form in thunderstorms. Enhanced Fujita (EF) scale includes EF5. meteorologists use ground observations. meteorologists use satellite imagery. dry line acts as focal point for tornadoes. cold front acts as focal point for tornadoes. tornadoes have stage dissipating stage. meteorologists use weather radar. dissipating stage involves inflow of warm, moist air. meteorologists use Doppler radar. tornadoes have stage mature stage.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Tornadoes go through stages of development: dust whirl stage, mature stage, and dissipating stage.",
+    "retrieved_context": "Enhanced Fujita (EF) scale includes EF0. tornado-prone regions require resilience. wind shear creates mesocyclone. tornadoes classified using Enhanced Fujita (EF) scale. tornado-prone regions require preparedness. outflow boundary acts as focal point for tornadoes. tornadoes require wind shear. Doppler radar detects rotation in thunderstorms. tornadoes have stage dust whirl stage. tornadoes form in thunderstorms. Enhanced Fujita (EF) scale includes EF5. meteorologists use ground observations. meteorologists use satellite imagery. dry line acts as focal point for tornadoes. cold front acts as focal point for tornadoes. tornadoes have stage dissipating stage. meteorologists use weather radar. dissipating stage involves inflow of warm, moist air. meteorologists use Doppler radar. tornadoes have stage mature stage.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Tornadoes are classified using the Enhanced Fujita (EF) scale.",
+    "retrieved_context": "Enhanced Fujita (EF) scale includes EF0. tornado-prone regions require resilience. wind shear creates mesocyclone. tornadoes classified using Enhanced Fujita (EF) scale. tornado-prone regions require preparedness. outflow boundary acts as focal point for tornadoes. tornadoes require wind shear. Doppler radar detects rotation in thunderstorms. tornadoes have stage dust whirl stage. tornadoes form in thunderstorms. Enhanced Fujita (EF) scale includes EF5. meteorologists use ground observations. meteorologists use satellite imagery. dry line acts as focal point for tornadoes. cold front acts as focal point for tornadoes. tornadoes have stage dissipating stage. meteorologists use weather radar. dissipating stage involves inflow of warm, moist air. meteorologists use Doppler radar. tornadoes have stage mature stage.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The EF scale ranges from EF0 (weakest) to EF5 (strongest).",
+    "retrieved_context": "Enhanced Fujita (EF) scale includes EF0. tornadoes classified using Enhanced Fujita (EF) scale. dissipating stage involves inflow of warm, moist air. tornado-prone regions require preparedness. outflow boundary acts as focal point for tornadoes. dry line acts as focal point for tornadoes. cold front acts as focal point for tornadoes. tornadoes have stage dissipating stage. tornadoes require wind shear. tornado-prone regions require resilience. tornadoes have stage dust whirl stage. Doppler radar detects rotation in thunderstorms. tornadoes have stage mature stage. wind shear creates mesocyclone. tornadoes form in thunderstorms. Enhanced Fujita (EF) scale includes EF5.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Forecasting tornadoes is complex due to their rapid and unpredictable nature.",
+    "retrieved_context": "Enhanced Fujita (EF) scale includes EF0. tornado-prone regions require resilience. wind shear creates mesocyclone. tornadoes classified using Enhanced Fujita (EF) scale. tornado-prone regions require preparedness. outflow boundary acts as focal point for tornadoes. tornadoes require wind shear. Doppler radar detects rotation in thunderstorms. tornadoes have stage dust whirl stage. tornadoes form in thunderstorms. Enhanced Fujita (EF) scale includes EF5. meteorologists use ground observations. meteorologists use satellite imagery. dry line acts as focal point for tornadoes. cold front acts as focal point for tornadoes. tornadoes have stage dissipating stage. meteorologists use weather radar. dissipating stage involves inflow of warm, moist air. meteorologists use Doppler radar. tornadoes have stage mature stage.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Meteorologists use weather radar, satellite imagery, and ground observations to monitor atmospheric conditions for tornado development.",
+    "retrieved_context": "Enhanced Fujita (EF) scale includes EF0. tornado-prone regions require resilience. wind shear creates mesocyclone. tornadoes classified using Enhanced Fujita (EF) scale. tornado-prone regions require preparedness. outflow boundary acts as focal point for tornadoes. tornadoes require wind shear. Doppler radar detects rotation in thunderstorms. tornadoes have stage dust whirl stage. tornadoes form in thunderstorms. Enhanced Fujita (EF) scale includes EF5. meteorologists use ground observations. meteorologists use satellite imagery. dry line acts as focal point for tornadoes. cold front acts as focal point for tornadoes. tornadoes have stage dissipating stage. meteorologists use weather radar. dissipating stage involves inflow of warm, moist air. meteorologists use Doppler radar. tornadoes have stage mature stage.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Doppler radar is instrumental in detecting rotation within thunderstorms and issuing tornado warnings.",
+    "retrieved_context": "Enhanced Fujita (EF) scale includes EF0. tornado-prone regions require resilience. wind shear creates mesocyclone. tornadoes classified using Enhanced Fujita (EF) scale. tornado-prone regions require preparedness. outflow boundary acts as focal point for tornadoes. tornadoes require wind shear. Doppler radar detects rotation in thunderstorms. tornadoes have stage dust whirl stage. tornadoes form in thunderstorms. Enhanced Fujita (EF) scale includes EF5. meteorologists use ground observations. meteorologists use satellite imagery. dry line acts as focal point for tornadoes. cold front acts as focal point for tornadoes. tornadoes have stage dissipating stage. meteorologists use weather radar. dissipating stage involves inflow of warm, moist air. meteorologists use Doppler radar. tornadoes have stage mature stage.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Despite advances in technology, tornadoes continue to pose a significant threat to communities.",
+    "retrieved_context": "Enhanced Fujita (EF) scale includes EF0. tornado-prone regions require resilience. wind shear creates mesocyclone. tornadoes classified using Enhanced Fujita (EF) scale. tornado-prone regions require preparedness. outflow boundary acts as focal point for tornadoes. tornadoes require wind shear. Doppler radar detects rotation in thunderstorms. tornadoes have stage dust whirl stage. tornadoes form in thunderstorms. Enhanced Fujita (EF) scale includes EF5. meteorologists use ground observations. meteorologists use satellite imagery. dry line acts as focal point for tornadoes. cold front acts as focal point for tornadoes. tornadoes have stage dissipating stage. meteorologists use weather radar. dissipating stage involves inflow of warm, moist air. meteorologists use Doppler radar. tornadoes have stage mature stage.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "53.33%"
+  }
+]

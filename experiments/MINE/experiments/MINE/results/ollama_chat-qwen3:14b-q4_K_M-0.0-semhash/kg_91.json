@@ -1,0 +1,272 @@
+{
+  "entities": [
+    "game developers",
+    "social media",
+    "stadiums",
+    "endorsements",
+    "Twitch",
+    "competitive gaming leagues",
+    "immersive experiences",
+    "personal brands",
+    "events",
+    "fans",
+    "competitive modes",
+    "gamers",
+    "Fortnite",
+    "gaming industry",
+    "engagement",
+    "players",
+    "YouTube Gaming",
+    "augmented reality",
+    "sponsorships",
+    "virtual reality",
+    "mainstream acceptance",
+    "community",
+    "League of Legends",
+    "Overwatch",
+    "career option",
+    "streaming services",
+    "electronic sports",
+    "publishers",
+    "prize pools",
+    "tournaments",
+    "interactive gaming experiences",
+    "content creation",
+    "online gaming platforms",
+    "arenas",
+    "TBS",
+    "teams",
+    "esports",
+    "opportunities",
+    "ESPN",
+    "Dota 2",
+    "entertainment landscape",
+    "high-speed internet",
+    "revenue",
+    "exposure",
+    "advanced gaming technology",
+    "companies",
+    "professional players"
+  ],
+  "relations": [
+    [
+      "augmented reality",
+      "being explored for",
+      "interactive gaming experiences"
+    ],
+    [
+      "online gaming platforms",
+      "facilitated",
+      "real-time competition"
+    ],
+    [
+      "esports",
+      "attracted",
+      "millions of viewers"
+    ],
+    [
+      "esports events",
+      "sell out",
+      "stadiums"
+    ],
+    [
+      "esports",
+      "part of",
+      "entertainment landscape"
+    ],
+    [
+      "esports",
+      "created",
+      "vibrant community"
+    ],
+    [
+      "tournaments",
+      "offer",
+      "sponsorships"
+    ],
+    [
+      "Fortnite",
+      "integrated",
+      "competitive modes"
+    ],
+    [
+      "competitive gaming leagues",
+      "offer",
+      "prize pools"
+    ],
+    [
+      "virtual reality",
+      "being explored for",
+      "immersive experiences"
+    ],
+    [
+      "esports",
+      "now",
+      "global phenomenon"
+    ],
+    [
+      "esports",
+      "thriving in",
+      "dynamic space"
+    ],
+    [
+      "esports",
+      "sell out",
+      "arenas"
+    ],
+    [
+      "professional players",
+      "monetize through",
+      "endorsements"
+    ],
+    [
+      "tournaments",
+      "provide",
+      "exposure"
+    ],
+    [
+      "esports events",
+      "sell out",
+      "arenas"
+    ],
+    [
+      "social media",
+      "enabled",
+      "personal brands"
+    ],
+    [
+      "events",
+      "drive",
+      "revenue"
+    ],
+    [
+      "advanced gaming technology",
+      "enabled",
+      "online gaming platforms"
+    ],
+    [
+      "Fortnite",
+      "integrated",
+      "events"
+    ],
+    [
+      "esports",
+      "transformed into",
+      "global phenomenon"
+    ],
+    [
+      "streaming services",
+      "enabled",
+      "content creation"
+    ],
+    [
+      "esports",
+      "transformed",
+      "niche hobby"
+    ],
+    [
+      "esports",
+      "has impacted",
+      "gaming industry"
+    ],
+    [
+      "streaming services",
+      "enabled",
+      "global community engagement"
+    ],
+    [
+      "TBS",
+      "broadcasts",
+      "esports events"
+    ],
+    [
+      "competitive modes",
+      "drive",
+      "engagement"
+    ],
+    [
+      "esports",
+      "elevated to",
+      "legitimate form of entertainment"
+    ],
+    [
+      "mainstream acceptance",
+      "led to",
+      "legitimization of esports"
+    ],
+    [
+      "ESPN",
+      "broadcasts",
+      "esports events"
+    ],
+    [
+      "esports",
+      "attract",
+      "enthusiastic fans"
+    ],
+    [
+      "esports",
+      "generated",
+      "billions of dollars in revenue"
+    ],
+    [
+      "publishers",
+      "invested in",
+      "tournaments"
+    ],
+    [
+      "esports",
+      "brought to",
+      "wider audience"
+    ],
+    [
+      "esports",
+      "created",
+      "opportunities"
+    ],
+    [
+      "high-speed internet",
+      "enabled",
+      "online gaming platforms"
+    ],
+    [
+      "game developers",
+      "invested in",
+      "competitive gaming leagues"
+    ],
+    [
+      "esports",
+      "sell out",
+      "stadiums"
+    ]
+  ],
+  "edges": [
+    "elevated to",
+    "part of",
+    "attract",
+    "led to",
+    "invested in",
+    "now",
+    "being explored for",
+    "offer",
+    "created",
+    "provide",
+    "attracted",
+    "sell out",
+    "brought to",
+    "monetize through",
+    "has impacted",
+    "broadcasts",
+    "transformed into",
+    "facilitated",
+    "drive",
+    "transformed",
+    "integrated",
+    "enabled",
+    "thriving in",
+    "generated"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

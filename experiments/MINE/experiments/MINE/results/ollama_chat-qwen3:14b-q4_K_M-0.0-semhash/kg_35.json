@@ -1,0 +1,181 @@
+{
+  "entities": [
+    "life changes",
+    "Maori culture",
+    "loyalty",
+    "code of honor",
+    "important achievements",
+    "Japanese culture",
+    "yakuza",
+    "Polynesian cultures",
+    "spiritual connection",
+    "tattoos",
+    "magical properties",
+    "rank",
+    "commitment",
+    "Ainu people",
+    "Ancient Egypt",
+    "Japan",
+    "courage",
+    "religious ceremonies",
+    "lineage",
+    "evil spirits",
+    "Samoan culture",
+    "adulthood",
+    "community",
+    "protection",
+    "strength",
+    "ancestors",
+    "pe'a",
+    "cultural heritage",
+    "achievements",
+    "social status",
+    "criminal organization",
+    "memorial tattoos",
+    "shared human experiences",
+    "moko",
+    "life story",
+    "ritual significance",
+    "Western societies",
+    "tribal affiliations",
+    "empowerment"
+  ],
+  "relations": [
+    [
+      "moko",
+      "denote",
+      "tribal affiliations"
+    ],
+    [
+      "tattoos",
+      "foster a sense of belonging and connection within",
+      "communities"
+    ],
+    [
+      "moko",
+      "denote",
+      "lineage"
+    ],
+    [
+      "tattoos",
+      "serve as symbols of",
+      "personal identity"
+    ],
+    [
+      "tattoos",
+      "connect individuals to",
+      "cultural heritage"
+    ],
+    [
+      "tattoos",
+      "commemorate",
+      "life changes"
+    ],
+    [
+      "tattoos",
+      "signify",
+      "rank"
+    ],
+    [
+      "tattoos",
+      "connect individuals to",
+      "community traditions"
+    ],
+    [
+      "tattoos",
+      "symbolize",
+      "loyalty"
+    ],
+    [
+      "memorial tattoos",
+      "honor",
+      "loved ones who have passed away"
+    ],
+    [
+      "tattoos",
+      "symbolize",
+      "strength"
+    ],
+    [
+      "tattoos",
+      "associated with",
+      "yakuza"
+    ],
+    [
+      "tattoos",
+      "commemorate",
+      "important achievements"
+    ],
+    [
+      "tattoos",
+      "serve as symbols of",
+      "identity"
+    ],
+    [
+      "tattoos",
+      "symbolize",
+      "ancestors"
+    ],
+    [
+      "tattoos",
+      "symbolize",
+      "courage"
+    ],
+    [
+      "moko",
+      "denote",
+      "life story"
+    ],
+    [
+      "tattoos",
+      "signify",
+      "achievements"
+    ],
+    [
+      "tattoos",
+      "signify",
+      "social status"
+    ],
+    [
+      "tattoos",
+      "symbolize",
+      "spiritual connection"
+    ],
+    [
+      "tattoos",
+      "used in",
+      "religious ceremonies"
+    ],
+    [
+      "pe'a",
+      "symbolize",
+      "commitment"
+    ],
+    [
+      "pe'a",
+      "symbolize",
+      "adulthood"
+    ],
+    [
+      "tattoos",
+      "believed to have",
+      "magical properties"
+    ]
+  ],
+  "edges": [
+    "honor",
+    "associated with",
+    "used in",
+    "symbolize",
+    "denote",
+    "commemorate",
+    "foster a sense of belonging and connection within",
+    "connect individuals to",
+    "serve as symbols of",
+    "signify",
+    "believed to have"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

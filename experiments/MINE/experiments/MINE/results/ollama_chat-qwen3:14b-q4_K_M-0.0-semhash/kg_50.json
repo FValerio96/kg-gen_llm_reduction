@@ -1,0 +1,415 @@
+{
+  "entities": [
+    "standing straight",
+    "effectiveness",
+    "furrowed brow",
+    "discomfort",
+    "clarity",
+    "subtleties",
+    "maintaining eye contact",
+    "body language",
+    "smiling",
+    "fulfilling interactions",
+    "insight",
+    "meaningful interactions",
+    "disinterest",
+    "social interactions",
+    "understanding",
+    "gestures",
+    "raised eyebrows",
+    "engagement",
+    "gazing",
+    "facial expressions",
+    "romantic body language",
+    "enhancing communication",
+    "emotions",
+    "distance between individuals",
+    "personal cues",
+    "professional settings",
+    "nonverbal communication",
+    "romantic contexts",
+    "insecurity",
+    "adjusting behavior",
+    "rapport",
+    "conflict resolution",
+    "direct eye contact",
+    "nodding",
+    "slouching",
+    "dishonesty",
+    "social settings",
+    "connection",
+    "authority",
+    "frowns",
+    "intentions",
+    "crossing arms",
+    "assertiveness",
+    "studies",
+    "subtle cues",
+    "relationships",
+    "cultural cues",
+    "social situations",
+    "dynamics",
+    "communication skills",
+    "proxemics",
+    "mirroring",
+    "mirroring gestures",
+    "touching",
+    "leaning in",
+    "nonverbal cues",
+    "intimacy",
+    "smiles",
+    "eye contact",
+    "stronger relationships",
+    "cultural and personal cues",
+    "attentiveness",
+    "conflicts",
+    "navigation",
+    "confidence",
+    "posture",
+    "communication",
+    "deeper understanding",
+    "touch",
+    "55%"
+  ],
+  "relations": [
+    [
+      "studies",
+      "show",
+      "nonverbal cues make up 55% of communication"
+    ],
+    [
+      "gestures",
+      "include",
+      "thumbs up"
+    ],
+    [
+      "body language",
+      "is used to convey",
+      "subtle cues"
+    ],
+    [
+      "smiles",
+      "signal",
+      "friendliness"
+    ],
+    [
+      "slouching",
+      "suggests",
+      "disinterest"
+    ],
+    [
+      "mirroring posture",
+      "establishes",
+      "rapport"
+    ],
+    [
+      "proxemics",
+      "conveys",
+      "cultural cues"
+    ],
+    [
+      "body language",
+      "helps build",
+      "stronger relationships"
+    ],
+    [
+      "touching",
+      "signal",
+      "attraction"
+    ],
+    [
+      "gazing",
+      "signal",
+      "intimacy"
+    ],
+    [
+      "professional settings",
+      "use body language to project",
+      "confidence"
+    ],
+    [
+      "body language",
+      "is used in",
+      "romantic contexts"
+    ],
+    [
+      "nodding",
+      "indicates",
+      "agreement"
+    ],
+    [
+      "standing straight",
+      "is associated with",
+      "confidence"
+    ],
+    [
+      "social settings",
+      "use body language to build",
+      "connections"
+    ],
+    [
+      "furrowed brow",
+      "indicates",
+      "concern"
+    ],
+    [
+      "body language",
+      "has impact on",
+      "relationships"
+    ],
+    [
+      "facial expressions",
+      "include",
+      "raised eyebrows"
+    ],
+    [
+      "posture",
+      "reveals",
+      "confidence"
+    ],
+    [
+      "body language",
+      "is used to convey",
+      "emotions"
+    ],
+    [
+      "facial expressions",
+      "include",
+      "smiles"
+    ],
+    [
+      "understanding body language",
+      "helps navigate",
+      "social dynamics"
+    ],
+    [
+      "professional settings",
+      "use body language to project",
+      "authority"
+    ],
+    [
+      "body language",
+      "is used in",
+      "social situations"
+    ],
+    [
+      "body language",
+      "is used to signal",
+      "intentions"
+    ],
+    [
+      "romantic body language",
+      "include",
+      "touching"
+    ],
+    [
+      "body language",
+      "has impact on",
+      "social interactions"
+    ],
+    [
+      "gestures",
+      "include",
+      "waving hello"
+    ],
+    [
+      "body language",
+      "is used to build",
+      "connections"
+    ],
+    [
+      "body language",
+      "is used to improve",
+      "understanding"
+    ],
+    [
+      "eye contact",
+      "signal",
+      "engagement"
+    ],
+    [
+      "body language",
+      "is used to deepen",
+      "understanding"
+    ],
+    [
+      "body language",
+      "conveys",
+      "intentions"
+    ],
+    [
+      "posture",
+      "reveals",
+      "assertiveness"
+    ],
+    [
+      "standing straight",
+      "is associated with",
+      "assertiveness"
+    ],
+    [
+      "body language",
+      "plays crucial role in",
+      "nonverbal communication"
+    ],
+    [
+      "mirroring gestures",
+      "signal",
+      "intimacy"
+    ],
+    [
+      "body language",
+      "enhances",
+      "clarity"
+    ],
+    [
+      "furrowed brow",
+      "indicates",
+      "confusion"
+    ],
+    [
+      "body language",
+      "enhances",
+      "effectiveness"
+    ],
+    [
+      "eye contact",
+      "signal",
+      "attentiveness"
+    ],
+    [
+      "romantic body language",
+      "include",
+      "gazing"
+    ],
+    [
+      "slouching",
+      "suggests",
+      "insecurity"
+    ],
+    [
+      "avoiding eye contact",
+      "suggests",
+      "dishonesty"
+    ],
+    [
+      "body language",
+      "is used to enhance",
+      "communication skills"
+    ],
+    [
+      "facial expressions",
+      "include",
+      "frowns"
+    ],
+    [
+      "crossing arms",
+      "signal",
+      "defensiveness"
+    ],
+    [
+      "crossing arms",
+      "signal",
+      "discomfort"
+    ],
+    [
+      "body language",
+      "is a form of",
+      "communication"
+    ],
+    [
+      "avoiding eye contact",
+      "suggests",
+      "discomfort"
+    ],
+    [
+      "body language",
+      "is used to adjust",
+      "behavior"
+    ],
+    [
+      "body language",
+      "helps resolve",
+      "conflicts"
+    ],
+    [
+      "social settings",
+      "use body language to establish",
+      "rapport"
+    ],
+    [
+      "nodding",
+      "indicates",
+      "understanding"
+    ],
+    [
+      "body language",
+      "is used in",
+      "professional settings"
+    ],
+    [
+      "mirroring posture",
+      "creates",
+      "connection"
+    ],
+    [
+      "romantic body language",
+      "include",
+      "mirroring gestures"
+    ],
+    [
+      "smiles",
+      "signal",
+      "happiness"
+    ],
+    [
+      "body language",
+      "conveys",
+      "emotions"
+    ],
+    [
+      "proxemics",
+      "conveys",
+      "personal cues"
+    ],
+    [
+      "body language",
+      "is used to establish",
+      "rapport"
+    ]
+  ],
+  "edges": [
+    "is used to signal",
+    "suggests",
+    "creates",
+    "helps resolve",
+    "is a form of",
+    "is used to build",
+    "plays crucial role in",
+    "establishes",
+    "use body language to establish",
+    "conveys",
+    "use body language to build",
+    "use body language to project",
+    "is used to deepen",
+    "is used to establish",
+    "show",
+    "is used to convey",
+    "is used to enhance",
+    "is used in",
+    "include",
+    "enhances",
+    "indicates",
+    "is used to improve",
+    "helps build",
+    "has impact on",
+    "is used to adjust",
+    "is associated with",
+    "helps navigate",
+    "reveals",
+    "signal"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,111 @@
+{
+  "entities": [
+    "Frida Kahlo",
+    "Vatican",
+    "Sistine Chapel",
+    "Cubism",
+    "Creation of Adam",
+    "Impressionists",
+    "Baroque period",
+    "Claude Monet",
+    "Mona Lisa",
+    "Michelangelo",
+    "Leonardo da Vinci",
+    "Vincent van Gogh",
+    "Pablo Picasso",
+    "Water lilies",
+    "Les Demoiselles d'Avignon",
+    "Giverny",
+    "Last Judgment",
+    "Renaissance",
+    "Caravaggio",
+    "The Calling of Saint Matthew"
+  ],
+  "relations": [
+    [
+      "Sistine Chapel",
+      "located in",
+      "Vatican"
+    ],
+    [
+      "Pablo Picasso",
+      "pioneered",
+      "Cubism"
+    ],
+    [
+      "Caravaggio",
+      "created",
+      "The Calling of Saint Matthew"
+    ],
+    [
+      "Michelangelo",
+      "created",
+      "Creation of Adam"
+    ],
+    [
+      "Leonardo da Vinci",
+      "is associated with",
+      "Renaissance"
+    ],
+    [
+      "Pablo Picasso",
+      "created",
+      "Les Demoiselles d'Avignon"
+    ],
+    [
+      "Claude Monet",
+      "is part of",
+      "Impressionists"
+    ],
+    [
+      "Claude Monet",
+      "has home in",
+      "Giverny"
+    ],
+    [
+      "Michelangelo",
+      "created",
+      "Last Judgment"
+    ],
+    [
+      "Mona Lisa",
+      "is a masterpiece of",
+      "Renaissance"
+    ],
+    [
+      "Caravaggio",
+      "is associated with",
+      "Baroque period"
+    ],
+    [
+      "Leonardo da Vinci",
+      "is known for",
+      "Mona Lisa"
+    ],
+    [
+      "Claude Monet",
+      "painted",
+      "Water lilies"
+    ],
+    [
+      "Michelangelo",
+      "painted frescoes on",
+      "Sistine Chapel"
+    ]
+  ],
+  "edges": [
+    "painted",
+    "painted frescoes on",
+    "has home in",
+    "created",
+    "is associated with",
+    "is part of",
+    "located in",
+    "pioneered",
+    "is a masterpiece of",
+    "is known for"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

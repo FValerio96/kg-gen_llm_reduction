@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Sir Alexander Fleming discovered penicillin in 1928.",
+    "retrieved_context": "penicillin led to development of antibiotics. Sir Alexander Fleming discovered penicillin. Ernst Chain worked at University of Oxford. Ernst Chain led research on penicillin. Penicillium genus has antibacterial effect on Staphylococcus bacteria. penicillin improved outcomes in healthcare. penicillin treats streptococcal infections. Sir Alexander Fleming identified Penicillium genus. antibiotic-resistant bacteria result from antibiotic resistance. penicillin revolutionized treatment of bacterial infections. Howard Florey led research on penicillin. Howard Florey worked at University of Oxford. penicillin treats pneumonia. antimicrobial agents include penicillin. penicillin used during World War II. penicillin treats sepsis. penicillin is example of scientific serendipity. Sir Alexander Fleming contributed to medical history. Sir Alexander Fleming worked at St. Mary's Hospital.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Fleming was researching the properties of Staphylococcus bacteria.",
+    "retrieved_context": "penicillin treats pneumonia. penicillin revolutionized treatment of bacterial infections. Sir Alexander Fleming worked at St. Mary's Hospital. antimicrobial agents include penicillin. penicillin led to development of antibiotics. penicillin used during World War II. Penicillium genus has antibacterial effect on Staphylococcus bacteria. Sir Alexander Fleming discovered penicillin. penicillin improved outcomes in healthcare. penicillin treats streptococcal infections. penicillin treats sepsis. Sir Alexander Fleming identified Penicillium genus. penicillin is example of scientific serendipity. Ernst Chain led research on penicillin. Howard Florey led research on penicillin. antibiotic-resistant bacteria result from antibiotic resistance. Sir Alexander Fleming contributed to medical history.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Fleming observed that a mold contaminated a petri dish with Staphylococcus bacteria.",
+    "retrieved_context": "penicillin led to development of antibiotics. Sir Alexander Fleming discovered penicillin. Ernst Chain worked at University of Oxford. Ernst Chain led research on penicillin. Penicillium genus has antibacterial effect on Staphylococcus bacteria. penicillin improved outcomes in healthcare. penicillin treats streptococcal infections. Sir Alexander Fleming identified Penicillium genus. antibiotic-resistant bacteria result from antibiotic resistance. penicillin revolutionized treatment of bacterial infections. Howard Florey led research on penicillin. Howard Florey worked at University of Oxford. penicillin treats pneumonia. antimicrobial agents include penicillin. penicillin used during World War II. penicillin treats sepsis. penicillin is example of scientific serendipity. Sir Alexander Fleming contributed to medical history. Sir Alexander Fleming worked at St. Mary's Hospital.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The mold was identified as belonging to the Penicillium genus.",
+    "retrieved_context": "penicillin led to development of antibiotics. Sir Alexander Fleming discovered penicillin. Ernst Chain worked at University of Oxford. Ernst Chain led research on penicillin. Penicillium genus has antibacterial effect on Staphylococcus bacteria. penicillin improved outcomes in healthcare. penicillin treats streptococcal infections. Sir Alexander Fleming identified Penicillium genus. antibiotic-resistant bacteria result from antibiotic resistance. penicillin revolutionized treatment of bacterial infections. Howard Florey led research on penicillin. Howard Florey worked at University of Oxford. penicillin treats pneumonia. antimicrobial agents include penicillin. penicillin used during World War II. penicillin treats sepsis. penicillin is example of scientific serendipity. Sir Alexander Fleming contributed to medical history. Sir Alexander Fleming worked at St. Mary's Hospital.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The bacteria surrounding the mold were being destroyed.",
+    "retrieved_context": "penicillin treats pneumonia. penicillin revolutionized treatment of bacterial infections. antimicrobial agents include penicillin. penicillin led to development of antibiotics. penicillin used during World War II. Ernst Chain led research on penicillin. penicillin improved outcomes in healthcare. penicillin treats sepsis. penicillin treats streptococcal infections. Sir Alexander Fleming discovered penicillin. penicillin is example of scientific serendipity. Penicillium genus has antibacterial effect on Staphylococcus bacteria. Sir Alexander Fleming identified Penicillium genus. Howard Florey led research on penicillin. antibiotic-resistant bacteria result from antibiotic resistance.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Fleming hypothesized that the mold was producing a substance with antibacterial properties.",
+    "retrieved_context": "penicillin led to development of antibiotics. Sir Alexander Fleming discovered penicillin. Ernst Chain worked at University of Oxford. Ernst Chain led research on penicillin. Penicillium genus has antibacterial effect on Staphylococcus bacteria. penicillin improved outcomes in healthcare. penicillin treats streptococcal infections. Sir Alexander Fleming identified Penicillium genus. antibiotic-resistant bacteria result from antibiotic resistance. penicillin revolutionized treatment of bacterial infections. Howard Florey led research on penicillin. Howard Florey worked at University of Oxford. penicillin treats pneumonia. antimicrobial agents include penicillin. penicillin used during World War II. penicillin treats sepsis. penicillin is example of scientific serendipity. Sir Alexander Fleming contributed to medical history. Sir Alexander Fleming worked at St. Mary's Hospital.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Fleming named the substance produced by the mold as penicillin.",
+    "retrieved_context": "penicillin led to development of antibiotics. Sir Alexander Fleming discovered penicillin. Ernst Chain worked at University of Oxford. Ernst Chain led research on penicillin. Penicillium genus has antibacterial effect on Staphylococcus bacteria. penicillin improved outcomes in healthcare. penicillin treats streptococcal infections. Sir Alexander Fleming identified Penicillium genus. antibiotic-resistant bacteria result from antibiotic resistance. penicillin revolutionized treatment of bacterial infections. Howard Florey led research on penicillin. Howard Florey worked at University of Oxford. penicillin treats pneumonia. antimicrobial agents include penicillin. penicillin used during World War II. penicillin treats sepsis. penicillin is example of scientific serendipity. Sir Alexander Fleming contributed to medical history. Sir Alexander Fleming worked at St. Mary's Hospital.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Penicillin was the first antibiotic drug developed.",
+    "retrieved_context": "penicillin led to development of antibiotics. Sir Alexander Fleming discovered penicillin. Ernst Chain worked at University of Oxford. Ernst Chain led research on penicillin. Penicillium genus has antibacterial effect on Staphylococcus bacteria. penicillin improved outcomes in healthcare. penicillin treats streptococcal infections. Sir Alexander Fleming identified Penicillium genus. antibiotic-resistant bacteria result from antibiotic resistance. penicillin revolutionized treatment of bacterial infections. Howard Florey led research on penicillin. Howard Florey worked at University of Oxford. penicillin treats pneumonia. antimicrobial agents include penicillin. penicillin used during World War II. penicillin treats sepsis. penicillin is example of scientific serendipity. Sir Alexander Fleming contributed to medical history. Sir Alexander Fleming worked at St. Mary's Hospital.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Howard Florey and Ernst Chain successfully purified penicillin in the early 1940s.",
+    "retrieved_context": "penicillin led to development of antibiotics. Sir Alexander Fleming discovered penicillin. Ernst Chain worked at University of Oxford. Ernst Chain led research on penicillin. Penicillium genus has antibacterial effect on Staphylococcus bacteria. penicillin improved outcomes in healthcare. penicillin treats streptococcal infections. Sir Alexander Fleming identified Penicillium genus. antibiotic-resistant bacteria result from antibiotic resistance. penicillin revolutionized treatment of bacterial infections. Howard Florey led research on penicillin. Howard Florey worked at University of Oxford. penicillin treats pneumonia. antimicrobial agents include penicillin. penicillin used during World War II. penicillin treats sepsis. penicillin is example of scientific serendipity. Sir Alexander Fleming contributed to medical history. Sir Alexander Fleming worked at St. Mary's Hospital.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Penicillin was demonstrated to be effective in treating bacterial infections.",
+    "retrieved_context": "penicillin led to development of antibiotics. Sir Alexander Fleming discovered penicillin. Ernst Chain worked at University of Oxford. Ernst Chain led research on penicillin. Penicillium genus has antibacterial effect on Staphylococcus bacteria. penicillin improved outcomes in healthcare. penicillin treats streptococcal infections. Sir Alexander Fleming identified Penicillium genus. antibiotic-resistant bacteria result from antibiotic resistance. penicillin revolutionized treatment of bacterial infections. Howard Florey led research on penicillin. Howard Florey worked at University of Oxford. penicillin treats pneumonia. antimicrobial agents include penicillin. penicillin used during World War II. penicillin treats sepsis. penicillin is example of scientific serendipity. Sir Alexander Fleming contributed to medical history. Sir Alexander Fleming worked at St. Mary's Hospital.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The discovery of penicillin coincided with World War II.",
+    "retrieved_context": "penicillin led to development of antibiotics. Sir Alexander Fleming discovered penicillin. Ernst Chain worked at University of Oxford. Ernst Chain led research on penicillin. Penicillium genus has antibacterial effect on Staphylococcus bacteria. penicillin improved outcomes in healthcare. penicillin treats streptococcal infections. Sir Alexander Fleming identified Penicillium genus. antibiotic-resistant bacteria result from antibiotic resistance. penicillin revolutionized treatment of bacterial infections. Howard Florey led research on penicillin. Howard Florey worked at University of Oxford. penicillin treats pneumonia. antimicrobial agents include penicillin. penicillin used during World War II. penicillin treats sepsis. penicillin is example of scientific serendipity. Sir Alexander Fleming contributed to medical history. Sir Alexander Fleming worked at St. Mary's Hospital.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Penicillin played a crucial role in saving lives during the war.",
+    "retrieved_context": "penicillin treats pneumonia. penicillin revolutionized treatment of bacterial infections. Sir Alexander Fleming worked at St. Mary's Hospital. antimicrobial agents include penicillin. penicillin led to development of antibiotics. penicillin used during World War II. Ernst Chain led research on penicillin. penicillin improved outcomes in healthcare. penicillin treats sepsis. penicillin treats streptococcal infections. Sir Alexander Fleming discovered penicillin. penicillin is example of scientific serendipity. Sir Alexander Fleming identified Penicillium genus. Sir Alexander Fleming contributed to medical history. Howard Florey led research on penicillin. antibiotic-resistant bacteria result from antibiotic resistance. Ernst Chain worked at University of Oxford. Howard Florey worked at University of Oxford.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Penicillin revolutionized the treatment of bacterial infections.",
+    "retrieved_context": "penicillin led to development of antibiotics. Sir Alexander Fleming discovered penicillin. Ernst Chain worked at University of Oxford. Ernst Chain led research on penicillin. Penicillium genus has antibacterial effect on Staphylococcus bacteria. penicillin improved outcomes in healthcare. penicillin treats streptococcal infections. Sir Alexander Fleming identified Penicillium genus. antibiotic-resistant bacteria result from antibiotic resistance. penicillin revolutionized treatment of bacterial infections. Howard Florey led research on penicillin. Howard Florey worked at University of Oxford. penicillin treats pneumonia. antimicrobial agents include penicillin. penicillin used during World War II. penicillin treats sepsis. penicillin is example of scientific serendipity. Sir Alexander Fleming contributed to medical history. Sir Alexander Fleming worked at St. Mary's Hospital.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The overuse of antibiotics has led to the emergence of antibiotic-resistant bacteria.",
+    "retrieved_context": "penicillin led to development of antibiotics. Sir Alexander Fleming discovered penicillin. Ernst Chain worked at University of Oxford. Ernst Chain led research on penicillin. Penicillium genus has antibacterial effect on Staphylococcus bacteria. penicillin improved outcomes in healthcare. penicillin treats streptococcal infections. Sir Alexander Fleming identified Penicillium genus. antibiotic-resistant bacteria result from antibiotic resistance. penicillin revolutionized treatment of bacterial infections. Howard Florey led research on penicillin. Howard Florey worked at University of Oxford. penicillin treats pneumonia. antimicrobial agents include penicillin. penicillin used during World War II. penicillin treats sepsis. penicillin is example of scientific serendipity. Sir Alexander Fleming contributed to medical history. Sir Alexander Fleming worked at St. Mary's Hospital.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The rise of antibiotic resistance poses a significant challenge to global public health.",
+    "retrieved_context": "penicillin led to development of antibiotics. Sir Alexander Fleming discovered penicillin. Ernst Chain worked at University of Oxford. Ernst Chain led research on penicillin. Penicillium genus has antibacterial effect on Staphylococcus bacteria. penicillin improved outcomes in healthcare. penicillin treats streptococcal infections. Sir Alexander Fleming identified Penicillium genus. antibiotic-resistant bacteria result from antibiotic resistance. penicillin revolutionized treatment of bacterial infections. Howard Florey led research on penicillin. Howard Florey worked at University of Oxford. penicillin treats pneumonia. antimicrobial agents include penicillin. penicillin used during World War II. penicillin treats sepsis. penicillin is example of scientific serendipity. Sir Alexander Fleming contributed to medical history. Sir Alexander Fleming worked at St. Mary's Hospital.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "26.67%"
+  }
+]

@@ -1,0 +1,231 @@
+{
+  "entities": [
+    "drops",
+    "designers",
+    "acceleration",
+    "airtime",
+    "hills",
+    "wheels",
+    "track",
+    "stability",
+    "centripetal force",
+    "kinetic energy",
+    "forces",
+    "mechanical energy",
+    "potential energy",
+    "roller coaster car",
+    "turns",
+    "traction",
+    "roller coasters",
+    "loops",
+    "friction",
+    "gravitational force",
+    "velocity",
+    "energy conservation"
+  ],
+  "relations": [
+    [
+      "roller coasters",
+      "involve",
+      "forces"
+    ],
+    [
+      "velocity",
+      "is related to",
+      "speed during drops"
+    ],
+    [
+      "wheels",
+      "interact with",
+      "track"
+    ],
+    [
+      "forces",
+      "include",
+      "centripetal force"
+    ],
+    [
+      "velocity",
+      "is related to",
+      "direction during loops"
+    ],
+    [
+      "drops",
+      "are part of",
+      "roller coaster"
+    ],
+    [
+      "friction",
+      "provides",
+      "traction"
+    ],
+    [
+      "loops",
+      "are part of",
+      "roller coaster"
+    ],
+    [
+      "forces",
+      "include",
+      "friction"
+    ],
+    [
+      "roller coasters",
+      "relate to",
+      "acceleration"
+    ],
+    [
+      "roller coaster car",
+      "moves along",
+      "track"
+    ],
+    [
+      "centripetal force",
+      "is directed toward",
+      "center of circular path"
+    ],
+    [
+      "roller coasters",
+      "relate to",
+      "velocity"
+    ],
+    [
+      "mechanical energy",
+      "is sum of",
+      "potential energy"
+    ],
+    [
+      "friction",
+      "provides",
+      "stability"
+    ],
+    [
+      "acceleration",
+      "is caused by",
+      "gravitational force"
+    ],
+    [
+      "turns",
+      "are part of",
+      "roller coaster"
+    ],
+    [
+      "gravitational force",
+      "causes",
+      "acceleration"
+    ],
+    [
+      "mechanical energy",
+      "is sum of",
+      "kinetic energy"
+    ],
+    [
+      "friction",
+      "can slow down",
+      "roller coaster car"
+    ],
+    [
+      "traction",
+      "is provided by",
+      "friction"
+    ],
+    [
+      "track",
+      "influences",
+      "centripetal force"
+    ],
+    [
+      "designers",
+      "consider",
+      "balance of friction"
+    ],
+    [
+      "forces",
+      "include",
+      "gravitational force"
+    ],
+    [
+      "gravitational force",
+      "creates",
+      "airtime"
+    ],
+    [
+      "roller coasters",
+      "demonstrate",
+      "energy conservation"
+    ],
+    [
+      "hills",
+      "are part of",
+      "roller coaster"
+    ],
+    [
+      "roller coaster car",
+      "converts potential energy into",
+      "kinetic energy"
+    ],
+    [
+      "airtime",
+      "is experienced during",
+      "drops"
+    ],
+    [
+      "roller coaster car",
+      "gains",
+      "potential energy"
+    ],
+    [
+      "centripetal force",
+      "is responsible for",
+      "keeping roller coaster car on track"
+    ],
+    [
+      "acceleration",
+      "is caused by",
+      "centripetal force"
+    ],
+    [
+      "stability",
+      "is provided by",
+      "friction"
+    ],
+    [
+      "energy conservation",
+      "involves",
+      "mechanical energy"
+    ],
+    [
+      "acceleration",
+      "is caused by",
+      "friction"
+    ]
+  ],
+  "edges": [
+    "causes",
+    "interact with",
+    "is experienced during",
+    "is directed toward",
+    "is provided by",
+    "involve",
+    "influences",
+    "demonstrate",
+    "provides",
+    "is sum of",
+    "is caused by",
+    "is related to",
+    "include",
+    "consider",
+    "is responsible for",
+    "moves along",
+    "involves",
+    "converts potential energy into",
+    "relate to",
+    "gains",
+    "are part of",
+    "creates",
+    "can slow down"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

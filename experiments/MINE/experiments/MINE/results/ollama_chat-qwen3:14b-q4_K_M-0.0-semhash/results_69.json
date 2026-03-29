@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "People collect items like stamps, coins, or vintage memorabilia.",
+    "retrieved_context": "artwork provide financial security. antique furniture reflect appreciation for history. vintage cars provide financial security. collectors provide accomplishment. collectors provide adventure and exploration. collectors collect vintage memorabilia. collectors express identity. music enthusiast collect vinyl records. collectors provide fulfillment. collectors collect coins. collectors collect stamps. collectors linked to novelty and stimulation. collectors provide order and structure. collectors provide closure. antique furniture reflect appreciation for craftsmanship. collectors linked to desire for control. collectors provide wholeness and satisfaction. rare books provide financial security. music enthusiast collect concert memorabilia. collectors serve as investment. collectors linked to need for completion. collectors collect antique furniture. collectors provide predictability and stability.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Collecting can be a reflection of human nature.",
+    "retrieved_context": "artwork provide financial security. antique furniture reflect appreciation for history. vintage cars provide financial security. collectors provide accomplishment. collectors provide adventure and exploration. collectors collect vintage memorabilia. collectors express identity. music enthusiast collect vinyl records. collectors provide fulfillment. collectors collect coins. collectors collect stamps. collectors linked to novelty and stimulation. collectors provide order and structure. collectors provide closure. antique furniture reflect appreciation for craftsmanship. collectors linked to desire for control. collectors provide wholeness and satisfaction. rare books provide financial security. music enthusiast collect concert memorabilia. collectors serve as investment. collectors linked to need for completion. collectors collect antique furniture. collectors provide predictability and stability.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Collecting can trigger fond memories and emotions.",
+    "retrieved_context": "antique furniture reflect appreciation for history. collectors provide accomplishment. collectors provide adventure and exploration. collectors collect vintage memorabilia. collectors express identity. music enthusiast collect vinyl records. collectors provide fulfillment. collectors collect coins. collectors collect stamps. collectors linked to novelty and stimulation. collectors provide order and structure. collectors provide closure. antique furniture reflect appreciation for craftsmanship. collectors linked to desire for control. collectors provide wholeness and satisfaction. music enthusiast collect concert memorabilia. collectors serve as investment. collectors linked to need for completion. collectors collect antique furniture. collectors provide predictability and stability.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "A person who collects antique furniture may appreciate craftsmanship and history.",
+    "retrieved_context": "artwork provide financial security. antique furniture reflect appreciation for history. vintage cars provide financial security. collectors provide accomplishment. collectors provide adventure and exploration. collectors collect vintage memorabilia. collectors express identity. music enthusiast collect vinyl records. collectors provide fulfillment. collectors collect coins. collectors collect stamps. collectors linked to novelty and stimulation. collectors provide order and structure. collectors provide closure. antique furniture reflect appreciation for craftsmanship. collectors linked to desire for control. collectors provide wholeness and satisfaction. rare books provide financial security. music enthusiast collect concert memorabilia. collectors serve as investment. collectors collect antique furniture. collectors linked to need for completion. collectors provide predictability and stability.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Collecting allows individuals to express their identity and interests.",
+    "retrieved_context": "artwork provide financial security. antique furniture reflect appreciation for history. vintage cars provide financial security. collectors provide accomplishment. collectors provide adventure and exploration. collectors collect vintage memorabilia. collectors express identity. music enthusiast collect vinyl records. collectors provide fulfillment. collectors collect coins. collectors collect stamps. collectors linked to novelty and stimulation. collectors provide order and structure. collectors provide closure. antique furniture reflect appreciation for craftsmanship. collectors linked to desire for control. collectors provide wholeness and satisfaction. rare books provide financial security. music enthusiast collect concert memorabilia. collectors serve as investment. collectors linked to need for completion. collectors collect antique furniture. collectors provide predictability and stability.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Music enthusiasts may collect vinyl records or concert memorabilia.",
+    "retrieved_context": "artwork provide financial security. antique furniture reflect appreciation for history. vintage cars provide financial security. collectors provide accomplishment. collectors provide adventure and exploration. collectors collect vintage memorabilia. collectors express identity. music enthusiast collect vinyl records. collectors provide fulfillment. collectors collect coins. collectors collect stamps. collectors linked to novelty and stimulation. collectors provide order and structure. collectors provide closure. antique furniture reflect appreciation for craftsmanship. collectors linked to desire for control. collectors provide wholeness and satisfaction. rare books provide financial security. music enthusiast collect concert memorabilia. collectors serve as investment. collectors linked to need for completion. collectors collect antique furniture. collectors provide predictability and stability.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Collecting can provide a sense of accomplishment and fulfillment.",
+    "retrieved_context": "antique furniture reflect appreciation for history. collectors provide accomplishment. collectors provide adventure and exploration. collectors collect vintage memorabilia. collectors express identity. music enthusiast collect vinyl records. collectors provide fulfillment. collectors collect coins. collectors collect stamps. collectors linked to novelty and stimulation. collectors provide order and structure. collectors provide closure. antique furniture reflect appreciation for craftsmanship. collectors linked to desire for control. collectors provide wholeness and satisfaction. music enthusiast collect concert memorabilia. collectors serve as investment. collectors linked to need for completion. collectors collect antique furniture. collectors provide predictability and stability.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Collectors derive pride and fulfillment from completing sets or finding unique pieces.",
+    "retrieved_context": "antique furniture reflect appreciation for history. collectors provide accomplishment. collectors provide adventure and exploration. collectors collect vintage memorabilia. collectors express identity. music enthusiast collect vinyl records. collectors provide fulfillment. collectors collect coins. collectors collect stamps. collectors linked to novelty and stimulation. collectors provide order and structure. collectors provide closure. antique furniture reflect appreciation for craftsmanship. collectors linked to desire for control. collectors provide wholeness and satisfaction. music enthusiast collect concert memorabilia. collectors serve as investment. collectors linked to need for completion. collectors collect antique furniture. collectors provide predictability and stability.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Collecting can serve as a form of investment.",
+    "retrieved_context": "artwork provide financial security. antique furniture reflect appreciation for history. vintage cars provide financial security. collectors provide accomplishment. collectors provide adventure and exploration. collectors collect vintage memorabilia. collectors express identity. collectors provide fulfillment. collectors collect coins. collectors collect stamps. collectors linked to novelty and stimulation. collectors provide order and structure. collectors provide closure. antique furniture reflect appreciation for craftsmanship. collectors linked to desire for control. collectors provide wholeness and satisfaction. rare books provide financial security. collectors serve as investment. collectors linked to need for completion. collectors collect antique furniture. collectors provide predictability and stability.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Artwork, rare books, or vintage cars can appreciate in value over time.",
+    "retrieved_context": "artwork provide financial security. antique furniture reflect appreciation for history. vintage cars provide financial security. collectors provide accomplishment. collectors provide adventure and exploration. collectors collect vintage memorabilia. collectors express identity. music enthusiast collect vinyl records. collectors provide fulfillment. collectors collect coins. collectors collect stamps. collectors linked to novelty and stimulation. collectors provide order and structure. collectors provide closure. antique furniture reflect appreciation for craftsmanship. collectors linked to desire for control. collectors provide wholeness and satisfaction. rare books provide financial security. music enthusiast collect concert memorabilia. collectors serve as investment. collectors linked to need for completion. collectors collect antique furniture. collectors provide predictability and stability.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Collecting can be linked to psychological motivations and behaviors.",
+    "retrieved_context": "collectors collect vintage memorabilia. collectors express identity. antique furniture reflect appreciation for craftsmanship. collectors linked to desire for control. antique furniture reflect appreciation for history. collectors provide wholeness and satisfaction. collectors collect coins. collectors collect stamps. collectors linked to novelty and stimulation. collectors provide order and structure. collectors serve as investment. collectors linked to need for completion. collectors collect antique furniture. collectors provide fulfillment. collectors provide closure. collectors provide predictability and stability. collectors provide accomplishment. collectors provide adventure and exploration.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Collecting can satisfy the human need for completion and closure.",
+    "retrieved_context": "collectors collect vintage memorabilia. collectors express identity. antique furniture reflect appreciation for craftsmanship. collectors linked to desire for control. antique furniture reflect appreciation for history. collectors provide wholeness and satisfaction. collectors collect coins. collectors collect stamps. collectors linked to novelty and stimulation. collectors provide order and structure. collectors serve as investment. collectors linked to need for completion. collectors collect antique furniture. collectors provide fulfillment. collectors provide closure. collectors provide predictability and stability. collectors provide accomplishment. collectors provide adventure and exploration.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Collecting can offer individuals a source of novelty and excitement.",
+    "retrieved_context": "collectors collect vintage memorabilia. collectors express identity. antique furniture reflect appreciation for craftsmanship. collectors linked to desire for control. antique furniture reflect appreciation for history. collectors provide wholeness and satisfaction. collectors collect coins. collectors collect stamps. collectors linked to novelty and stimulation. collectors provide order and structure. collectors serve as investment. collectors linked to need for completion. collectors collect antique furniture. collectors provide fulfillment. collectors provide closure. collectors provide predictability and stability. collectors provide accomplishment. collectors provide adventure and exploration.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Collecting can provide a sense of adventure and exploration.",
+    "retrieved_context": "artwork provide financial security. antique furniture reflect appreciation for history. vintage cars provide financial security. collectors provide accomplishment. collectors provide adventure and exploration. collectors collect vintage memorabilia. collectors express identity. music enthusiast collect vinyl records. collectors provide fulfillment. collectors collect coins. collectors collect stamps. collectors linked to novelty and stimulation. collectors provide order and structure. collectors provide closure. antique furniture reflect appreciation for craftsmanship. collectors linked to desire for control. collectors provide wholeness and satisfaction. rare books provide financial security. music enthusiast collect concert memorabilia. collectors serve as investment. collectors linked to need for completion. collectors collect antique furniture. collectors provide predictability and stability.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Collecting serves as a meaningful and rewarding pursuit for many individuals.",
+    "retrieved_context": "antique furniture reflect appreciation for history. collectors provide accomplishment. collectors provide adventure and exploration. collectors collect vintage memorabilia. collectors express identity. music enthusiast collect vinyl records. collectors provide fulfillment. collectors collect coins. collectors collect stamps. collectors linked to novelty and stimulation. collectors provide order and structure. collectors provide closure. antique furniture reflect appreciation for craftsmanship. collectors linked to desire for control. collectors provide wholeness and satisfaction. music enthusiast collect concert memorabilia. collectors serve as investment. collectors linked to need for completion. collectors collect antique furniture. collectors provide predictability and stability.",
+    "evaluation": 1
+  },
+  {
+    "accuracy": "66.67%"
+  }
+]

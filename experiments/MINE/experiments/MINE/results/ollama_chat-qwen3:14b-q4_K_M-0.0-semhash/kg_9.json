@@ -1,0 +1,266 @@
+{
+  "entities": [
+    "cosmic phenomena",
+    "escape velocity",
+    "cosmos",
+    "light",
+    "speed of light",
+    "merger of two black holes",
+    "astronomers",
+    "nuclear fuel",
+    "Stephen Hawking",
+    "immense gravitational pull",
+    "LIGO observatory",
+    "general public",
+    "spacetime",
+    "Schwarzschild radius",
+    "quantum effects",
+    "zero volume",
+    "fundamental laws of physics",
+    "theoretical physics",
+    "Black holes",
+    "classical general relativity",
+    "gravitational pull",
+    "evaporation",
+    "scientists",
+    "mass",
+    "general relativity",
+    "physicists",
+    "star",
+    "gravitational waves",
+    "gravitational time dilation",
+    "quantum mechanics",
+    "2015",
+    "quantum gravity",
+    "holographic principle",
+    "singularity",
+    "Hawking radiation",
+    "string theory",
+    "supernova explosion",
+    "event horizon",
+    "infinite density",
+    "information paradox"
+  ],
+  "relations": [
+    [
+      "Black holes",
+      "are surrounded by",
+      "event horizon"
+    ],
+    [
+      "information paradox",
+      "raises questions about the fate of",
+      "information"
+    ],
+    [
+      "Black holes",
+      "are measured in terms of",
+      "Schwarzschild radius"
+    ],
+    [
+      "Black holes",
+      "have captivated the imagination of",
+      "scientists"
+    ],
+    [
+      "Black holes",
+      "are characterized by",
+      "immense gravitational pull"
+    ],
+    [
+      "Black holes",
+      "create",
+      "singularity"
+    ],
+    [
+      "Hawking radiation",
+      "is emitted due to",
+      "quantum effects"
+    ],
+    [
+      "gravitational waves",
+      "resulted from",
+      "merger of two black holes"
+    ],
+    [
+      "gravitational pull",
+      "warps",
+      "spacetime"
+    ],
+    [
+      "event horizon",
+      "is the point of no return beyond which nothing can escape",
+      "Black holes"
+    ],
+    [
+      "Black holes",
+      "are born from",
+      "remnants of massive stars"
+    ],
+    [
+      "Black holes",
+      "provide a testing ground for",
+      "general relativity"
+    ],
+    [
+      "Black holes",
+      "are studied to understand",
+      "cosmic phenomena"
+    ],
+    [
+      "study of Black holes",
+      "led to development of",
+      "holographic principle"
+    ],
+    [
+      "study of Black holes",
+      "led to development of",
+      "information paradox"
+    ],
+    [
+      "information paradox",
+      "questions whether",
+      "information is truly lost forever"
+    ],
+    [
+      "Hawking radiation",
+      "is emitted near",
+      "event horizon"
+    ],
+    [
+      "Black holes",
+      "have captivated the imagination of",
+      "general public"
+    ],
+    [
+      "Hawking radiation",
+      "leads to",
+      "evaporation"
+    ],
+    [
+      "Black holes",
+      "challenge understanding of",
+      "fundamental laws of physics"
+    ],
+    [
+      "LIGO observatory",
+      "discovered",
+      "2015"
+    ],
+    [
+      "Schwarzschild radius",
+      "is defined by",
+      "escape velocity equals speed of light"
+    ],
+    [
+      "star",
+      "undergoes",
+      "supernova explosion"
+    ],
+    [
+      "Black holes",
+      "inspire new ideas in",
+      "string theory"
+    ],
+    [
+      "Hawking radiation",
+      "causes",
+      "loss of mass"
+    ],
+    [
+      "holographic principle",
+      "suggests that information is encoded on",
+      "event horizon"
+    ],
+    [
+      "Black holes",
+      "inspire new ideas in",
+      "quantum mechanics"
+    ],
+    [
+      "supernova explosion",
+      "leads to formation of",
+      "Black holes"
+    ],
+    [
+      "singularity",
+      "has",
+      "zero volume"
+    ],
+    [
+      "Stephen Hawking",
+      "predicted",
+      "Hawking radiation"
+    ],
+    [
+      "immense gravitational pull",
+      "prevents escape of",
+      "light"
+    ],
+    [
+      "singularity",
+      "has",
+      "infinite density"
+    ],
+    [
+      "LIGO observatory",
+      "discovered",
+      "gravitational waves"
+    ],
+    [
+      "gravitational pull",
+      "causes",
+      "gravitational time dilation"
+    ],
+    [
+      "singularity",
+      "is located at the center of",
+      "Black holes"
+    ],
+    [
+      "Black holes",
+      "challenge understanding of",
+      "cosmos"
+    ],
+    [
+      "star",
+      "exhausts",
+      "nuclear fuel"
+    ]
+  ],
+  "edges": [
+    "causes",
+    "undergoes",
+    "have captivated the imagination of",
+    "leads to",
+    "are measured in terms of",
+    "raises questions about the fate of",
+    "has",
+    "led to development of",
+    "suggests that information is encoded on",
+    "are characterized by",
+    "is emitted near",
+    "create",
+    "is the point of no return beyond which nothing can escape",
+    "are surrounded by",
+    "are born from",
+    "resulted from",
+    "exhausts",
+    "prevents escape of",
+    "is emitted due to",
+    "is located at the center of",
+    "leads to formation of",
+    "warps",
+    "are studied to understand",
+    "predicted",
+    "provide a testing ground for",
+    "discovered",
+    "inspire new ideas in",
+    "challenge understanding of",
+    "is defined by",
+    "questions whether"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,261 @@
+{
+  "entities": [
+    "social media",
+    "sustainability of the music business model",
+    "revenue stream",
+    "future of the music industry",
+    "global audience",
+    "fair compensation",
+    "accessibility",
+    "recommendations algorithms",
+    "record labels",
+    "one-time payment",
+    "royalty system",
+    "modern era",
+    "online platforms",
+    "physical music retailers",
+    "global reach",
+    "vinyl records",
+    "styles",
+    "data and analytics",
+    "CDs",
+    "fraction of a cent",
+    "Apple Music",
+    "fan base",
+    "traditional music industry",
+    "diverse music landscape",
+    "Music streaming services",
+    "technology",
+    "emerging artists",
+    "genres",
+    "playlists",
+    "critics",
+    "Spotify",
+    "physical music formats",
+    "established artists",
+    "independent artists",
+    "music industry",
+    "personalized playlists",
+    "music sales",
+    "music discovery",
+    "low royalty rates",
+    "Pandora",
+    "audience preferences",
+    "listeners",
+    "individual tracks",
+    "artists"
+  ],
+  "relations": [
+    [
+      "traditional record sales",
+      "provided",
+      "one-time payment"
+    ],
+    [
+      "Music streaming services",
+      "allowed artists to reach",
+      "global audience"
+    ],
+    [
+      "Music streaming services",
+      "raised concerns about",
+      "sustainability of the music business model"
+    ],
+    [
+      "Music streaming services",
+      "created opportunities for",
+      "artists"
+    ],
+    [
+      "Music streaming services",
+      "provided platform for",
+      "independent artists"
+    ],
+    [
+      "Music streaming services",
+      "provided platform for",
+      "emerging artists"
+    ],
+    [
+      "Music streaming services",
+      "changed compensation model to",
+      "royalty system"
+    ],
+    [
+      "Music streaming services",
+      "increased accessibility for",
+      "listeners"
+    ],
+    [
+      "Music streaming services",
+      "facilitated",
+      "music discovery"
+    ],
+    [
+      "diverse music landscape",
+      "include",
+      "genres"
+    ],
+    [
+      "Music streaming services",
+      "created",
+      "diverse music landscape"
+    ],
+    [
+      "Music streaming services",
+      "impacted",
+      "physical music retailers"
+    ],
+    [
+      "recommendations algorithms",
+      "help listeners discover",
+      "music"
+    ],
+    [
+      "Music streaming services",
+      "include",
+      "Spotify"
+    ],
+    [
+      "social media",
+      "enabled sharing of",
+      "music"
+    ],
+    [
+      "artists",
+      "compensation depends on",
+      "fan base"
+    ],
+    [
+      "Music streaming services",
+      "democratized",
+      "music industry"
+    ],
+    [
+      "Music streaming services",
+      "provided new revenue stream for",
+      "established artists"
+    ],
+    [
+      "royalty system",
+      "pays",
+      "fraction of a cent"
+    ],
+    [
+      "Music streaming services",
+      "created opportunities for",
+      "listeners"
+    ],
+    [
+      "diverse music landscape",
+      "include",
+      "styles"
+    ],
+    [
+      "Music streaming services",
+      "have",
+      "low royalty rates"
+    ],
+    [
+      "Music streaming services",
+      "impacted",
+      "record labels"
+    ],
+    [
+      "personalized playlists",
+      "help listeners discover",
+      "music"
+    ],
+    [
+      "Music streaming services",
+      "led to decline of",
+      "physical music formats"
+    ],
+    [
+      "Music streaming services",
+      "enabled",
+      "global reach"
+    ],
+    [
+      "technology",
+      "will shape",
+      "future of the music industry"
+    ],
+    [
+      "Music streaming services",
+      "enabled access through",
+      "online platforms"
+    ],
+    [
+      "Music streaming services",
+      "led to decline of",
+      "music sales"
+    ],
+    [
+      "data and analytics",
+      "help artists understand",
+      "audience preferences"
+    ],
+    [
+      "Music streaming services",
+      "include",
+      "Pandora"
+    ],
+    [
+      "Music streaming services",
+      "revolutionized",
+      "the way people consume music"
+    ],
+    [
+      "Music streaming services",
+      "revolutionized music in",
+      "modern era"
+    ],
+    [
+      "critics",
+      "argue for",
+      "fair compensation"
+    ],
+    [
+      "Music streaming services",
+      "include",
+      "Apple Music"
+    ],
+    [
+      "Music streaming services",
+      "impacted",
+      "traditional music industry"
+    ]
+  ],
+  "edges": [
+    "have",
+    "help artists understand",
+    "argue for",
+    "led to decline of",
+    "provided platform for",
+    "raised concerns about",
+    "enabled sharing of",
+    "democratized",
+    "revolutionized",
+    "impacted",
+    "enabled access through",
+    "revolutionized music in",
+    "created",
+    "pays",
+    "will shape",
+    "help listeners discover",
+    "allowed artists to reach",
+    "provided",
+    "facilitated",
+    "include",
+    "changed compensation model to",
+    "created opportunities for",
+    "compensation depends on",
+    "increased accessibility for",
+    "enabled",
+    "provided new revenue stream for"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

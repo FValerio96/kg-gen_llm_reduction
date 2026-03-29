@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "intermittent nature of renewable energy",
+    "geothermal energy",
+    "wind power",
+    "carbon emissions",
+    "environmental impact",
+    "solar power",
+    "ecosystems",
+    "policy support",
+    "geothermal power plants",
+    "smart grid technologies",
+    "Renewable energy",
+    "ethanol",
+    "biodiesel",
+    "batteries",
+    "climate change",
+    "dams",
+    "biofuels",
+    "global energy landscape",
+    "solar tracking systems",
+    "baseload electricity",
+    "energy storage",
+    "hydropower plants",
+    "Paris Agreement",
+    "subsidies",
+    "wind turbines",
+    "pumped hydro storage",
+    "biomass power plants",
+    "carbon pricing",
+    "research and development",
+    "bioenergy",
+    "hydropower",
+    "low-carbon economy",
+    "solar panels",
+    "anaerobic digestion",
+    "organic materials",
+    "air pollution",
+    "public awareness",
+    "thin-film solar cells",
+    "reservoirs",
+    "sustainability",
+    "fossil fuels"
+  ],
+  "relations": [
+    [
+      "Renewable energy",
+      "address concerns over",
+      "climate change"
+    ],
+    [
+      "Renewable energy",
+      "address concerns over",
+      "air pollution"
+    ]
+  ],
+  "edges": [
+    "address concerns over"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

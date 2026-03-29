@@ -1,0 +1,133 @@
+{
+  "entities": [
+    "internet",
+    "social media",
+    "flat Earth",
+    "U.S. government",
+    "World Trade Center",
+    "Illuminati",
+    "United States government",
+    "controlled demolitions",
+    "prominent figures",
+    "Apollo 11 mission",
+    "global pedophile ring",
+    "Middle East",
+    "political movements",
+    "Soviet Union",
+    "Buzz Aldrin",
+    "mafia",
+    "Pentagon",
+    "Texas School Book Depository",
+    "CIA",
+    "President John F. Kennedy",
+    "Lee Harvey Oswald",
+    "moon landing",
+    "September 11, 2001 terrorist attacks",
+    "Neil Armstrong"
+  ],
+  "relations": [
+    [
+      "moon landing",
+      "believed to be staged by",
+      "United States government"
+    ],
+    [
+      "September 11, 2001 terrorist attacks",
+      "allegedly orchestrated by",
+      "U.S. government"
+    ],
+    [
+      "Lee Harvey Oswald",
+      "was located at",
+      "Texas School Book Depository"
+    ],
+    [
+      "Lee Harvey Oswald",
+      "is alleged to be a patsy for",
+      "CIA"
+    ],
+    [
+      "Neil Armstrong",
+      "participated in",
+      "Apollo 11 mission"
+    ],
+    [
+      "social media",
+      "facilitated spread of",
+      "global pedophile ring"
+    ],
+    [
+      "September 11, 2001 terrorist attacks",
+      "allegedly used as pretext for war in",
+      "Middle East"
+    ],
+    [
+      "President John F. Kennedy",
+      "was assassinated by",
+      "Lee Harvey Oswald"
+    ],
+    [
+      "Illuminati",
+      "allegedly exerts control over",
+      "celebrity deaths"
+    ],
+    [
+      "Apollo 11 mission",
+      "is part of",
+      "moon landing"
+    ],
+    [
+      "Buzz Aldrin",
+      "participated in",
+      "Apollo 11 mission"
+    ],
+    [
+      "Lee Harvey Oswald",
+      "is alleged to be a patsy for",
+      "mafia"
+    ],
+    [
+      "United States government",
+      "competed with",
+      "Soviet Union"
+    ],
+    [
+      "controlled demolitions",
+      "allegedly occurred at",
+      "World Trade Center"
+    ],
+    [
+      "internet",
+      "facilitated spread of",
+      "flat Earth"
+    ],
+    [
+      "Illuminati",
+      "allegedly exerts control over",
+      "political upheavals"
+    ],
+    [
+      "conspiracy theories",
+      "influence",
+      "political movements"
+    ]
+  ],
+  "edges": [
+    "is alleged to be a patsy for",
+    "participated in",
+    "competed with",
+    "was assassinated by",
+    "allegedly orchestrated by",
+    "allegedly occurred at",
+    "allegedly used as pretext for war in",
+    "was located at",
+    "is part of",
+    "facilitated spread of",
+    "believed to be staged by",
+    "allegedly exerts control over",
+    "influence"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

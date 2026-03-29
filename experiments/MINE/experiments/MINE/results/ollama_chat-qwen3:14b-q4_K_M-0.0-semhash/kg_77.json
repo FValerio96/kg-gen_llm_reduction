@@ -1,0 +1,89 @@
+{
+  "entities": [
+    "memory-based theory",
+    "creativity",
+    "stress",
+    "dual processing theory",
+    "fatigue",
+    "psychologists",
+    "Deja Vu",
+    "sleep deprivation",
+    "scientists",
+    "consciousness",
+    "laboratory setting",
+    "human brain",
+    "imagination"
+  ],
+  "relations": [
+    [
+      "memory-based theory",
+      "explains",
+      "Deja Vu"
+    ],
+    [
+      "Deja Vu",
+      "has intrigued",
+      "scientists"
+    ],
+    [
+      "stress",
+      "increases likelihood of",
+      "Deja Vu"
+    ],
+    [
+      "dual processing theory",
+      "explains",
+      "Deja Vu"
+    ],
+    [
+      "sleep deprivation",
+      "increases likelihood of",
+      "Deja Vu"
+    ],
+    [
+      "scientists",
+      "study",
+      "consciousness"
+    ],
+    [
+      "imagination",
+      "increases likelihood of",
+      "Deja Vu"
+    ],
+    [
+      "creativity",
+      "increases likelihood of",
+      "Deja Vu"
+    ],
+    [
+      "fatigue",
+      "increases likelihood of",
+      "Deja Vu"
+    ],
+    [
+      "Deja Vu",
+      "is difficult to study in",
+      "laboratory setting"
+    ],
+    [
+      "scientists",
+      "study",
+      "human brain"
+    ],
+    [
+      "Deja Vu",
+      "has intrigued",
+      "psychologists"
+    ]
+  ],
+  "edges": [
+    "increases likelihood of",
+    "is difficult to study in",
+    "explains",
+    "study",
+    "has intrigued"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

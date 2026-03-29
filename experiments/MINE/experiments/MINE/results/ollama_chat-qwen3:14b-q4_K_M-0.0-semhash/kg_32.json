@@ -1,0 +1,187 @@
+{
+  "entities": [
+    "Unicode",
+    "internet",
+    "cuneiform",
+    "social factors",
+    "Mesopotamia",
+    "Egypt",
+    "Jean-Fran\u00e7ois Champollion",
+    "smartphones",
+    "emojis",
+    "China",
+    "logographic scripts",
+    "record-keeping",
+    "digital writing systems",
+    "3000 BCE",
+    "augmented reality",
+    "cross-cultural understanding",
+    "hieroglyphics",
+    "accounting",
+    "Greeks",
+    "Writing systems",
+    "Latin alphabet",
+    "virtual reality",
+    "computers",
+    "human history",
+    "syllabic scripts",
+    "Sumer",
+    "technological factors",
+    "Chinese characters",
+    "pictographic symbols",
+    "ancient Near East",
+    "pictographs",
+    "emoticons",
+    "alphabet",
+    "clay tablets",
+    "cultural factors",
+    "human culture",
+    "human civilization",
+    "morphemes",
+    "digital technology",
+    "human society"
+  ],
+  "relations": [
+    [
+      "hieroglyphics",
+      "were used to record",
+      "important religious and historical texts"
+    ],
+    [
+      "Chinese characters",
+      "are part of",
+      "logographic scripts"
+    ],
+    [
+      "Writing systems",
+      "originated in",
+      "Sumer"
+    ],
+    [
+      "writing systems",
+      "influenced by",
+      "technological factors"
+    ],
+    [
+      "writing systems",
+      "have legacy in",
+      "human civilization"
+    ],
+    [
+      "cuneiform",
+      "was used for",
+      "accounting"
+    ],
+    [
+      "Unicode",
+      "facilitated",
+      "cross-cultural understanding"
+    ],
+    [
+      "alphabet",
+      "revolutionized",
+      "writing systems"
+    ],
+    [
+      "Writing systems",
+      "marks milestone in",
+      "human society"
+    ],
+    [
+      "alphabet",
+      "originated in",
+      "ancient Near East"
+    ],
+    [
+      "Greeks",
+      "developed",
+      "alphabet"
+    ],
+    [
+      "Latin alphabet",
+      "is used in",
+      "European languages"
+    ],
+    [
+      "writing systems",
+      "influenced by",
+      "social factors"
+    ],
+    [
+      "Chinese characters",
+      "represent",
+      "morphemes"
+    ],
+    [
+      "writing systems",
+      "influenced by",
+      "cultural factors"
+    ],
+    [
+      "Writing systems",
+      "is significant invention of",
+      "human history"
+    ],
+    [
+      "Jean-Fran\u00e7ois Champollion",
+      "deciphered",
+      "hieroglyphics"
+    ],
+    [
+      "Writing systems",
+      "marks milestone in",
+      "human culture"
+    ],
+    [
+      "Unicode",
+      "enabled",
+      "digital writing systems"
+    ],
+    [
+      "Writing systems",
+      "originated in",
+      "Egypt"
+    ],
+    [
+      "cuneiform",
+      "was used for",
+      "record-keeping"
+    ],
+    [
+      "Writing systems",
+      "originated in",
+      "China"
+    ],
+    [
+      "digital technology",
+      "transformed",
+      "writing systems"
+    ],
+    [
+      "cuneiform",
+      "was used for",
+      "Mesopotamia"
+    ]
+  ],
+  "edges": [
+    "revolutionized",
+    "have legacy in",
+    "was used for",
+    "transformed",
+    "developed",
+    "represent",
+    "facilitated",
+    "are part of",
+    "deciphered",
+    "marks milestone in",
+    "is used in",
+    "influenced by",
+    "originated in",
+    "enabled",
+    "is significant invention of",
+    "were used to record"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

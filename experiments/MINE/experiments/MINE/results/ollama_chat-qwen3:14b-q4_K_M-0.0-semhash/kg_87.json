@@ -1,0 +1,303 @@
+{
+  "entities": [
+    "sustainable siting",
+    "energy storage technologies",
+    "geothermal energy",
+    "solar energy",
+    "wind power",
+    "tax credits",
+    "market forces",
+    "policy support",
+    "Renewable energy sources",
+    "variability",
+    "digitalization",
+    "wind farms",
+    "geothermal heat pumps",
+    "smart grid technologies",
+    "rotor diameters",
+    "environmental impact assessments",
+    "low-carbon energy future",
+    "demand-side management",
+    "ethanol",
+    "biodiesel",
+    "land use impacts",
+    "thermal energy storage",
+    "levelized cost of electricity (LCOE)",
+    "photovoltaic cells",
+    "batteries",
+    "decarbonizing the energy sector",
+    "climate change",
+    "dams",
+    "wildlife displacement",
+    "biofuels",
+    "kinetic energy",
+    "energy security",
+    "hydropower plants",
+    "upfront costs",
+    "economic opportunities",
+    "grid infrastructure",
+    "offshore wind farms",
+    "wind turbines",
+    "pumped hydro storage",
+    "biomass power plants",
+    "reservoirs",
+    "grid modernization",
+    "bioenergy",
+    "utility-scale solar farms",
+    "enhanced geothermal systems (EGS)",
+    "renewable portfolio standards",
+    "feed-in tariffs",
+    "hydropower",
+    "intermittency",
+    "solar panels",
+    "run-of-river projects",
+    "organic materials",
+    "air pollution",
+    "geothermal power plants",
+    "environmental concerns",
+    "sustainable energy system",
+    "building designs",
+    "stakeholder engagement",
+    "water consumption",
+    "towers",
+    "fossil fuels",
+    "technological advancements"
+  ],
+  "relations": [
+    [
+      "Bioenergy",
+      "derived from",
+      "organic materials"
+    ],
+    [
+      "Renewable energy sources",
+      "create",
+      "economic opportunities"
+    ],
+    [
+      "Sustainable siting",
+      "used to minimize",
+      "environmental concerns"
+    ],
+    [
+      "Smart grid technologies",
+      "essential for",
+      "renewable energy"
+    ],
+    [
+      "Solar panels",
+      "installed in",
+      "utility-scale solar farms"
+    ],
+    [
+      "Hydropower",
+      "use",
+      "hydropower plants"
+    ],
+    [
+      "Policy support",
+      "include",
+      "renewable portfolio standards"
+    ],
+    [
+      "Renewable energy sources",
+      "enhance",
+      "energy security"
+    ],
+    [
+      "Policy support",
+      "include",
+      "feed-in tariffs"
+    ],
+    [
+      "Environmental concerns",
+      "include",
+      "land use impacts"
+    ],
+    [
+      "Geothermal energy",
+      "use",
+      "geothermal power plants"
+    ],
+    [
+      "Levelized cost of electricity (LCOE)",
+      "competitive with",
+      "fossil fuels"
+    ],
+    [
+      "Renewable energy sources",
+      "help in",
+      "decarbonizing the energy sector"
+    ],
+    [
+      "Energy storage technologies",
+      "used to store",
+      "renewable energy"
+    ],
+    [
+      "Renewable energy sources",
+      "contribute to",
+      "low-carbon energy future"
+    ],
+    [
+      "Renewable energy sources",
+      "transition towards",
+      "sustainable energy system"
+    ],
+    [
+      "Renewable energy sources",
+      "require",
+      "demand-side management"
+    ],
+    [
+      "Renewable energy sources",
+      "influenced by",
+      "market forces"
+    ],
+    [
+      "Renewable energy sources",
+      "require",
+      "grid infrastructure"
+    ],
+    [
+      "Environmental concerns",
+      "include",
+      "water consumption"
+    ],
+    [
+      "Environmental concerns",
+      "include",
+      "wildlife displacement"
+    ],
+    [
+      "Renewable energy sources",
+      "combat",
+      "climate change"
+    ],
+    [
+      "Solar energy",
+      "use",
+      "photovoltaic cells"
+    ],
+    [
+      "Environmental impact assessments",
+      "used to minimize",
+      "environmental concerns"
+    ],
+    [
+      "Geothermal power plants",
+      "tap into",
+      "underground reservoirs of hot water or steam"
+    ],
+    [
+      "Solar panels",
+      "integrated into",
+      "building designs"
+    ],
+    [
+      "Wind power",
+      "face challenge of",
+      "variability"
+    ],
+    [
+      "Wind farms",
+      "include",
+      "wind turbines"
+    ],
+    [
+      "Wind power",
+      "use",
+      "wind turbines"
+    ],
+    [
+      "Grid modernization",
+      "essential for",
+      "renewable energy"
+    ],
+    [
+      "Renewable energy sources",
+      "supported by",
+      "policy support"
+    ],
+    [
+      "Wind power",
+      "convert",
+      "kinetic energy of wind into electricity"
+    ],
+    [
+      "Policy support",
+      "include",
+      "tax credits"
+    ],
+    [
+      "Renewable energy sources",
+      "reduce",
+      "air pollution"
+    ],
+    [
+      "Solar energy",
+      "harness",
+      "sunlight"
+    ],
+    [
+      "Renewable energy sources",
+      "face challenge of",
+      "upfront costs"
+    ],
+    [
+      "Hydropower plants",
+      "harness",
+      "flowing water"
+    ],
+    [
+      "Renewable energy sources",
+      "reduce dependence on",
+      "fossil fuels"
+    ],
+    [
+      "Renewable energy sources",
+      "require",
+      "digitalization"
+    ],
+    [
+      "Solar energy",
+      "face challenge of",
+      "intermittency"
+    ],
+    [
+      "Renewable energy sources",
+      "driven by",
+      "technological advancements"
+    ]
+  ],
+  "edges": [
+    "tap into",
+    "combat",
+    "supported by",
+    "essential for",
+    "competitive with",
+    "contribute to",
+    "installed in",
+    "create",
+    "enhance",
+    "derived from",
+    "harness",
+    "used to store",
+    "reduce",
+    "convert",
+    "used to minimize",
+    "require",
+    "use",
+    "include",
+    "influenced by",
+    "driven by",
+    "face challenge of",
+    "help in",
+    "reduce dependence on",
+    "integrated into",
+    "transition towards"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

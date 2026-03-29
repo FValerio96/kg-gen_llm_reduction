@@ -1,0 +1,190 @@
+{
+  "entities": [
+    "local economies",
+    "positive change",
+    "endorsements",
+    "countries",
+    "failure",
+    "injustice",
+    "sporting events",
+    "sponsors",
+    "male-dominated sports",
+    "fans",
+    "billions of dollars",
+    "gender equality",
+    "society",
+    "competition",
+    "fair play",
+    "discipline",
+    "camaraderie",
+    "World Cup",
+    "values",
+    "women",
+    "Sports",
+    "sports-related products and services",
+    "life skills",
+    "social change",
+    "community",
+    "resilience",
+    "culture",
+    "success",
+    "global economy",
+    "Olympics",
+    "sports industry",
+    "teams",
+    "soccer",
+    "economic impact",
+    "athletes",
+    "jobs",
+    "tourism",
+    "perseverance",
+    "inclusivity",
+    "teamwork",
+    "stereotypes",
+    "host cities",
+    "revenue",
+    "social justice",
+    "discrimination"
+  ],
+  "relations": [
+    [
+      "Sports",
+      "have economic impact on",
+      "culture"
+    ],
+    [
+      "Sports",
+      "unite",
+      "community"
+    ],
+    [
+      "Sports",
+      "advocate for",
+      "social justice"
+    ],
+    [
+      "Sports",
+      "influence",
+      "culture"
+    ],
+    [
+      "Sports",
+      "promote",
+      "positive change"
+    ],
+    [
+      "Sports",
+      "have economic impact on",
+      "society"
+    ],
+    [
+      "Sporting events",
+      "generate revenue for",
+      "host cities"
+    ],
+    [
+      "Sporting events",
+      "generate revenue for",
+      "countries"
+    ],
+    [
+      "Sports",
+      "shape",
+      "culture"
+    ],
+    [
+      "Sports",
+      "teach",
+      "teamwork"
+    ],
+    [
+      "Sports",
+      "teach",
+      "life skills"
+    ],
+    [
+      "Sports industry",
+      "contribute to",
+      "global economy"
+    ],
+    [
+      "Sports",
+      "teach",
+      "resilience"
+    ],
+    [
+      "Sports",
+      "bring together",
+      "fans"
+    ],
+    [
+      "Sports",
+      "teach",
+      "perseverance"
+    ],
+    [
+      "Sports-related products and services",
+      "generate",
+      "billions of dollars"
+    ],
+    [
+      "Sports",
+      "promote",
+      "values"
+    ],
+    [
+      "Sports",
+      "promote",
+      "social change"
+    ],
+    [
+      "Sports teams",
+      "attract",
+      "sponsors"
+    ],
+    [
+      "Athletes",
+      "attract",
+      "endorsements"
+    ],
+    [
+      "Sports",
+      "promote",
+      "gender equality"
+    ],
+    [
+      "Sports",
+      "foster",
+      "community"
+    ],
+    [
+      "Sports",
+      "promote",
+      "inclusivity"
+    ],
+    [
+      "Sports",
+      "challenge",
+      "stereotypes"
+    ]
+  ],
+  "edges": [
+    "foster",
+    "contribute to",
+    "unite",
+    "promote",
+    "bring together",
+    "advocate for",
+    "challenge",
+    "generate revenue for",
+    "influence",
+    "attract",
+    "teach",
+    "generate",
+    "have economic impact on",
+    "shape"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

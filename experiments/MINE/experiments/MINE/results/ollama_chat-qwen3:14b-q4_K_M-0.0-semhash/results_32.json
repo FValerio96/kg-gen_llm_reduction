@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Writing allows us to record and communicate information across time and space.",
+    "retrieved_context": "digital technology transformed writing systems. Writing systems originated in China. Writing systems originated in Egypt. writing systems influenced by cultural factors. writing systems influenced by social factors. cuneiform was used for record-keeping. Writing systems marks milestone in human society. Unicode facilitated cross-cultural understanding. Writing systems originated in Sumer. Greeks developed alphabet. Writing systems marks milestone in human culture. Writing systems is significant invention of human history. writing systems influenced by technological factors. writing systems have legacy in human civilization. cuneiform was used for accounting. alphabet revolutionized writing systems. alphabet originated in ancient Near East. cuneiform was used for Mesopotamia. Unicode enabled digital writing systems.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The development of writing systems is a crucial milestone in human culture and society.",
+    "retrieved_context": "digital technology transformed writing systems. Writing systems originated in China. alphabet originated in ancient Near East. Writing systems marks milestone in human society. writing systems influenced by cultural factors. Unicode facilitated cross-cultural understanding. Writing systems originated in Sumer. Greeks developed alphabet. writing systems have legacy in human civilization. Writing systems marks milestone in human culture. Unicode enabled digital writing systems. Writing systems is significant invention of human history. Writing systems originated in Egypt. writing systems influenced by social factors. writing systems influenced by technological factors. alphabet revolutionized writing systems.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Early writing systems were primarily pictographic, with symbols representing objects, ideas, or sounds.",
+    "retrieved_context": "digital technology transformed writing systems. Writing systems originated in China. Jean-Fran\u00e7ois Champollion deciphered hieroglyphics. Writing systems originated in Egypt. writing systems influenced by cultural factors. hieroglyphics were used to record important religious and historical texts. writing systems influenced by social factors. cuneiform was used for record-keeping. Writing systems marks milestone in human society. Unicode facilitated cross-cultural understanding. Writing systems originated in Sumer. Greeks developed alphabet. Writing systems marks milestone in human culture. Writing systems is significant invention of human history. writing systems influenced by technological factors. writing systems have legacy in human civilization. alphabet revolutionized writing systems. cuneiform was used for accounting. alphabet originated in ancient Near East. cuneiform was used for Mesopotamia. Unicode enabled digital writing systems.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Cuneiform was used by the ancient Sumerians in Mesopotamia for accounting and record-keeping.",
+    "retrieved_context": "Writing systems originated in China. alphabet originated in ancient Near East. Writing systems marks milestone in human society. alphabet revolutionized writing systems. Unicode facilitated cross-cultural understanding. cuneiform was used for Mesopotamia. Writing systems originated in Sumer. Greeks developed alphabet. Unicode enabled digital writing systems. Writing systems marks milestone in human culture. Writing systems is significant invention of human history. Writing systems originated in Egypt. cuneiform was used for accounting. cuneiform was used for record-keeping.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Hieroglyphics in ancient Egypt were used to record important religious and historical texts.",
+    "retrieved_context": "Writing systems originated in China. alphabet originated in ancient Near East. Writing systems marks milestone in human society. Jean-Fran\u00e7ois Champollion deciphered hieroglyphics. Writing systems originated in Sumer. cuneiform was used for Mesopotamia. Greeks developed alphabet. Writing systems marks milestone in human culture. hieroglyphics were used to record important religious and historical texts. cuneiform was used for accounting. Writing systems originated in Egypt. Writing systems is significant invention of human history. alphabet revolutionized writing systems. cuneiform was used for record-keeping.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Chinese characters are complex symbols representing words or morphemes.",
+    "retrieved_context": "Chinese characters are part of logographic scripts. digital technology transformed writing systems. alphabet originated in ancient Near East. Chinese characters represent morphemes. alphabet revolutionized writing systems. Unicode facilitated cross-cultural understanding. writing systems influenced by cultural factors. Jean-Fran\u00e7ois Champollion deciphered hieroglyphics. Greeks developed alphabet. Unicode enabled digital writing systems. hieroglyphics were used to record important religious and historical texts. writing systems influenced by social factors. writing systems influenced by technological factors. writing systems have legacy in human civilization.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The alphabet introduced a more efficient method of representing speech sounds.",
+    "retrieved_context": "digital technology transformed writing systems. Writing systems originated in China. Jean-Fran\u00e7ois Champollion deciphered hieroglyphics. Latin alphabet is used in European languages. Writing systems originated in Egypt. writing systems influenced by cultural factors. hieroglyphics were used to record important religious and historical texts. writing systems influenced by social factors. Writing systems marks milestone in human society. Unicode facilitated cross-cultural understanding. Writing systems originated in Sumer. Greeks developed alphabet. Writing systems marks milestone in human culture. Writing systems is significant invention of human history. writing systems influenced by technological factors. alphabet revolutionized writing systems. writing systems have legacy in human civilization. alphabet originated in ancient Near East. Unicode enabled digital writing systems.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The spread of the Greek alphabet laid the foundation for many modern writing systems.",
+    "retrieved_context": "digital technology transformed writing systems. Writing systems originated in China. Jean-Fran\u00e7ois Champollion deciphered hieroglyphics. Latin alphabet is used in European languages. Writing systems originated in Egypt. writing systems influenced by cultural factors. hieroglyphics were used to record important religious and historical texts. writing systems influenced by social factors. Writing systems marks milestone in human society. Unicode facilitated cross-cultural understanding. Writing systems originated in Sumer. Greeks developed alphabet. Writing systems marks milestone in human culture. Writing systems is significant invention of human history. writing systems influenced by technological factors. writing systems have legacy in human civilization. alphabet revolutionized writing systems. alphabet originated in ancient Near East. Unicode enabled digital writing systems.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Writing systems are influenced by cultural, technological, and social factors.",
+    "retrieved_context": "digital technology transformed writing systems. Writing systems originated in China. alphabet originated in ancient Near East. Writing systems marks milestone in human society. writing systems influenced by cultural factors. Unicode facilitated cross-cultural understanding. Writing systems originated in Sumer. Greeks developed alphabet. writing systems have legacy in human civilization. Writing systems marks milestone in human culture. Unicode enabled digital writing systems. Writing systems is significant invention of human history. Writing systems originated in Egypt. writing systems influenced by social factors. writing systems influenced by technological factors. alphabet revolutionized writing systems.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Digital technology has transformed the way we write and communicate.",
+    "retrieved_context": "digital technology transformed writing systems. Writing systems originated in China. alphabet originated in ancient Near East. Writing systems marks milestone in human society. writing systems influenced by cultural factors. Unicode facilitated cross-cultural understanding. Writing systems originated in Sumer. Greeks developed alphabet. writing systems have legacy in human civilization. Unicode enabled digital writing systems. Writing systems marks milestone in human culture. writing systems influenced by social factors. Writing systems is significant invention of human history. Writing systems originated in Egypt. writing systems influenced by technological factors. alphabet revolutionized writing systems.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Unicode facilitates the global exchange of written texts in multiple languages and scripts.",
+    "retrieved_context": "digital technology transformed writing systems. Writing systems originated in China. alphabet originated in ancient Near East. Writing systems marks milestone in human society. Unicode facilitated cross-cultural understanding. writing systems influenced by cultural factors. Writing systems originated in Sumer. Greeks developed alphabet. Unicode enabled digital writing systems. Writing systems marks milestone in human culture. Latin alphabet is used in European languages. writing systems have legacy in human civilization. Writing systems is significant invention of human history. Writing systems originated in Egypt. writing systems influenced by social factors. writing systems influenced by technological factors. alphabet revolutionized writing systems.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "New forms of communication are emerging in response to the changing needs of society.",
+    "retrieved_context": "digital technology transformed writing systems. Writing systems originated in China. alphabet originated in ancient Near East. Writing systems marks milestone in human society. writing systems influenced by cultural factors. Unicode facilitated cross-cultural understanding. Writing systems originated in Sumer. Greeks developed alphabet. writing systems have legacy in human civilization. Writing systems marks milestone in human culture. Unicode enabled digital writing systems. Writing systems is significant invention of human history. Writing systems originated in Egypt. writing systems influenced by social factors. writing systems influenced by technological factors. alphabet revolutionized writing systems.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Writing systems have played a crucial role in shaping human civilization and culture.",
+    "retrieved_context": "digital technology transformed writing systems. Writing systems originated in China. alphabet originated in ancient Near East. Writing systems marks milestone in human society. writing systems influenced by cultural factors. Unicode facilitated cross-cultural understanding. Writing systems originated in Sumer. Greeks developed alphabet. writing systems have legacy in human civilization. Writing systems marks milestone in human culture. Unicode enabled digital writing systems. Writing systems is significant invention of human history. Writing systems originated in Egypt. writing systems influenced by social factors. writing systems influenced by technological factors. alphabet revolutionized writing systems.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Writing systems have evolved to meet the diverse needs of human communication.",
+    "retrieved_context": "digital technology transformed writing systems. Writing systems originated in China. alphabet originated in ancient Near East. Writing systems marks milestone in human society. writing systems influenced by cultural factors. Unicode facilitated cross-cultural understanding. Writing systems originated in Sumer. Greeks developed alphabet. writing systems have legacy in human civilization. Writing systems marks milestone in human culture. Unicode enabled digital writing systems. Writing systems is significant invention of human history. Writing systems originated in Egypt. writing systems influenced by social factors. writing systems influenced by technological factors. alphabet revolutionized writing systems.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The legacy of ancient writing systems reminds us of the enduring power of words.",
+    "retrieved_context": "digital technology transformed writing systems. Writing systems originated in China. Jean-Fran\u00e7ois Champollion deciphered hieroglyphics. Writing systems originated in Egypt. writing systems influenced by cultural factors. hieroglyphics were used to record important religious and historical texts. writing systems influenced by social factors. cuneiform was used for record-keeping. Writing systems marks milestone in human society. Unicode facilitated cross-cultural understanding. Writing systems originated in Sumer. Greeks developed alphabet. Writing systems marks milestone in human culture. Writing systems is significant invention of human history. writing systems influenced by technological factors. writing systems have legacy in human civilization. alphabet revolutionized writing systems. cuneiform was used for accounting. alphabet originated in ancient Near East. cuneiform was used for Mesopotamia. Unicode enabled digital writing systems.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "40.00%"
+  }
+]

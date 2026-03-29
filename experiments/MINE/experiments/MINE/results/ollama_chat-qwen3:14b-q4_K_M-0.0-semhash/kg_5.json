@@ -1,0 +1,304 @@
+{
+  "entities": [
+    "sustainable future",
+    "environment",
+    "incentives",
+    "apples",
+    "bee habitats",
+    "habitat loss",
+    "sustainable farming practices",
+    "food crops",
+    "bee-friendly flowers",
+    "wildlife species",
+    "farmers",
+    "pesticide use",
+    "economic value",
+    "biodiversity",
+    "ecosystem stability",
+    "climate change",
+    "legislation",
+    "cherries",
+    "nectar",
+    "agricultural produce",
+    "blueberries",
+    "nesting sites",
+    "agriculture",
+    "genetic diversity",
+    "policymakers",
+    "governments",
+    "almonds",
+    "natural ecosystems",
+    "native species",
+    "production costs",
+    "lower yields",
+    "bees",
+    "pollen",
+    "wild plants",
+    "hand pollination",
+    "cross-pollination",
+    "food security",
+    "harmful pesticides",
+    "diseases",
+    "pollination",
+    "conservation efforts"
+  ],
+  "relations": [
+    [
+      "governments",
+      "promote",
+      "bee conservation"
+    ],
+    [
+      "bees",
+      "play a role in",
+      "agriculture"
+    ],
+    [
+      "decline of bee populations",
+      "threaten",
+      "natural ecosystems"
+    ],
+    [
+      "bees",
+      "help maintain",
+      "biodiversity"
+    ],
+    [
+      "vegetables",
+      "are part of",
+      "food crops"
+    ],
+    [
+      "bees",
+      "are",
+      "pollinators"
+    ],
+    [
+      "cherries",
+      "depend on",
+      "bees"
+    ],
+    [
+      "native species",
+      "are part of",
+      "wild plants"
+    ],
+    [
+      "diseases",
+      "contribute to",
+      "decline of bee populations"
+    ],
+    [
+      "sustainable farming practices",
+      "contribute to",
+      "sustainable future"
+    ],
+    [
+      "blueberries",
+      "depend on",
+      "bees"
+    ],
+    [
+      "pollination",
+      "involves",
+      "pollen transfer"
+    ],
+    [
+      "conservation efforts",
+      "aim to",
+      "promote sustainable farming practices"
+    ],
+    [
+      "bees",
+      "pollinate",
+      "almonds"
+    ],
+    [
+      "bees",
+      "help maintain",
+      "ecosystem stability"
+    ],
+    [
+      "farmers",
+      "plant",
+      "bee-friendly flowers"
+    ],
+    [
+      "policymakers",
+      "promote",
+      "bee conservation"
+    ],
+    [
+      "pesticide use",
+      "contribute to",
+      "decline of bee populations"
+    ],
+    [
+      "conservation efforts",
+      "aim to",
+      "reduce pesticide use"
+    ],
+    [
+      "conservation efforts",
+      "contribute to",
+      "sustainable future"
+    ],
+    [
+      "bees",
+      "pollinate",
+      "cherries"
+    ],
+    [
+      "bees",
+      "pollinate",
+      "food crops"
+    ],
+    [
+      "wild plants",
+      "rely on",
+      "bees"
+    ],
+    [
+      "nuts",
+      "are part of",
+      "food crops"
+    ],
+    [
+      "farmers",
+      "provide",
+      "nesting sites"
+    ],
+    [
+      "bees",
+      "pollinate",
+      "apples"
+    ],
+    [
+      "farmers",
+      "avoid",
+      "harmful pesticides"
+    ],
+    [
+      "apples",
+      "depend on",
+      "bees"
+    ],
+    [
+      "bees",
+      "maintain",
+      "natural ecosystems"
+    ],
+    [
+      "fruits",
+      "are part of",
+      "food crops"
+    ],
+    [
+      "bees",
+      "facilitate",
+      "cross-pollination"
+    ],
+    [
+      "conservation efforts",
+      "aim to",
+      "protect bee habitats"
+    ],
+    [
+      "bee conservation",
+      "contribute to",
+      "environment"
+    ],
+    [
+      "governments",
+      "use",
+      "legislation"
+    ],
+    [
+      "bees",
+      "pollinate",
+      "blueberries"
+    ],
+    [
+      "almonds",
+      "depend on",
+      "bees"
+    ],
+    [
+      "decline of bee populations",
+      "threaten",
+      "food security"
+    ],
+    [
+      "policymakers",
+      "use",
+      "incentives"
+    ],
+    [
+      "habitat loss",
+      "contribute to",
+      "decline of bee populations"
+    ],
+    [
+      "bees",
+      "collect",
+      "nectar"
+    ],
+    [
+      "bee pollination services",
+      "have",
+      "economic value"
+    ],
+    [
+      "bees",
+      "are essential for",
+      "wildlife species"
+    ],
+    [
+      "crops",
+      "require",
+      "hand pollination"
+    ],
+    [
+      "climate change",
+      "contribute to",
+      "decline of bee populations"
+    ],
+    [
+      "bees",
+      "collect",
+      "pollen"
+    ],
+    [
+      "bees",
+      "pollinate",
+      "plants"
+    ]
+  ],
+  "edges": [
+    "have",
+    "aim to",
+    "threaten",
+    "help maintain",
+    "contribute to",
+    "rely on",
+    "play a role in",
+    "promote",
+    "are",
+    "facilitate",
+    "avoid",
+    "provide",
+    "collect",
+    "require",
+    "are essential for",
+    "plant",
+    "use",
+    "pollinate",
+    "maintain",
+    "involves",
+    "are part of",
+    "depend on"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

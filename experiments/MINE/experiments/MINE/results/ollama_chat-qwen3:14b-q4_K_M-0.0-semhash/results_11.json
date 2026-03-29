@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Magic tricks captivate audiences for centuries.",
+    "retrieved_context": "David Copperfield pushed boundaries of illusion. 20th century used innovative techniques. modern era incorporates comedy. modern era incorporates suspense. Middle Ages associated with witchcraft. Middle Ages associated with the occult. Penn & Teller pushed boundaries of illusion. ancient Greece incorporated storytelling. Harry Houdini revolutionized death-defying stunts. Middle Ages used cloaks. Middle Ages used crystal balls. Middle Ages used wands. 20th century used technology. modern era incorporates drama.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Magic tricks defy logic and challenge perceptions of reality.",
+    "retrieved_context": "David Copperfield pushed boundaries of illusion. modern era incorporates comedy. 20th century used innovative techniques. modern era incorporates suspense. Middle Ages associated with witchcraft. Middle Ages associated with the occult. Penn & Teller pushed boundaries of illusion. ancient Greece incorporated storytelling. Harry Houdini revolutionized death-defying stunts. Middle Ages used cloaks. Middle Ages used crystal balls. Middle Ages used wands. 20th century used technology. Jean Eug\u00e8ne Robert-Houdin revolutionized daring escapes. modern era incorporates drama.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Magic tricks date back to ancient times.",
+    "retrieved_context": "David Copperfield pushed boundaries of illusion. 20th century used innovative techniques. ancient Egypt used sleight of hand. ancient Egypt used misdirection. ancient Egypt used cups. Middle Ages associated with witchcraft. Middle Ages associated with the occult. Penn & Teller pushed boundaries of illusion. ancient Egypt used balls. Harry Houdini revolutionized death-defying stunts. Middle Ages used cloaks. Middle Ages used crystal balls. Middle Ages used wands. 20th century used technology. ancient Rome incorporated theatrics. ancient Egypt used religious ceremonies.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Illusions and sleight of hand entertain and mystify people.",
+    "retrieved_context": "David Copperfield pushed boundaries of illusion. modern era incorporates comedy. ancient Egypt used sleight of hand. ancient Egypt used misdirection. modern era incorporates suspense. Middle Ages associated with witchcraft. Middle Ages associated with the occult. Penn & Teller pushed boundaries of illusion. ancient Egypt used balls. ancient Greece incorporated storytelling. Harry Houdini revolutionized death-defying stunts. Middle Ages used cloaks. Middle Ages used crystal balls. Middle Ages used wands. ancient Egypt used cups. ancient Egypt used religious ceremonies. modern era incorporates drama.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Ancient Egypt has early records of magic tricks.",
+    "retrieved_context": "20th century used innovative techniques. ancient Egypt used sleight of hand. ancient Egypt used misdirection. ancient Egypt used cups. ancient Egypt used balls. Middle Ages associated with witchcraft. Middle Ages associated with the occult. ancient Greece incorporated storytelling. Harry Houdini revolutionized death-defying stunts. Middle Ages used cloaks. Middle Ages used crystal balls. ancient Rome incorporated theatrics. Middle Ages used wands. ancient Egypt used religious ceremonies. 20th century used technology.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Magicians in ancient Egypt used sleight of hand and misdirection.",
+    "retrieved_context": "David Copperfield pushed boundaries of illusion. ancient Egypt used sleight of hand. ancient Egypt used misdirection. ancient Egypt used cups. ancient Egypt used balls. Middle Ages associated with witchcraft. Middle Ages associated with the occult. Penn & Teller pushed boundaries of illusion. Harry Houdini revolutionized death-defying stunts. Middle Ages used cloaks. Middle Ages used crystal balls. Middle Ages used wands. ancient Rome incorporated theatrics. ancient Egypt used religious ceremonies.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Magic tricks were used in religious ceremonies in ancient Egypt.",
+    "retrieved_context": "20th century used innovative techniques. ancient Egypt used sleight of hand. ancient Egypt used misdirection. ancient Egypt used cups. ancient Egypt used balls. Middle Ages associated with witchcraft. Middle Ages associated with the occult. Harry Houdini revolutionized death-defying stunts. Middle Ages used cloaks. Middle Ages used crystal balls. Middle Ages used wands. 20th century used technology. ancient Egypt used religious ceremonies. ancient Rome incorporated theatrics.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Ancient Egyptians used props like cups and balls in magic tricks.",
+    "retrieved_context": "20th century used innovative techniques. ancient Egypt used sleight of hand. ancient Egypt used misdirection. ancient Egypt used cups. ancient Egypt used balls. Middle Ages associated with witchcraft. Middle Ages associated with the occult. ancient Greece incorporated storytelling. Middle Ages used cloaks. Middle Ages used crystal balls. ancient Rome incorporated theatrics. Middle Ages used wands. ancient Egypt used religious ceremonies. 20th century used technology.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Magicians in ancient Greece and Rome incorporated storytelling into performances.",
+    "retrieved_context": "Renaissance period incorporated science. David Copperfield pushed boundaries of illusion. ancient Egypt used sleight of hand. ancient Egypt used misdirection. Middle Ages associated with witchcraft. Middle Ages associated with the occult. Penn & Teller pushed boundaries of illusion. ancient Greece incorporated storytelling. ancient Egypt used balls. Middle Ages used cloaks. Middle Ages used crystal balls. ancient Rome incorporated theatrics. Middle Ages used wands. ancient Egypt used cups. ancient Egypt used religious ceremonies. Renaissance period incorporated mathematics.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Magicians in ancient Greece and Rome performed in public squares.",
+    "retrieved_context": "Renaissance period incorporated science. David Copperfield pushed boundaries of illusion. modern era incorporates comedy. modern era incorporates drama. ancient Egypt used sleight of hand. ancient Egypt used misdirection. modern era incorporates suspense. ancient Egypt used balls. Penn & Teller pushed boundaries of illusion. ancient Greece incorporated storytelling. ancient Rome incorporated theatrics. Jean Eug\u00e8ne Robert-Houdin revolutionized daring escapes. ancient Egypt used cups. ancient Egypt used religious ceremonies. Renaissance period incorporated mathematics.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Magic tricks in the Middle Ages had a mysterious and mystical quality.",
+    "retrieved_context": "Renaissance period incorporated science. David Copperfield pushed boundaries of illusion. 20th century used innovative techniques. modern era incorporates comedy. modern era incorporates drama. modern era incorporates suspense. Middle Ages associated with witchcraft. Middle Ages associated with the occult. Penn & Teller pushed boundaries of illusion. Middle Ages used cloaks. Middle Ages used crystal balls. Middle Ages used wands. 20th century used technology. ancient Rome incorporated theatrics. Renaissance period incorporated mathematics.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Magicians in the Middle Ages were associated with witchcraft and the occult.",
+    "retrieved_context": "Renaissance period incorporated science. David Copperfield pushed boundaries of illusion. ancient Egypt used sleight of hand. ancient Egypt used misdirection. Middle Ages associated with witchcraft. Middle Ages associated with the occult. Penn & Teller pushed boundaries of illusion. ancient Egypt used balls. 19th century popularized elaborate props. Middle Ages used cloaks. Middle Ages used crystal balls. Middle Ages used wands. ancient Egypt used cups. ancient Egypt used religious ceremonies. Renaissance period incorporated mathematics. 19th century popularized stage effects.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Props like wands and crystal balls were common in magic performances in the Middle Ages.",
+    "retrieved_context": "Renaissance period incorporated science. modern era incorporates comedy. modern era incorporates drama. ancient Egypt used sleight of hand. ancient Egypt used misdirection. modern era incorporates suspense. Middle Ages associated with witchcraft. Middle Ages associated with the occult. ancient Egypt used balls. Middle Ages used cloaks. Middle Ages used crystal balls. Middle Ages used wands. ancient Egypt used cups. ancient Egypt used religious ceremonies. Renaissance period incorporated mathematics.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The Renaissance period saw a resurgence of interest in magic tricks.",
+    "retrieved_context": "Renaissance period incorporated science. modern era incorporates comedy. modern era incorporates drama. 20th century used innovative techniques. David Copperfield pushed boundaries of illusion. modern era incorporates suspense. Middle Ages associated with witchcraft. Middle Ages associated with the occult. Penn & Teller pushed boundaries of illusion. 19th century popularized elaborate props. Middle Ages used cloaks. Middle Ages used crystal balls. Middle Ages used wands. 20th century used technology. Renaissance period incorporated mathematics. 19th century popularized stage effects.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Magicians in the Renaissance used science and mathematics in their performances.",
+    "retrieved_context": "John Dee used geometry. Renaissance period incorporated science. David Copperfield pushed boundaries of illusion. Middle Ages associated with witchcraft. Middle Ages associated with the occult. Penn & Teller pushed boundaries of illusion. Girolamo Cardano used optics. Middle Ages used cloaks. Middle Ages used crystal balls. Middle Ages used wands. Jean Eug\u00e8ne Robert-Houdin revolutionized daring escapes. John Dee used optics. Girolamo Cardano used geometry. Renaissance period incorporated mathematics.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "26.67%"
+  }
+]

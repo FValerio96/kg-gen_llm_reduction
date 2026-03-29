@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Space exploration is a fascinating and groundbreaking endeavor.",
+    "retrieved_context": "Perseverance rover landed on Mars. Future missions planned to explore Outer planets. Space tourism involves Suborbital spaceflights. Blue Origin offers Suborbital spaceflights. NASA operates Perseverance rover. Virgin Galactic offers Suborbital spaceflights. Neil Armstrong walked on the moon Apollo 11. Space Exploration includes Future. Mars rovers launched to study other planets. Apollo 11 part of Apollo missions. Perseverance rover conducts experiments to search for signs of past life. Voyager missions launched to study other planets. Space race involved Soviet Union. Future missions focus on searching for Habitable exoplanets. Space Exploration includes Past. Space Exploration includes Present. Space race involved United States. Buzz Aldrin walked on the moon Apollo 11. Sputnik 1 launched by Soviet Union.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Humans have constantly pushed the boundaries of what is possible in space.",
+    "retrieved_context": "NASA operates Perseverance rover. Reusable rockets reduced cost of launching payloads into space. Blue Origin offers Suborbital spaceflights. Perseverance rover conducts experiments to search for signs of past life. Perseverance rover landed on Mars. Space tourism involves Suborbital spaceflights. Future missions planned to explore Outer planets. Space Exploration includes Present. Virgin Galactic offers Suborbital spaceflights. Space race involved Soviet Union. Future missions focus on searching for Habitable exoplanets. Sputnik 1 launched by Soviet Union. Space Exploration includes Future. Space Exploration includes Past. Space race involved United States. SpaceX developed Reusable rockets.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The Soviet Union launched the first artificial satellite, Sputnik 1, in 1957.",
+    "retrieved_context": "Blue Origin offers Suborbital spaceflights. NASA operates Perseverance rover. Perseverance rover conducts experiments to search for signs of past life. Space tourism involves Suborbital spaceflights. Perseverance rover landed on Mars. Space Exploration includes Past. International Space Station (ISS) serves as platform for Microgravity experiments. Space Exploration includes Present. Virgin Galactic offers Suborbital spaceflights. Space race involved Soviet Union. Sputnik 1 launched by Soviet Union. Space Exploration includes Future. SpaceX developed Reusable rockets. International Space Station (ISS) constructed by International cooperation. Space race involved United States. Reusable rockets reduced cost of launching payloads into space.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The space race began between the United States and the Soviet Union.",
+    "retrieved_context": "Blue Origin offers Suborbital spaceflights. NASA operates Perseverance rover. SpaceX plans to send humans to Mars. Perseverance rover conducts experiments to search for signs of past life. Space tourism involves Suborbital spaceflights. Perseverance rover landed on Mars. Reusable rockets reduced cost of launching payloads into space. Space Exploration includes Present. Virgin Galactic offers Suborbital spaceflights. Space race involved Soviet Union. Sputnik 1 launched by Soviet Union. Space Exploration includes Future. Space Exploration includes Past. Space race involved United States. SpaceX developed Reusable rockets.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Yuri Gagarin became the first human to orbit the Earth in 1961.",
+    "retrieved_context": "Buzz Aldrin walked on the moon Apollo 11. Apollo 11 part of Apollo missions. Blue Origin offers Suborbital spaceflights. NASA operates Perseverance rover. Perseverance rover conducts experiments to search for signs of past life. Perseverance rover landed on Mars. Virgin Galactic offers Suborbital spaceflights. Space race involved Soviet Union. Neil Armstrong walked on the moon Apollo 11. Yuri Gagarin first human to orbit Earth 1961. Sputnik 1 launched by Soviet Union. Space tourism involves Suborbital spaceflights. Space race involved United States.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Neil Armstrong and Buzz Aldrin were the first humans to walk on the moon in 1969.",
+    "retrieved_context": "Buzz Aldrin walked on the moon Apollo 11. Apollo 11 part of Apollo missions. NASA operates Perseverance rover. Perseverance rover conducts experiments to search for signs of past life. Perseverance rover landed on Mars. Blue Origin offers Suborbital spaceflights. Voyager missions launched to study other planets. Virgin Galactic offers Suborbital spaceflights. Neil Armstrong walked on the moon Apollo 11. Mars rovers launched to study other planets. Space tourism involves Suborbital spaceflights.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Space probes were launched to study other planets in our solar system.",
+    "retrieved_context": "NASA operates Perseverance rover. SpaceX plans to send humans to Mars. Perseverance rover conducts experiments to search for signs of past life. Perseverance rover landed on Mars. Future missions planned to explore Outer planets. Voyager missions launched to study other planets. SpaceX developed Reusable rockets. Space race involved Soviet Union. Future missions focus on searching for Habitable exoplanets. Space Exploration includes Future. Mars rovers launched to study other planets. Space Exploration includes Past. Sputnik 1 launched by Soviet Union. Space Exploration includes Present. Space race involved United States.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The International Space Station (ISS) was constructed in the late 1990s.",
+    "retrieved_context": "Blue Origin offers Suborbital spaceflights. SpaceX plans to send humans to Mars. NASA operates Perseverance rover. Perseverance rover conducts experiments to search for signs of past life. Perseverance rover landed on Mars. Space Exploration includes Past. International Space Station (ISS) serves as platform for Microgravity experiments. Space Exploration includes Present. Virgin Galactic offers Suborbital spaceflights. Space race involved Soviet Union. Sputnik 1 launched by Soviet Union. Space Exploration includes Future. SpaceX developed Reusable rockets. International Space Station (ISS) constructed by International cooperation. Space tourism involves Suborbital spaceflights. Space race involved United States. Reusable rockets reduced cost of launching payloads into space.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "SpaceX developed reusable rockets, reducing the cost of launching payloads into space.",
+    "retrieved_context": "Blue Origin offers Suborbital spaceflights. SpaceX plans to send humans to Mars. NASA operates Perseverance rover. Space Exploration includes Past. Perseverance rover landed on Mars. Space tourism involves Suborbital spaceflights. Perseverance rover conducts experiments to search for signs of past life. Virgin Galactic offers Suborbital spaceflights. Space race involved Soviet Union. Space Exploration includes Future. Sputnik 1 launched by Soviet Union. SpaceX developed Reusable rockets. Space Exploration includes Present. Space race involved United States. Reusable rockets reduced cost of launching payloads into space.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "NASA's Perseverance rover landed on Mars in February 2021.",
+    "retrieved_context": "NASA operates Perseverance rover. SpaceX plans to send humans to Mars. Buzz Aldrin walked on the moon Apollo 11. Perseverance rover conducts experiments to search for signs of past life. Perseverance rover landed on Mars. Apollo 11 part of Apollo missions. Future missions planned to explore Outer planets. Voyager missions launched to study other planets. Future missions focus on searching for Habitable exoplanets. Neil Armstrong walked on the moon Apollo 11. Mars rovers launched to study other planets. SpaceX developed Reusable rockets.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "SpaceX plans to send humans to Mars in the coming years.",
+    "retrieved_context": "NASA operates Perseverance rover. SpaceX plans to send humans to Mars. Perseverance rover conducts experiments to search for signs of past life. Perseverance rover landed on Mars. Space Exploration includes Past. Future missions planned to explore Outer planets. Space race involved Soviet Union. Future missions focus on searching for Habitable exoplanets. Space Exploration includes Future. Sputnik 1 launched by Soviet Union. SpaceX developed Reusable rockets. Space Exploration includes Present. Space race involved United States. Reusable rockets reduced cost of launching payloads into space.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Missions to explore the outer planets of our solar system are being planned.",
+    "retrieved_context": "Buzz Aldrin walked on the moon Apollo 11. Apollo 11 part of Apollo missions. NASA operates Perseverance rover. Perseverance rover conducts experiments to search for signs of past life. Perseverance rover landed on Mars. SpaceX plans to send humans to Mars. Future missions planned to explore Outer planets. Voyager missions launched to study other planets. Future missions focus on searching for Habitable exoplanets. Neil Armstrong walked on the moon Apollo 11. Space Exploration includes Future. Mars rovers launched to study other planets. Space Exploration includes Past. Space Exploration includes Present. SpaceX developed Reusable rockets.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Advancements in space technology include the development of ion propulsion systems.",
+    "retrieved_context": "Reusable rockets reduced cost of launching payloads into space. Blue Origin offers Suborbital spaceflights. NASA operates Perseverance rover. Perseverance rover conducts experiments to search for signs of past life. Space tourism involves Suborbital spaceflights. Perseverance rover landed on Mars. SpaceX plans to send humans to Mars. Virgin Galactic offers Suborbital spaceflights. Space race involved Soviet Union. Advanced materials enable spacecraft to travel faster and farther. Ion propulsion systems enable spacecraft to travel faster and farther. Space Exploration includes Future. Sputnik 1 launched by Soviet Union. Space Exploration includes Past. Space Exploration includes Present. Space race involved United States. SpaceX developed Reusable rockets.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Space tourism is gaining traction with companies offering suborbital spaceflights.",
+    "retrieved_context": "Blue Origin offers Suborbital spaceflights. NASA operates Perseverance rover. SpaceX plans to send humans to Mars. Perseverance rover conducts experiments to search for signs of past life. Space tourism involves Suborbital spaceflights. Perseverance rover landed on Mars. Reusable rockets reduced cost of launching payloads into space. SpaceX developed Reusable rockets. Virgin Galactic offers Suborbital spaceflights. Space race involved Soviet Union. Space Exploration includes Future. Sputnik 1 launched by Soviet Union. Space Exploration includes Past. Space Exploration includes Present. Space race involved United States.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The future of space exploration holds the promise of further discovery and innovation.",
+    "retrieved_context": "Blue Origin offers Suborbital spaceflights. NASA operates Perseverance rover. Perseverance rover conducts experiments to search for signs of past life. Space tourism involves Suborbital spaceflights. Perseverance rover landed on Mars. Future missions planned to explore Outer planets. Voyager missions launched to study other planets. Virgin Galactic offers Suborbital spaceflights. Space race involved Soviet Union. Future missions focus on searching for Habitable exoplanets. Mars rovers launched to study other planets. Space Exploration includes Future. Sputnik 1 launched by Soviet Union. Space Exploration includes Past. Space Exploration includes Present. Space race involved United States.",
+    "evaluation": 1
+  },
+  {
+    "accuracy": "53.33%"
+  }
+]

@@ -1,0 +1,136 @@
+{
+  "entities": [
+    "internet",
+    "Greenwich Meridian",
+    "World War I",
+    "Greenwich Meridian (London)",
+    "Pacific time zone",
+    "global telecommunications networks",
+    "International Meridian Conference",
+    "Eastern time zone",
+    "local solar time",
+    "mean solar time",
+    "Time zones",
+    "British railway companies",
+    "Railway Time",
+    "Central time zone",
+    "Mountain time zone",
+    "Daylight Saving Time (DST)",
+    "standard time",
+    "Greenwich Mean Time (GMT)",
+    "United States",
+    "Prime Meridian",
+    "Sir Sandford Fleming"
+  ],
+  "relations": [
+    [
+      "internet",
+      "enabled",
+      "instant communication across time zones"
+    ],
+    [
+      "United States",
+      "divided into",
+      "Central time zone"
+    ],
+    [
+      "global telecommunications networks",
+      "enabled",
+      "real-time collaboration across time zones"
+    ],
+    [
+      "United States",
+      "divided into",
+      "Pacific time zone"
+    ],
+    [
+      "Sir Sandford Fleming",
+      "suggested dividing into time zones based on",
+      "mean solar time"
+    ],
+    [
+      "Time zones",
+      "evolved from",
+      "local solar time"
+    ],
+    [
+      "United States",
+      "divided into",
+      "Eastern time zone"
+    ],
+    [
+      "International Meridian Conference",
+      "divided the world into",
+      "24 time zones"
+    ],
+    [
+      "Time zones",
+      "arose with the expansion of",
+      "global trade and transportation networks"
+    ],
+    [
+      "Time zones",
+      "were refined with the introduction of",
+      "Daylight Saving Time (DST)"
+    ],
+    [
+      "United States",
+      "divided into",
+      "Mountain time zone"
+    ],
+    [
+      "British railway companies",
+      "adopted",
+      "Railway Time"
+    ],
+    [
+      "Greenwich Meridian",
+      "was chosen as",
+      "Prime Meridian"
+    ],
+    [
+      "Standard time",
+      "was introduced by",
+      "British railway companies"
+    ],
+    [
+      "Sir Sandford Fleming",
+      "proposed",
+      "time zones"
+    ],
+    [
+      "Greenwich Meridian",
+      "is located in",
+      "London"
+    ],
+    [
+      "Daylight Saving Time (DST)",
+      "was first implemented during",
+      "World War I"
+    ],
+    [
+      "International Meridian Conference",
+      "agreed to adopt system based on",
+      "Greenwich Mean Time (GMT)"
+    ]
+  ],
+  "edges": [
+    "evolved from",
+    "arose with the expansion of",
+    "were refined with the introduction of",
+    "was chosen as",
+    "was introduced by",
+    "adopted",
+    "suggested dividing into time zones based on",
+    "divided into",
+    "proposed",
+    "divided the world into",
+    "enabled",
+    "was first implemented during",
+    "agreed to adopt system based on",
+    "is located in"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

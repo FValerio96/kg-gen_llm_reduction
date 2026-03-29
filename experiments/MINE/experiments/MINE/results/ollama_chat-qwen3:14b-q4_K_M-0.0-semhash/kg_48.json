@@ -1,0 +1,361 @@
+{
+  "entities": [
+    "Research and development",
+    "Reliability",
+    "Cities",
+    "Safety",
+    "Human error",
+    "Development",
+    "Environmental impact",
+    "Public acceptance",
+    "Shared car ownership",
+    "Cities around the world",
+    "Traffic flow",
+    "Cameras",
+    "Research",
+    "Communication systems",
+    "Legal framework",
+    "Travel times",
+    "Major automakers",
+    "Disability",
+    "Idling vehicles",
+    "Sensors",
+    "Other reasons",
+    "Investment",
+    "Automakers",
+    "Mobility options",
+    "Transportation",
+    "World Health Organization",
+    "Future possibilities",
+    "Road infrastructure",
+    "Transportation systems",
+    "Technology companies",
+    "Safety and reliability",
+    "Congestion",
+    "Modernizing infrastructure",
+    "Infrastructure needs",
+    "Road traffic accidents",
+    "Liability",
+    "Industry",
+    "Pilot programs",
+    "Licensing",
+    "Accidents",
+    "Acceptance",
+    "Emissions",
+    "Artificial intelligence algorithms",
+    "Coordination",
+    "Parking space",
+    "Future",
+    "Shared autonomous fleets",
+    "Regulatory bodies",
+    "Technology",
+    "Public and private entities",
+    "Public trust",
+    "Regulatory framework",
+    "Insurance",
+    "Future of transportation",
+    "Autonomous vehicles",
+    "Lives",
+    "Self-driving cars",
+    "High-profile incidents",
+    "Dedicated lanes",
+    "Governments",
+    "Efficiency",
+    "Government stakeholders",
+    "Regulatory challenges",
+    "Convenience",
+    "Collaboration",
+    "Age",
+    "Industry stakeholders",
+    "Infrastructure"
+  ],
+  "relations": [
+    [
+      "Major automakers",
+      "invest in",
+      "Research and development"
+    ],
+    [
+      "Autonomous vehicles",
+      "save",
+      "Lives"
+    ],
+    [
+      "Autonomous vehicles",
+      "use",
+      "Sensors"
+    ],
+    [
+      "Autonomous vehicles",
+      "require",
+      "Safety and reliability"
+    ],
+    [
+      "Technology companies",
+      "invest in",
+      "Research and development"
+    ],
+    [
+      "Modernizing infrastructure",
+      "require",
+      "Coordination"
+    ],
+    [
+      "Autonomous vehicles",
+      "increase",
+      "Efficiency"
+    ],
+    [
+      "Regulatory framework",
+      "needs to address",
+      "Licensing"
+    ],
+    [
+      "Research and development",
+      "is focused on",
+      "Safety and reliability"
+    ],
+    [
+      "Collaboration",
+      "is needed between",
+      "Government stakeholders"
+    ],
+    [
+      "Pilot programs",
+      "are conducted in",
+      "Cities around the world"
+    ],
+    [
+      "Regulatory bodies",
+      "need to work with",
+      "Industry stakeholders"
+    ],
+    [
+      "Mobility options",
+      "are available for",
+      "Age"
+    ],
+    [
+      "Collaboration",
+      "is needed between",
+      "Industry"
+    ],
+    [
+      "Autonomous vehicles",
+      "require",
+      "Public acceptance"
+    ],
+    [
+      "Autonomous vehicles",
+      "provide",
+      "Mobility options"
+    ],
+    [
+      "Autonomous vehicles",
+      "have potential to revolutionize",
+      "Transportation"
+    ],
+    [
+      "Autonomous vehicles",
+      "reduce",
+      "Idling vehicles"
+    ],
+    [
+      "Regulatory framework",
+      "needs to address",
+      "Liability"
+    ],
+    [
+      "Autonomous vehicles",
+      "reduce",
+      "Emissions"
+    ],
+    [
+      "Governments",
+      "need to work with",
+      "Industry stakeholders"
+    ],
+    [
+      "Autonomous vehicles",
+      "reduce",
+      "Environmental impact"
+    ],
+    [
+      "Autonomous vehicles",
+      "eliminate",
+      "Human error"
+    ],
+    [
+      "Human error",
+      "is a major contributing factor to",
+      "Accidents"
+    ],
+    [
+      "Infrastructure needs",
+      "include",
+      "Dedicated lanes"
+    ],
+    [
+      "Mobility options",
+      "are available for",
+      "Other reasons"
+    ],
+    [
+      "Regulatory framework",
+      "needs to address",
+      "Insurance"
+    ],
+    [
+      "Infrastructure",
+      "require",
+      "Dedicated lanes"
+    ],
+    [
+      "Shared autonomous fleets",
+      "replace",
+      "Shared car ownership"
+    ],
+    [
+      "Autonomous vehicles",
+      "require",
+      "Public trust"
+    ],
+    [
+      "Autonomous vehicles",
+      "are known as",
+      "Self-driving cars"
+    ],
+    [
+      "High-profile incidents",
+      "raise concerns about",
+      "Safety"
+    ],
+    [
+      "Mobility options",
+      "are available for",
+      "Disability"
+    ],
+    [
+      "Infrastructure needs",
+      "include",
+      "Communication systems"
+    ],
+    [
+      "Infrastructure",
+      "require",
+      "Communication systems"
+    ],
+    [
+      "Autonomous vehicles",
+      "use",
+      "Cameras"
+    ],
+    [
+      "Autonomous vehicles",
+      "increase",
+      "Safety"
+    ],
+    [
+      "Autonomous vehicles",
+      "use",
+      "Artificial intelligence algorithms"
+    ],
+    [
+      "Public and private entities",
+      "require",
+      "Investment"
+    ],
+    [
+      "World Health Organization",
+      "reports",
+      "Road traffic accidents"
+    ],
+    [
+      "Autonomous vehicles",
+      "optimize",
+      "Traffic flow"
+    ],
+    [
+      "Autonomous vehicles",
+      "cut down",
+      "Travel times"
+    ],
+    [
+      "Future of transportation",
+      "is bright",
+      "Future"
+    ],
+    [
+      "Autonomous vehicles",
+      "increase",
+      "Convenience"
+    ],
+    [
+      "Modernizing infrastructure",
+      "require",
+      "Investment"
+    ],
+    [
+      "Autonomous vehicles",
+      "reduce",
+      "Congestion"
+    ],
+    [
+      "Autonomous vehicles",
+      "depend on",
+      "Road infrastructure"
+    ],
+    [
+      "Autonomous vehicles",
+      "reduce",
+      "Accidents"
+    ],
+    [
+      "Public and private entities",
+      "require",
+      "Coordination"
+    ],
+    [
+      "Autonomous vehicles",
+      "play a role in",
+      "Future of transportation"
+    ],
+    [
+      "Autonomous vehicles",
+      "free up",
+      "Parking space"
+    ]
+  ],
+  "edges": [
+    "optimize",
+    "is bright",
+    "is needed between",
+    "replace",
+    "increase",
+    "play a role in",
+    "eliminate",
+    "free up",
+    "provide",
+    "needs to address",
+    "reports",
+    "need to work with",
+    "is a major contributing factor to",
+    "reduce",
+    "are available for",
+    "are conducted in",
+    "cut down",
+    "require",
+    "are known as",
+    "have potential to revolutionize",
+    "use",
+    "include",
+    "invest in",
+    "raise concerns about",
+    "save",
+    "is focused on",
+    "depend on"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

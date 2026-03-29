@@ -1,0 +1,198 @@
+{
+  "entities": [
+    "Surgical procedures",
+    "Content creation",
+    "Collaborations",
+    "Affordable VR headsets",
+    "Training programs",
+    "History students",
+    "Professional development programs",
+    "Health and safety risks",
+    "Learning difficulties",
+    "Assessment in virtual environments",
+    "VR headsets",
+    "Educators",
+    "Virtual field trips",
+    "Eye strain",
+    "Kinesthetic learners",
+    "Schools",
+    "Educational institutions",
+    "Teachers",
+    "Students with disabilities",
+    "21st-century teaching",
+    "Education",
+    "Inclusive education",
+    "Democratization of education",
+    "Motion sickness",
+    "Disorientation",
+    "Learning styles",
+    "Visual learners",
+    "Medical students",
+    "Virtual Reality (VR) technology",
+    "Historical landmarks",
+    "Socio-economic backgrounds"
+  ],
+  "relations": [
+    [
+      "Virtual Reality (VR) technology",
+      "enhances",
+      "Student learning outcomes"
+    ],
+    [
+      "Affordable VR headsets",
+      "enable access to",
+      "Virtual field trips"
+    ],
+    [
+      "Educational institutions",
+      "require investment in",
+      "VR equipment and software"
+    ],
+    [
+      "Schools",
+      "require investment in",
+      "VR equipment and software"
+    ],
+    [
+      "Prolonged use of VR headsets",
+      "causes",
+      "Eye strain"
+    ],
+    [
+      "Affordable VR headsets",
+      "enable access to",
+      "Simulations"
+    ],
+    [
+      "Democratization of education",
+      "bridges gap between",
+      "Socio-economic backgrounds"
+    ],
+    [
+      "Virtual Reality (VR) technology",
+      "caters to",
+      "Different learning styles"
+    ],
+    [
+      "Virtual Reality (VR) technology",
+      "support",
+      "21st-century teaching"
+    ],
+    [
+      "Teachers",
+      "require training in",
+      "Assessment in virtual environments"
+    ],
+    [
+      "Virtual Reality (VR) technology",
+      "promotes",
+      "Inclusive education"
+    ],
+    [
+      "Professional development programs",
+      "provide training for",
+      "Teachers"
+    ],
+    [
+      "Virtual Reality (VR) technology",
+      "fosters",
+      "Deeper understanding of complex concepts"
+    ],
+    [
+      "Virtual Reality (VR) technology",
+      "promotes",
+      "Creativity and critical thinking"
+    ],
+    [
+      "Affordable VR headsets",
+      "enable access to",
+      "Collaborations"
+    ],
+    [
+      "Prolonged use of VR headsets",
+      "causes",
+      "Disorientation"
+    ],
+    [
+      "Virtual Reality (VR) technology",
+      "democratizes access to",
+      "Educational resources"
+    ],
+    [
+      "Virtual Reality (VR) technology",
+      "creates",
+      "Immersive and engaging learning experiences"
+    ],
+    [
+      "Virtual Reality (VR) technology",
+      "offers opportunities for",
+      "Education"
+    ],
+    [
+      "Virtual Reality (VR) technology",
+      "benefits",
+      "Visual learners"
+    ],
+    [
+      "Virtual Reality (VR) technology",
+      "benefits",
+      "Kinesthetic learners"
+    ],
+    [
+      "Virtual Reality (VR) technology",
+      "enables",
+      "Medical students to practice surgical procedures"
+    ],
+    [
+      "Training programs",
+      "support",
+      "Educators in integrating VR"
+    ],
+    [
+      "Virtual Reality (VR) technology",
+      "benefits",
+      "Students with disabilities"
+    ],
+    [
+      "Teachers",
+      "require training in",
+      "Content creation"
+    ],
+    [
+      "Virtual Reality (VR) technology",
+      "democratizes access to",
+      "High-quality educational resources"
+    ],
+    [
+      "Prolonged use of VR headsets",
+      "causes",
+      "Motion sickness"
+    ],
+    [
+      "Virtual Reality (VR) technology",
+      "enables",
+      "History students to explore historical landmarks"
+    ]
+  ],
+  "edges": [
+    "causes",
+    "enable access to",
+    "caters to",
+    "fosters",
+    "provide training for",
+    "offers opportunities for",
+    "promotes",
+    "require training in",
+    "enables",
+    "bridges gap between",
+    "support",
+    "democratizes access to",
+    "enhances",
+    "creates",
+    "benefits",
+    "require investment in"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

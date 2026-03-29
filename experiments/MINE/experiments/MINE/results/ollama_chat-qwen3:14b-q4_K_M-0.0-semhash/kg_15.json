@@ -1,0 +1,299 @@
+{
+  "entities": [
+    "pickling",
+    "coagulate",
+    "roasted meats",
+    "meat",
+    "denaturation",
+    "dressings",
+    "sugars",
+    "baked goods",
+    "taste",
+    "Chemistry of Cooking",
+    "enzymatic reactions",
+    "lemon juice",
+    "structure",
+    "nutritional value",
+    "denature",
+    "heat",
+    "emulsions",
+    "chemical reactions",
+    "grilled vegetables",
+    "microorganisms",
+    "immiscible liquids",
+    "brine solution",
+    "creamy sauces",
+    "food preservation",
+    "coagulation",
+    "fruit salad",
+    "texture",
+    "eggs",
+    "salts",
+    "mayonnaise",
+    "spoilage microorganisms",
+    "temperature control",
+    "proteins",
+    "acids",
+    "flavor",
+    "alcohol",
+    "water",
+    "emulsification",
+    "fermentation",
+    "oil",
+    "flavor compounds",
+    "browning",
+    "Maillard reaction",
+    "carbon dioxide"
+  ],
+  "relations": [
+    [
+      "fermentation",
+      "involves",
+      "microorganisms"
+    ],
+    [
+      "acids",
+      "balance",
+      "sweetness"
+    ],
+    [
+      "proteins",
+      "denature",
+      "temperature"
+    ],
+    [
+      "salts",
+      "tenderize",
+      "proteins"
+    ],
+    [
+      "Maillard reaction",
+      "results in",
+      "flavor compounds"
+    ],
+    [
+      "fermentation",
+      "produces",
+      "alcohol"
+    ],
+    [
+      "emulsification",
+      "is the process of mixing",
+      "immiscible liquids"
+    ],
+    [
+      "acids",
+      "influence",
+      "structure"
+    ],
+    [
+      "salts",
+      "enhance",
+      "flavor"
+    ],
+    [
+      "temperature",
+      "leads to",
+      "coagulation"
+    ],
+    [
+      "lemon juice",
+      "adds",
+      "refreshing acidity"
+    ],
+    [
+      "chemical reactions",
+      "take place at",
+      "temperature ranges"
+    ],
+    [
+      "Maillard reaction",
+      "is responsible for",
+      "rich flavors"
+    ],
+    [
+      "pickling",
+      "involves",
+      "brine solution"
+    ],
+    [
+      "pickling",
+      "inhibits",
+      "spoilage microorganisms"
+    ],
+    [
+      "temperature",
+      "leads to",
+      "denaturation"
+    ],
+    [
+      "proteins",
+      "coagulate",
+      "temperature"
+    ],
+    [
+      "Chemistry of Cooking",
+      "influence",
+      "taste"
+    ],
+    [
+      "emulsification",
+      "creates",
+      "creamy sauces"
+    ],
+    [
+      "emulsification",
+      "involves",
+      "water"
+    ],
+    [
+      "Maillard reaction",
+      "occurs when",
+      "sugars"
+    ],
+    [
+      "acids",
+      "help tenderize",
+      "meat"
+    ],
+    [
+      "acids",
+      "influence",
+      "flavor"
+    ],
+    [
+      "lemon juice",
+      "prevents",
+      "browning"
+    ],
+    [
+      "fermentation",
+      "produces",
+      "carbon dioxide"
+    ],
+    [
+      "emulsification",
+      "creates",
+      "mayonnaise"
+    ],
+    [
+      "temperature control",
+      "affects",
+      "flavor"
+    ],
+    [
+      "salts",
+      "regulate",
+      "enzymatic reactions"
+    ],
+    [
+      "emulsification",
+      "creates",
+      "dressings"
+    ],
+    [
+      "food preservation",
+      "includes",
+      "fermentation"
+    ],
+    [
+      "salts",
+      "amplify",
+      "natural flavors"
+    ],
+    [
+      "Maillard reaction",
+      "is responsible for",
+      "aromas"
+    ],
+    [
+      "Chemistry of Cooking",
+      "influence",
+      "texture"
+    ],
+    [
+      "Chemistry of Cooking",
+      "involves",
+      "chemical reactions"
+    ],
+    [
+      "Maillard reaction",
+      "results in",
+      "browning"
+    ],
+    [
+      "Maillard reaction",
+      "occurs when",
+      "proteins"
+    ],
+    [
+      "acids",
+      "influence",
+      "texture"
+    ],
+    [
+      "temperature control",
+      "affects",
+      "color"
+    ],
+    [
+      "Chemistry of Cooking",
+      "influence",
+      "nutritional value"
+    ],
+    [
+      "food preservation",
+      "includes",
+      "pickling"
+    ],
+    [
+      "fermentation",
+      "breaks down",
+      "sugars"
+    ],
+    [
+      "temperature control",
+      "affects",
+      "texture"
+    ],
+    [
+      "emulsification",
+      "involves",
+      "oil"
+    ],
+    [
+      "fermentation",
+      "produces",
+      "acids"
+    ]
+  ],
+  "edges": [
+    "coagulate",
+    "leads to",
+    "adds",
+    "balance",
+    "affects",
+    "inhibits",
+    "regulate",
+    "denature",
+    "includes",
+    "prevents",
+    "enhance",
+    "take place at",
+    "influence",
+    "results in",
+    "is the process of mixing",
+    "help tenderize",
+    "produces",
+    "occurs when",
+    "is responsible for",
+    "tenderize",
+    "breaks down",
+    "involves",
+    "amplify",
+    "creates"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

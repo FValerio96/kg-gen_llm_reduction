@@ -1,0 +1,232 @@
+{
+  "entities": [
+    "concrete",
+    "electrical appliances",
+    "Le Corbusier",
+    "Ludwig Mies van der Rohe",
+    "manor house",
+    "Mesopotamia",
+    "modernist movement",
+    "cookie-cutter design",
+    "Egypt",
+    "Frank Lloyd Wright",
+    "passive solar design",
+    "steel",
+    "interconnected devices",
+    "appliances",
+    "central heating",
+    "security cameras",
+    "sustainable design practices",
+    "Levittown",
+    "tents",
+    "green building techniques",
+    "post-World War II period",
+    "indoor and outdoor spaces",
+    "energy-efficient materials",
+    "renewable energy sources",
+    "suburban communities",
+    "American Dream",
+    "stone",
+    "green roofs",
+    "wood",
+    "mud",
+    "apartment buildings",
+    "lighting",
+    "rainwater harvesting",
+    "open floor plans",
+    "Industrial Revolution",
+    "indoor plumbing",
+    "natural light",
+    "smart homes",
+    "Greece",
+    "caves",
+    "suburban home",
+    "thermostats"
+  ],
+  "relations": [
+    [
+      "modernist movement",
+      "championed open floor plans",
+      "open floor plans"
+    ],
+    [
+      "tents",
+      "were used as early human dwellings",
+      "early humans"
+    ],
+    [
+      "post-World War II period",
+      "saw the rise of suburban homes as the epitome of the American Dream",
+      "suburban home"
+    ],
+    [
+      "manor house",
+      "emerged during the Middle Ages",
+      "Middle Ages"
+    ],
+    [
+      "smart homes",
+      "are equipped with thermostats",
+      "thermostats"
+    ],
+    [
+      "modernist movement",
+      "championed natural light",
+      "natural light"
+    ],
+    [
+      "Industrial Revolution",
+      "led to the development of suburban communities",
+      "suburban communities"
+    ],
+    [
+      "suburban home",
+      "featured indoor plumbing",
+      "indoor plumbing"
+    ],
+    [
+      "passive solar design",
+      "is incorporated into modern home designs",
+      "modern home designs"
+    ],
+    [
+      "modernist movement",
+      "championed seamless integration of indoor and outdoor spaces",
+      "indoor and outdoor spaces"
+    ],
+    [
+      "mud",
+      "was a material used in ancient shelters",
+      "ancient shelters"
+    ],
+    [
+      "smart homes",
+      "are equipped with security cameras",
+      "security cameras"
+    ],
+    [
+      "smart homes",
+      "are equipped with lighting",
+      "lighting"
+    ],
+    [
+      "sustainable design practices",
+      "use energy-efficient materials",
+      "energy-efficient materials"
+    ],
+    [
+      "smart homes",
+      "are equipped with interconnected devices",
+      "interconnected devices"
+    ],
+    [
+      "smart homes",
+      "are equipped with appliances",
+      "appliances"
+    ],
+    [
+      "wood",
+      "was a material used in ancient shelters",
+      "ancient shelters"
+    ],
+    [
+      "suburban home",
+      "featured electrical appliances",
+      "electrical appliances"
+    ],
+    [
+      "sustainable design practices",
+      "use renewable energy sources",
+      "renewable energy sources"
+    ],
+    [
+      "sustainable design practices",
+      "use green building techniques",
+      "green building techniques"
+    ],
+    [
+      "Mesopotamia",
+      "had homes that served as centers of social, political, and religious life",
+      "homes"
+    ],
+    [
+      "Greece",
+      "had homes that served as centers of social, political, and religious life",
+      "homes"
+    ],
+    [
+      "Egypt",
+      "had homes that served as centers of social, political, and religious life",
+      "homes"
+    ],
+    [
+      "green roofs",
+      "is incorporated into modern home designs",
+      "modern home designs"
+    ],
+    [
+      "stone",
+      "was a material used in ancient shelters",
+      "ancient shelters"
+    ],
+    [
+      "rainwater harvesting",
+      "is incorporated into modern home designs",
+      "modern home designs"
+    ],
+    [
+      "Levittown",
+      "set the standard for cookie-cutter design",
+      "cookie-cutter design"
+    ],
+    [
+      "Industrial Revolution",
+      "led to the development of apartment buildings",
+      "apartment buildings"
+    ],
+    [
+      "suburban home",
+      "featured central heating",
+      "central heating"
+    ],
+    [
+      "caves",
+      "were used as early human dwellings",
+      "early humans"
+    ],
+    [
+      "Levittown",
+      "set the standard for affordable prices",
+      "affordable prices"
+    ]
+  ],
+  "edges": [
+    "use renewable energy sources",
+    "were used as early human dwellings",
+    "are equipped with appliances",
+    "saw the rise of suburban homes as the epitome of the American Dream",
+    "championed open floor plans",
+    "emerged during the Middle Ages",
+    "are equipped with interconnected devices",
+    "led to the development of apartment buildings",
+    "championed natural light",
+    "featured central heating",
+    "featured indoor plumbing",
+    "had homes that served as centers of social, political, and religious life",
+    "use energy-efficient materials",
+    "led to the development of suburban communities",
+    "set the standard for affordable prices",
+    "championed seamless integration of indoor and outdoor spaces",
+    "are equipped with lighting",
+    "are equipped with security cameras",
+    "was a material used in ancient shelters",
+    "is incorporated into modern home designs",
+    "featured electrical appliances",
+    "use green building techniques",
+    "are equipped with thermostats",
+    "set the standard for cookie-cutter design"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

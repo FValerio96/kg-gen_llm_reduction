@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Sports shape cultures around the world.",
+    "retrieved_context": "Sports have economic impact on society. Sports promote social change. Sports promote gender equality. Sports promote values. Sports bring together fans. Sporting events generate revenue for countries. Sports teach life skills. Athletes attract endorsements. Sports industry contribute to global economy. Sports teach teamwork. Sporting events generate revenue for host cities. Sports teach resilience. Sports promote positive change. Sports foster community. Sports shape culture. Sports teach perseverance. Sports challenge stereotypes. Sports advocate for social justice. Sports promote inclusivity.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Sports bring people together.",
+    "retrieved_context": "Sports have economic impact on society. Sports teams attract sponsors. Sports promote social change. Sports promote gender equality. Sports promote values. Sports bring together fans. Sporting events generate revenue for countries. Sports teach life skills. Athletes attract endorsements. Sports industry contribute to global economy. Sports teach teamwork. Sporting events generate revenue for host cities. Sports teach resilience. Sports promote positive change. Sports foster community. Sports shape culture. Sports teach perseverance. Sports challenge stereotypes. Sports advocate for social justice. Sports promote inclusivity.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Sports foster a sense of community.",
+    "retrieved_context": "Sports have economic impact on society. Sports teams attract sponsors. Sports promote social change. Sports promote gender equality. Sports promote values. Sports bring together fans. Sporting events generate revenue for countries. Sports teach life skills. Sports-related products and services generate billions of dollars. Sports industry contribute to global economy. Sports teach teamwork. Sporting events generate revenue for host cities. Sports teach resilience. Sports promote positive change. Sports foster community. Sports shape culture. Sports teach perseverance. Sports challenge stereotypes. Sports advocate for social justice. Sports promote inclusivity.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Sports promote values like teamwork and fair play.",
+    "retrieved_context": "Sports have economic impact on society. Sports teams attract sponsors. Sports promote social change. Sports promote gender equality. Sports promote values. Sports bring together fans. Sports teach life skills. Sports-related products and services generate billions of dollars. Athletes attract endorsements. Sports industry contribute to global economy. Sports teach teamwork. Sports teach resilience. Sports promote positive change. Sports foster community. Sports shape culture. Sports teach perseverance. Sports challenge stereotypes. Sports advocate for social justice. Sports promote inclusivity.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Sports create shared experiences and traditions.",
+    "retrieved_context": "Sports have economic impact on society. Sports promote social change. Sports promote gender equality. Sports promote values. Sports bring together fans. Sporting events generate revenue for countries. Sports teach life skills. Sports-related products and services generate billions of dollars. Sports industry contribute to global economy. Sports teach teamwork. Sporting events generate revenue for host cities. Sports teach resilience. Sports promote positive change. Sports foster community. Sports shape culture. Sports teach perseverance. Sports challenge stereotypes. Sports advocate for social justice. Sports promote inclusivity.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Sporting events unite people from different backgrounds.",
+    "retrieved_context": "Sports have economic impact on society. Sports teams attract sponsors. Sports promote social change. Sports promote gender equality. Sports promote values. Sports bring together fans. Sporting events generate revenue for countries. Sports teach life skills. Athletes attract endorsements. Sports industry contribute to global economy. Sports teach teamwork. Sporting events generate revenue for host cities. Sports teach resilience. Sports promote positive change. Sports foster community. Sports shape culture. Sports teach perseverance. Sports challenge stereotypes. Sports advocate for social justice. Sports promote inclusivity.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The World Cup and Olympics bring millions of people together.",
+    "retrieved_context": "Athletes attract endorsements. Sporting events generate revenue for host cities. Sporting events generate revenue for countries. Sports teams attract sponsors.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Sports promote important life skills like teamwork.",
+    "retrieved_context": "Sports industry contribute to global economy. Sports have economic impact on society. Sports foster community. Sports teach life skills. Sports-related products and services generate billions of dollars. Athletes attract endorsements. Sports shape culture. Sports teach perseverance. Sports challenge stereotypes. Sports promote social change. Sports promote gender equality. Sports advocate for social justice. Sports promote values. Sports teach teamwork. Sports teach resilience. Sports bring together fans. Sports promote inclusivity. Sports promote positive change.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Athletes learn perseverance and resilience through sports.",
+    "retrieved_context": "Sports industry contribute to global economy. Sports have economic impact on society. Sports foster community. Athletes attract endorsements. Sports teach life skills. Sports shape culture. Sports teach perseverance. Sports challenge stereotypes. Sports promote social change. Sports promote gender equality. Sports teams attract sponsors. Sports advocate for social justice. Sports promote values. Sports teach teamwork. Sports teach resilience. Sports bring together fans. Sports promote inclusivity. Sports promote positive change.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Sports help individuals handle challenges in life.",
+    "retrieved_context": "Sports industry contribute to global economy. Sports have economic impact on society. Sports foster community. Sports teach life skills. Athletes attract endorsements. Sports-related products and services generate billions of dollars. Sports shape culture. Sports teach perseverance. Sports challenge stereotypes. Sports promote social change. Sports promote gender equality. Sports advocate for social justice. Sports promote values. Sports teach teamwork. Sports teach resilience. Sports bring together fans. Sports promote inclusivity. Sports promote positive change.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Sports promote social change and break down barriers.",
+    "retrieved_context": "Sports have economic impact on society. Sports promote social change. Sports promote gender equality. Sports promote values. Sports bring together fans. Sporting events generate revenue for countries. Sports teach life skills. Sports-related products and services generate billions of dollars. Sports industry contribute to global economy. Sports teach teamwork. Sporting events generate revenue for host cities. Sports teach resilience. Sports promote positive change. Sports foster community. Sports shape culture. Sports teach perseverance. Sports challenge stereotypes. Sports advocate for social justice. Sports promote inclusivity.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Sports challenge stereotypes and promote gender equality.",
+    "retrieved_context": "Sports industry contribute to global economy. Sports have economic impact on society. Sports foster community. Sports teach life skills. Athletes attract endorsements. Sports shape culture. Sports teach perseverance. Sports challenge stereotypes. Sports promote gender equality. Sports promote social change. Sports advocate for social justice. Sports promote values. Sports teach teamwork. Sports teach resilience. Sports bring together fans. Sports promote inclusivity. Sports promote positive change.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Sports have a significant economic impact.",
+    "retrieved_context": "Sports have economic impact on society. Sports promote social change. Sports promote gender equality. Sports promote values. Sports bring together fans. Sporting events generate revenue for countries. Sports-related products and services generate billions of dollars. Sports teach life skills. Sports industry contribute to global economy. Sports teach teamwork. Sporting events generate revenue for host cities. Sports teach resilience. Sports promote positive change. Sports foster community. Sports shape culture. Sports teach perseverance. Sports challenge stereotypes. Sports advocate for social justice. Sports promote inclusivity.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Major sporting events generate revenue for host cities.",
+    "retrieved_context": "Sports industry contribute to global economy. Sports-related products and services generate billions of dollars. Sports teams attract sponsors. Sporting events generate revenue for host cities. Sporting events generate revenue for countries.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Sports contribute to the global economy.",
+    "retrieved_context": "Sports have economic impact on society. Sports promote social change. Sports promote gender equality. Sports promote values. Sports bring together fans. Sporting events generate revenue for countries. Sports-related products and services generate billions of dollars. Sports teach life skills. Sports industry contribute to global economy. Sports teach teamwork. Sporting events generate revenue for host cities. Sports teach resilience. Sports promote positive change. Sports foster community. Sports shape culture. Sports teach perseverance. Sports challenge stereotypes. Sports advocate for social justice. Sports promote inclusivity.",
+    "evaluation": 1
+  },
+  {
+    "accuracy": "53.33%"
+  }
+]

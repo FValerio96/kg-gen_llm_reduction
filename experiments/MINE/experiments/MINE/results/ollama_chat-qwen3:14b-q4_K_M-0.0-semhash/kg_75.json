@@ -1,0 +1,145 @@
+{
+  "entities": [
+    "ants",
+    "soldier ants",
+    "mounds",
+    "sustainable communities",
+    "worker ants",
+    "leaves",
+    "flooding",
+    "male ants",
+    "soil",
+    "tunnels",
+    "leafcutter ants",
+    "fungus gardens",
+    "natural disasters",
+    "twigs",
+    "pebbles",
+    "pheromones",
+    "queen ant",
+    "harmonious communities",
+    "colonies",
+    "chambers",
+    "towers",
+    "fungi"
+  ],
+  "relations": [
+    [
+      "ants",
+      "build",
+      "towers"
+    ],
+    [
+      "colonies",
+      "offer lessons for",
+      "harmonious communities"
+    ],
+    [
+      "colonies",
+      "consist of",
+      "worker ants"
+    ],
+    [
+      "ants",
+      "use",
+      "soil"
+    ],
+    [
+      "colonies",
+      "serve as",
+      "harmonious communities"
+    ],
+    [
+      "ants",
+      "respond to",
+      "flooding"
+    ],
+    [
+      "colonies",
+      "consist of",
+      "soldier ants"
+    ],
+    [
+      "leafcutter ants",
+      "use",
+      "leaves"
+    ],
+    [
+      "worker ants",
+      "build",
+      "chambers"
+    ],
+    [
+      "colonies",
+      "offer lessons for",
+      "sustainable communities"
+    ],
+    [
+      "worker ants",
+      "use",
+      "pheromones"
+    ],
+    [
+      "ants",
+      "use",
+      "pebbles"
+    ],
+    [
+      "leafcutter ants",
+      "create",
+      "fungus gardens"
+    ],
+    [
+      "ants",
+      "use",
+      "leaves"
+    ],
+    [
+      "worker ants",
+      "build",
+      "tunnels"
+    ],
+    [
+      "colonies",
+      "consist of",
+      "male ants"
+    ],
+    [
+      "ants",
+      "use",
+      "twigs"
+    ],
+    [
+      "ants",
+      "build",
+      "colonies"
+    ],
+    [
+      "ants",
+      "respond to",
+      "natural disasters"
+    ],
+    [
+      "colonies",
+      "consist of",
+      "queen ant"
+    ],
+    [
+      "ants",
+      "build",
+      "mounds"
+    ]
+  ],
+  "edges": [
+    "serve as",
+    "create",
+    "consist of",
+    "use",
+    "respond to",
+    "build",
+    "offer lessons for"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,268 @@
+{
+  "entities": [
+    "Books",
+    "Breakfast",
+    "Maintenance work",
+    "Health and well-being",
+    "Meals",
+    "Resistance machines",
+    "Knowledge",
+    "Movies",
+    "Universe",
+    "Socializing",
+    "Skills",
+    "Exercise",
+    "Morale",
+    "Breathtaking views",
+    "Relaxation",
+    "Scientific experiments",
+    "Boundaries of human knowledge",
+    "Earth",
+    "Daily chores",
+    "Preparing meals",
+    "Profession",
+    "Smooth operation",
+    "Groundbreaking scientific research",
+    "Astronaut",
+    "Hardships",
+    "Mission control",
+    "Muscle and bone loss",
+    "Space station",
+    "Cleaning",
+    "Resilience",
+    "Long-duration missions",
+    "Microgravity",
+    "Human knowledge",
+    "Sacrifices",
+    "Strict schedule",
+    "Sleeping quarters",
+    "Treadmills",
+    "Unique perspective",
+    "Sleeping bags",
+    "Passion for exploration",
+    "Space exploration",
+    "Routine checks",
+    "Exploration",
+    "Unique experiences",
+    "Mental well-being",
+    "Scientific research",
+    "Crew"
+  ],
+  "relations": [
+    [
+      "Astronaut",
+      "adheres to",
+      "Strict schedule"
+    ],
+    [
+      "Astronaut",
+      "conducts",
+      "Groundbreaking scientific research"
+    ],
+    [
+      "Astronaut",
+      "provides a",
+      "Unique perspective"
+    ],
+    [
+      "Microgravity",
+      "causes",
+      "Muscle and bone loss"
+    ],
+    [
+      "Astronaut",
+      "faces",
+      "Hardships"
+    ],
+    [
+      "Relaxation",
+      "includes",
+      "Reading books"
+    ],
+    [
+      "Astronaut",
+      "involves",
+      "Maintenance work"
+    ],
+    [
+      "Astronaut",
+      "demonstrates",
+      "Skills"
+    ],
+    [
+      "Astronaut",
+      "has",
+      "Breakfast"
+    ],
+    [
+      "Astronaut",
+      "involves",
+      "Scientific experiments"
+    ],
+    [
+      "Relaxation",
+      "includes",
+      "Watching movies"
+    ],
+    [
+      "Mission control",
+      "has",
+      "Mission objectives"
+    ],
+    [
+      "Relaxation",
+      "includes",
+      "Socializing"
+    ],
+    [
+      "Astronaut",
+      "requires",
+      "Intelligence"
+    ],
+    [
+      "Astronaut",
+      "has",
+      "Breathtaking views"
+    ],
+    [
+      "Astronaut",
+      "contributes to",
+      "Human knowledge"
+    ],
+    [
+      "Astronaut",
+      "demonstrates",
+      "Knowledge"
+    ],
+    [
+      "Astronaut",
+      "is fascinated by",
+      "Universe"
+    ],
+    [
+      "Astronaut",
+      "requires",
+      "Dedication"
+    ],
+    [
+      "Daily chores",
+      "includes",
+      "Preparing meals"
+    ],
+    [
+      "Astronaut",
+      "has",
+      "Passion for exploration"
+    ],
+    [
+      "Space station",
+      "conducts",
+      "Scientific research"
+    ],
+    [
+      "Daily chores",
+      "supports",
+      "Proper functioning of space station"
+    ],
+    [
+      "Daily chores",
+      "includes",
+      "Routine checks"
+    ],
+    [
+      "Astronaut",
+      "participates in",
+      "Morning briefing"
+    ],
+    [
+      "Astronaut",
+      "exhibits",
+      "Resilience"
+    ],
+    [
+      "Daily chores",
+      "contributes to",
+      "Health and well-being"
+    ],
+    [
+      "Relaxation",
+      "supports",
+      "Mental well-being"
+    ],
+    [
+      "Strict schedule",
+      "ensures",
+      "Smooth operation"
+    ],
+    [
+      "Astronaut",
+      "uses",
+      "Resistance machines"
+    ],
+    [
+      "Astronaut",
+      "requires",
+      "Physical fitness"
+    ],
+    [
+      "Astronaut",
+      "uses",
+      "Treadmills"
+    ],
+    [
+      "Astronaut",
+      "pushes",
+      "Boundaries of human knowledge"
+    ],
+    [
+      "Astronaut",
+      "is fascinated by",
+      "Space exploration"
+    ],
+    [
+      "Sleeping quarters",
+      "are equipped with",
+      "Sleeping bags"
+    ],
+    [
+      "Astronaut",
+      "involves",
+      "Sacrifices"
+    ],
+    [
+      "Astronaut",
+      "has check-in with",
+      "Mission control"
+    ],
+    [
+      "Daily chores",
+      "includes",
+      "Cleaning"
+    ]
+  ],
+  "edges": [
+    "causes",
+    "supports",
+    "has",
+    "adheres to",
+    "conducts",
+    "includes",
+    "demonstrates",
+    "requires",
+    "exhibits",
+    "pushes",
+    "ensures",
+    "is fascinated by",
+    "contributes to",
+    "faces",
+    "are equipped with",
+    "provides a",
+    "has check-in with",
+    "uses",
+    "involves",
+    "participates in"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

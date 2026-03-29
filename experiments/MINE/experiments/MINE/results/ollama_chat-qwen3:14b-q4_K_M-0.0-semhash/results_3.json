@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Dinosaurs captivate human imagination for centuries.",
+    "retrieved_context": "Dinosaurs are studied by scientists. Jurassic Park is part of popular culture. Dinosaurs are featured in video games. Mesozoic era is known as Age of Dinosaurs. Dinosaurs are featured in Jurassic Park. Dinosaurs are present in popular culture. Dinosaurs are featured in children's toys. Dinosaurs are studied by paleontologists. Dinosaurs have adaptations. Dinosaurs represent Mesozoic era.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Dinosaurs roamed the Earth millions of years ago.",
+    "retrieved_context": "Dinosaurs are studied by scientists. Jurassic Park is part of popular culture. Dinosaurs are featured in video games. Mesozoic era is known as Age of Dinosaurs. extinction theories suggest causes include climate change. Dinosaurs are featured in Jurassic Park. Dinosaurs are present in popular culture. Dinosaurs are featured in children's toys. Dinosaurs are studied by paleontologists. extinction theories suggest causes include asteroid impact. Dinosaurs have adaptations. Dinosaurs represent Mesozoic era.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Dinosaurs fascinate us due to their immense size.",
+    "retrieved_context": "Dinosaurs are studied by scientists. Jurassic Park is part of popular culture. Dinosaurs are featured in video games. Mesozoic era is known as Age of Dinosaurs. extinction theories suggest causes include climate change. Dinosaurs are featured in Jurassic Park. Dinosaurs are present in popular culture. Dinosaurs are featured in children's toys. Dinosaurs are studied by paleontologists. extinction theories suggest causes include asteroid impact. Dinosaurs have adaptations. Dinosaurs represent Mesozoic era.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Tyrannosaurus rex was a towering dinosaur.",
+    "retrieved_context": "Dinosaurs are studied by scientists. Jurassic Park is part of popular culture. Dinosaurs are featured in video games. Mesozoic era is known as Age of Dinosaurs. Dinosaurs are featured in Jurassic Park. Dinosaurs are present in popular culture. Dinosaurs are featured in children's toys. Dinosaurs are studied by paleontologists. Dinosaurs have adaptations. Dinosaurs represent Mesozoic era.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Brachiosaurus was a colossal dinosaur.",
+    "retrieved_context": "Dinosaurs are studied by scientists. Jurassic Park is part of popular culture. Dinosaurs are featured in video games. Mesozoic era is known as Age of Dinosaurs. extinction theories suggest causes include climate change. Dinosaurs are featured in Jurassic Park. Dinosaurs are present in popular culture. Dinosaurs are featured in children's toys. Dinosaurs are studied by paleontologists. extinction theories suggest causes include asteroid impact. Dinosaurs have adaptations. Dinosaurs represent Mesozoic era.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Dinosaurs challenge our understanding of the natural world.",
+    "retrieved_context": "Dinosaurs are studied by scientists. Jurassic Park is part of popular culture. Dinosaurs are featured in video games. Mesozoic era is known as Age of Dinosaurs. Dinosaurs are featured in Jurassic Park. Dinosaurs are present in popular culture. Dinosaurs are featured in children's toys. Dinosaurs are studied by paleontologists. Dinosaurs have adaptations. Dinosaurs represent Mesozoic era.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Dinosaurs captivate us with their diverse range of adaptations.",
+    "retrieved_context": "Dinosaurs are studied by scientists. Jurassic Park is part of popular culture. Dinosaurs are featured in video games. Mesozoic era is known as Age of Dinosaurs. extinction theories suggest causes include climate change. Dinosaurs are featured in Jurassic Park. Dinosaurs are present in popular culture. Dinosaurs are featured in children's toys. Dinosaurs are studied by paleontologists. extinction theories suggest causes include asteroid impact. Dinosaurs have adaptations. Dinosaurs represent Mesozoic era.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Carnivorous dinosaurs had razor-sharp teeth.",
+    "retrieved_context": "Dinosaurs are studied by scientists. Jurassic Park is part of popular culture. Dinosaurs are featured in video games. Mesozoic era is known as Age of Dinosaurs. Dinosaurs are featured in Jurassic Park. Dinosaurs are present in popular culture. Dinosaurs are featured in children's toys. Dinosaurs are studied by paleontologists. Dinosaurs have adaptations. Dinosaurs represent Mesozoic era.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Ceratopsians had intricate frills.",
+    "retrieved_context": "Dinosaurs are studied by scientists. Jurassic Park is part of popular culture. Dinosaurs are featured in video games. Mesozoic era is known as Age of Dinosaurs. Dinosaurs are featured in Jurassic Park. Dinosaurs are featured in children's toys. Dinosaurs are present in popular culture. Dinosaurs are studied by paleontologists. ceratopsians have intricate frills. Dinosaurs represent Mesozoic era. Dinosaurs have adaptations.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Dinosaurs lived in the Mesozoic era.",
+    "retrieved_context": "Dinosaurs are studied by scientists. Jurassic Park is part of popular culture. Dinosaurs are featured in video games. Mesozoic era is known as Age of Dinosaurs. Dinosaurs are featured in Jurassic Park. Dinosaurs are featured in children's toys. Dinosaurs are present in popular culture. Dinosaurs are studied by paleontologists. Dinosaurs have adaptations. Dinosaurs represent Mesozoic era.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The Mesozoic era was known as the Age of Dinosaurs.",
+    "retrieved_context": "Dinosaurs are studied by scientists. Jurassic Park is part of popular culture. Dinosaurs are featured in video games. Mesozoic era is known as Age of Dinosaurs. Dinosaurs are featured in Jurassic Park. Dinosaurs are featured in children's toys. Dinosaurs are present in popular culture. Dinosaurs are studied by paleontologists. Dinosaurs have adaptations. Dinosaurs represent Mesozoic era.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Dinosaurs represent a world vastly different from our own.",
+    "retrieved_context": "Dinosaurs are studied by scientists. Jurassic Park is part of popular culture. Dinosaurs are featured in video games. Mesozoic era is known as Age of Dinosaurs. Dinosaurs are featured in Jurassic Park. Dinosaurs are present in popular culture. Dinosaurs are featured in children's toys. Dinosaurs are studied by paleontologists. Dinosaurs have adaptations. Dinosaurs represent Mesozoic era.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "The extinction of dinosaurs is surrounded by mystery.",
+    "retrieved_context": "Dinosaurs are studied by scientists. Jurassic Park is part of popular culture. Dinosaurs are featured in video games. Mesozoic era is known as Age of Dinosaurs. extinction theories suggest causes include climate change. Dinosaurs are featured in Jurassic Park. Dinosaurs are present in popular culture. Dinosaurs are featured in children's toys. Dinosaurs are studied by paleontologists. extinction theories suggest causes include asteroid impact. Dinosaurs have adaptations. Dinosaurs represent Mesozoic era.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Dinosaurs have an enduring presence in popular culture.",
+    "retrieved_context": "Dinosaurs are studied by scientists. Jurassic Park is part of popular culture. Dinosaurs are featured in video games. Mesozoic era is known as Age of Dinosaurs. extinction theories suggest causes include climate change. Dinosaurs are featured in Jurassic Park. Dinosaurs are present in popular culture. Dinosaurs are featured in children's toys. Dinosaurs are studied by paleontologists. extinction theories suggest causes include asteroid impact. Dinosaurs have adaptations. Dinosaurs represent Mesozoic era.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Dinosaurs inspire creativity and imagination in both children and adults.",
+    "retrieved_context": "Dinosaurs are studied by scientists. Jurassic Park is part of popular culture. Dinosaurs are featured in video games. Mesozoic era is known as Age of Dinosaurs. Dinosaurs are featured in Jurassic Park. Dinosaurs are present in popular culture. Dinosaurs are featured in children's toys. Dinosaurs are studied by paleontologists. Dinosaurs have adaptations. Dinosaurs represent Mesozoic era.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "26.67%"
+  }
+]

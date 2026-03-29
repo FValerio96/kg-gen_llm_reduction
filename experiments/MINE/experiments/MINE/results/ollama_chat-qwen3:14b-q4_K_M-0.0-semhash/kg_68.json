@@ -1,0 +1,202 @@
+{
+  "entities": [
+    "social media",
+    "graphic design",
+    "shufa",
+    "Mesopotamia",
+    "Western world",
+    "Egypt",
+    "mosques",
+    "nib",
+    "China",
+    "Carolingian minuscule",
+    "Gothic script",
+    "advertising",
+    "ink",
+    "brush",
+    "shodo",
+    "Calligraphy",
+    "digital art",
+    "monks",
+    "branding",
+    "marker",
+    "typography",
+    "dip pen",
+    "bamboo pen",
+    "reed pen",
+    "paper",
+    "palaces",
+    "scribes",
+    "Arabic calligraphy",
+    "fountain pen",
+    "Greece",
+    "Quran"
+  ],
+  "relations": [
+    [
+      "Calligraphy",
+      "originated in",
+      "Greece"
+    ],
+    [
+      "Arabic calligraphy",
+      "used to decorate",
+      "mosques"
+    ],
+    [
+      "Japanese calligraphy",
+      "influenced by",
+      "Chinese calligraphy"
+    ],
+    [
+      "Gothic script",
+      "developed during",
+      "Middle Ages"
+    ],
+    [
+      "Calligraphy",
+      "originated in",
+      "Egypt"
+    ],
+    [
+      "typography",
+      "use",
+      "calligraphy"
+    ],
+    [
+      "digital art",
+      "use",
+      "calligraphy"
+    ],
+    [
+      "Calligraphy",
+      "require",
+      "paper"
+    ],
+    [
+      "graphic design",
+      "use",
+      "calligraphy"
+    ],
+    [
+      "advertising",
+      "use",
+      "calligraphy"
+    ],
+    [
+      "Calligraphy",
+      "originated in",
+      "China"
+    ],
+    [
+      "Calligraphy",
+      "originated in",
+      "Mesopotamia"
+    ],
+    [
+      "Chinese and Japanese calligraphy",
+      "use",
+      "brush"
+    ],
+    [
+      "Calligraphy",
+      "practiced by",
+      "scribes"
+    ],
+    [
+      "branding",
+      "use",
+      "calligraphy"
+    ],
+    [
+      "Arabic calligraphy",
+      "used to decorate",
+      "palaces"
+    ],
+    [
+      "Calligraphy",
+      "practiced by",
+      "monks"
+    ],
+    [
+      "social media",
+      "use",
+      "calligraphy"
+    ],
+    [
+      "Calligraphy",
+      "require",
+      "nib"
+    ],
+    [
+      "Carolingian minuscule",
+      "developed during",
+      "Middle Ages"
+    ],
+    [
+      "Arabic calligraphy",
+      "use",
+      "reed pen"
+    ],
+    [
+      "Western calligraphy",
+      "use",
+      "dip pen"
+    ],
+    [
+      "Arabic calligraphy",
+      "developed alongside",
+      "spread of Islam in the 7th century"
+    ],
+    [
+      "Chinese calligraphy",
+      "known as",
+      "shufa"
+    ],
+    [
+      "Japanese calligraphy",
+      "known as",
+      "shodo"
+    ],
+    [
+      "Arabic calligraphy",
+      "used to transcribe",
+      "Quran"
+    ],
+    [
+      "Arabic calligraphy",
+      "use",
+      "bamboo pen"
+    ],
+    [
+      "Western calligraphy",
+      "use",
+      "marker"
+    ],
+    [
+      "Western calligraphy",
+      "use",
+      "fountain pen"
+    ],
+    [
+      "Calligraphy",
+      "require",
+      "ink"
+    ]
+  ],
+  "edges": [
+    "developed during",
+    "developed alongside",
+    "require",
+    "known as",
+    "influenced by",
+    "used to transcribe",
+    "originated in",
+    "used to decorate",
+    "use",
+    "practiced by"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

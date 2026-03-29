@@ -1,0 +1,92 @@
+{
+  "entities": [
+    "spiral lines",
+    "trap line",
+    "mating rituals",
+    "webs",
+    "protein molecules",
+    "anchor line",
+    "branch",
+    "spiders",
+    "spinnerets",
+    "radial lines",
+    "egg sacs",
+    "prey",
+    "wall",
+    "silk",
+    "food"
+  ],
+  "relations": [
+    [
+      "spiders",
+      "use",
+      "anchor line"
+    ],
+    [
+      "spiders",
+      "anchor",
+      "anchor line"
+    ],
+    [
+      "spiders",
+      "produce",
+      "silk"
+    ],
+    [
+      "silk",
+      "composed of",
+      "protein molecules"
+    ],
+    [
+      "spiders",
+      "lay down",
+      "spiral lines"
+    ],
+    [
+      "spiders",
+      "construct",
+      "radial lines"
+    ],
+    [
+      "spiders",
+      "have",
+      "spinnerets"
+    ],
+    [
+      "silk",
+      "used for",
+      "mating rituals"
+    ],
+    [
+      "spiders",
+      "build",
+      "webs"
+    ],
+    [
+      "spiders",
+      "test",
+      "silk"
+    ],
+    [
+      "spiders",
+      "place",
+      "trap line"
+    ]
+  ],
+  "edges": [
+    "have",
+    "test",
+    "anchor",
+    "construct",
+    "used for",
+    "composed of",
+    "lay down",
+    "produce",
+    "use",
+    "build",
+    "place"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

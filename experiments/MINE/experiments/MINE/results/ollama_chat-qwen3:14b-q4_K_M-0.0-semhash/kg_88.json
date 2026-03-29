@@ -1,0 +1,185 @@
+{
+  "entities": [
+    "stress",
+    "researchers",
+    "social connections",
+    "mastering skills",
+    "life satisfaction",
+    "science",
+    "positive emotions",
+    "coping mechanisms",
+    "passion",
+    "fulfilling lives",
+    "social support networks",
+    "well-being",
+    "creative projects",
+    "focus",
+    "individual's path",
+    "happiness",
+    "immersion",
+    "adversity",
+    "physical health",
+    "studies",
+    "positive psychology",
+    "unique",
+    "resilience",
+    "relationships",
+    "economic boundaries",
+    "satisfaction",
+    "love",
+    "contentment",
+    "cultural boundaries",
+    "joy",
+    "flow",
+    "gratitude",
+    "social boundaries",
+    "fulfillment"
+  ],
+  "relations": [
+    [
+      "happiness",
+      "is also known as",
+      "positive psychology"
+    ],
+    [
+      "studies",
+      "focus on",
+      "happiness"
+    ],
+    [
+      "positive emotions",
+      "improve",
+      "coping mechanisms"
+    ],
+    [
+      "happiness",
+      "transcends",
+      "social boundaries"
+    ],
+    [
+      "gratitude",
+      "leads to increased levels of",
+      "life satisfaction"
+    ],
+    [
+      "positive emotions",
+      "enhance",
+      "resilience"
+    ],
+    [
+      "flow",
+      "promotes",
+      "focus"
+    ],
+    [
+      "individual's path",
+      "is unique",
+      "unique"
+    ],
+    [
+      "gratitude",
+      "fosters",
+      "contentment"
+    ],
+    [
+      "flow",
+      "contribute to",
+      "happiness"
+    ],
+    [
+      "passion",
+      "leads to",
+      "fulfillment"
+    ],
+    [
+      "positive emotions",
+      "improve",
+      "physical health"
+    ],
+    [
+      "researchers",
+      "have conducted",
+      "studies"
+    ],
+    [
+      "social connections",
+      "contribute to",
+      "happiness"
+    ],
+    [
+      "flow",
+      "contribute to",
+      "fulfillment"
+    ],
+    [
+      "positive emotions",
+      "have lasting effects on",
+      "well-being"
+    ],
+    [
+      "flow",
+      "promotes",
+      "immersion"
+    ],
+    [
+      "happiness",
+      "transcends",
+      "economic boundaries"
+    ],
+    [
+      "social support networks",
+      "are associated with higher levels of",
+      "happiness"
+    ],
+    [
+      "mastering skills",
+      "leads to",
+      "fulfillment"
+    ],
+    [
+      "gratitude",
+      "leads to increased levels of",
+      "happiness"
+    ],
+    [
+      "social support networks",
+      "lead to higher levels of",
+      "happiness"
+    ],
+    [
+      "happiness",
+      "transcends",
+      "cultural boundaries"
+    ],
+    [
+      "positive emotions",
+      "contribute to",
+      "happiness"
+    ],
+    [
+      "creative projects",
+      "leads to",
+      "satisfaction"
+    ]
+  ],
+  "edges": [
+    "contribute to",
+    "lead to higher levels of",
+    "fosters",
+    "leads to increased levels of",
+    "leads to",
+    "promotes",
+    "improve",
+    "enhance",
+    "is also known as",
+    "are associated with higher levels of",
+    "is unique",
+    "have conducted",
+    "have lasting effects on",
+    "focus on",
+    "transcends"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

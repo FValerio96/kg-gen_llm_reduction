@@ -1,0 +1,242 @@
+{
+  "entities": [
+    "sustainable future",
+    "environment",
+    "civilization",
+    "light",
+    "divine",
+    "cooking",
+    "fire",
+    "health",
+    "pottery",
+    "electricity",
+    "tools",
+    "rituals",
+    "restaurants",
+    "technological advancement",
+    "cooperation",
+    "well-being",
+    "early humans",
+    "homes",
+    "deities",
+    "smelting metals",
+    "human societies",
+    "weapons",
+    "technology",
+    "bacteria",
+    "community",
+    "diet",
+    "humans",
+    "cultural diversity",
+    "industries",
+    "human history",
+    "culinary arts",
+    "environmental challenges",
+    "fire rituals",
+    "social structures",
+    "destruction",
+    "food",
+    "sustainable practices",
+    "deforestation",
+    "alternative energy sources",
+    "innovation",
+    "air pollution",
+    "warmth",
+    "cultural symbols",
+    "ancient civilizations",
+    "tool-making",
+    "economic growth",
+    "ceramics",
+    "modern times",
+    "renewal",
+    "nutrition",
+    "crafts",
+    "ceremonies"
+  ],
+  "relations": [
+    [
+      "cooking",
+      "led to the development of",
+      "food culture"
+    ],
+    [
+      "fire",
+      "drives",
+      "technological advancement"
+    ],
+    [
+      "fire",
+      "leads to",
+      "air pollution"
+    ],
+    [
+      "fire",
+      "was essential for",
+      "light"
+    ],
+    [
+      "fire",
+      "fostered",
+      "cooperation"
+    ],
+    [
+      "cooking",
+      "helped kill",
+      "bacteria"
+    ],
+    [
+      "ancient civilizations",
+      "worshipped",
+      "fire"
+    ],
+    [
+      "fire rituals",
+      "were common in",
+      "ancient civilizations"
+    ],
+    [
+      "fire",
+      "enabled",
+      "tool-making"
+    ],
+    [
+      "fire",
+      "led to the invention of",
+      "pottery"
+    ],
+    [
+      "fire",
+      "led to the invention of",
+      "ceramics"
+    ],
+    [
+      "fire",
+      "provided",
+      "light"
+    ],
+    [
+      "fire",
+      "represented",
+      "destruction"
+    ],
+    [
+      "fire",
+      "had",
+      "rituals and ceremonies"
+    ],
+    [
+      "fire",
+      "enabled",
+      "cooking"
+    ],
+    [
+      "cooking",
+      "led to the development of",
+      "culinary arts"
+    ],
+    [
+      "fire",
+      "leads to",
+      "deforestation"
+    ],
+    [
+      "fire",
+      "fostered",
+      "community"
+    ],
+    [
+      "fire",
+      "allowed",
+      "smelting metals"
+    ],
+    [
+      "fire",
+      "is used in",
+      "industries"
+    ],
+    [
+      "ancient civilizations",
+      "worshipped",
+      "deities"
+    ],
+    [
+      "fire",
+      "has played a crucial role in shaping",
+      "human history"
+    ],
+    [
+      "environmental challenges",
+      "highlight the need for",
+      "sustainable practices"
+    ],
+    [
+      "environmental challenges",
+      "highlight the need for",
+      "alternative energy sources"
+    ],
+    [
+      "fire",
+      "was essential for",
+      "warmth"
+    ],
+    [
+      "fire",
+      "allowed",
+      "early humans"
+    ],
+    [
+      "fire",
+      "drives",
+      "economic growth"
+    ],
+    [
+      "cooking",
+      "helped break down",
+      "tough fibers"
+    ],
+    [
+      "cooking",
+      "improved",
+      "nutrition"
+    ],
+    [
+      "fire",
+      "provided",
+      "warmth"
+    ],
+    [
+      "fire",
+      "led to the invention of",
+      "crafts"
+    ],
+    [
+      "fire",
+      "represented",
+      "renewal"
+    ]
+  ],
+  "edges": [
+    "led to the development of",
+    "helped kill",
+    "leads to",
+    "was essential for",
+    "led to the invention of",
+    "highlight the need for",
+    "had",
+    "helped break down",
+    "improved",
+    "has played a crucial role in shaping",
+    "allowed",
+    "were common in",
+    "provided",
+    "fostered",
+    "is used in",
+    "drives",
+    "worshipped",
+    "represented",
+    "enabled"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

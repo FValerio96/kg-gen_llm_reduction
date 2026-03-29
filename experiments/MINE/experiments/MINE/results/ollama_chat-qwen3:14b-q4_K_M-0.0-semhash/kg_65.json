@@ -1,0 +1,163 @@
+{
+  "entities": [
+    "essential oils",
+    "post-traumatic stress disorder (PTSD)",
+    "mates",
+    "childhood dish",
+    "Proustian effect",
+    "nasal cavity",
+    "fresh fruits",
+    "odor molecules",
+    "olfaction",
+    "spices",
+    "madeleine cookie",
+    "sight",
+    "spoiled food",
+    "brain",
+    "olfactory receptors",
+    "emotions",
+    "smoke",
+    "hearing",
+    "cooked meals",
+    "perfumes",
+    "lavender",
+    "limbic system",
+    "olfactory system",
+    "floral",
+    "aromatherapy",
+    "incense",
+    "colognes",
+    "predators",
+    "citrus",
+    "ancestors",
+    "fragrance industry",
+    "peppermint",
+    "Marcel Proust",
+    "nostalgia",
+    "food",
+    "olfactory epithelium",
+    "Alzheimer's disease"
+  ],
+  "relations": [
+    [
+      "olfaction",
+      "detect",
+      "predators"
+    ],
+    [
+      "odor molecules",
+      "enter",
+      "nasal cavity"
+    ],
+    [
+      "fragrance industry",
+      "designs",
+      "perfumes"
+    ],
+    [
+      "perfumes",
+      "designed to evoke",
+      "emotions"
+    ],
+    [
+      "olfaction",
+      "warn of",
+      "smoke"
+    ],
+    [
+      "olfaction",
+      "guide food choices based on aroma of",
+      "cooked meals"
+    ],
+    [
+      "olfaction",
+      "identify",
+      "mates"
+    ],
+    [
+      "aromatherapy",
+      "uses",
+      "essential oils"
+    ],
+    [
+      "fragrance industry",
+      "designs",
+      "colognes"
+    ],
+    [
+      "olfactory receptors",
+      "send signals to",
+      "brain"
+    ],
+    [
+      "olfactory system",
+      "connected to",
+      "limbic system"
+    ],
+    [
+      "olfactory receptors",
+      "located in",
+      "olfactory epithelium"
+    ],
+    [
+      "olfaction",
+      "find",
+      "food"
+    ],
+    [
+      "peppermint",
+      "used for",
+      "focus"
+    ],
+    [
+      "lavender",
+      "used for",
+      "relaxation"
+    ],
+    [
+      "olfaction",
+      "guide food choices based on aroma of",
+      "fresh fruits"
+    ],
+    [
+      "Proustian effect",
+      "named after",
+      "Marcel Proust"
+    ],
+    [
+      "colognes",
+      "designed to evoke",
+      "emotions"
+    ],
+    [
+      "odor molecules",
+      "bind to",
+      "olfactory receptors"
+    ],
+    [
+      "olfaction",
+      "warn of",
+      "spoiled food"
+    ]
+  ],
+  "edges": [
+    "enter",
+    "find",
+    "connected to",
+    "identify",
+    "designs",
+    "detect",
+    "uses",
+    "named after",
+    "guide food choices based on aroma of",
+    "located in",
+    "used for",
+    "bind to",
+    "designed to evoke",
+    "warn of",
+    "send signals to"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}
