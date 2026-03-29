@@ -134,8 +134,9 @@ def process_single_evaluation(
     temperature: float,
     deduplication_method: Literal["semhash", "full"] | None = "full",
     no_dspy: bool = False,
+    max_kg_retries: int = 3,
 ) -> tuple[int, bool, str]:
-    """Process a single evaluation task. Returns (index, success, message)."""
+    """Process a single evaluation task with retry logic. Returns (index, success, message)."""
     # Build directory name based on evaluation model
     if evaluation_model == "local":
         # Build directory name from model config
@@ -157,39 +158,67 @@ def process_single_evaluation(
     if os.path.exists(output_file):
         return (i, True, f"⏭️  Skipped (already exists): {output_file}")
     
-    try:
-        # Create the output directory if it doesn't exist
-        os.makedirs(os.path.dirname(output_file), exist_ok=True)
+    # Retry logic for KG generation
+    last_exception = None
+    for attempt in range(max_kg_retries):
+        try:
+            # Create the output directory if it doesn't exist
+            os.makedirs(os.path.dirname(output_file), exist_ok=True)
 
-        if not deduplication_method:
-            method = None
-        else:
-            method = (
-                DeduplicateMethod.SEMHASH
-                if deduplication_method == "semhash"
-                else DeduplicateMethod.FULL
+            if not deduplication_method:
+                method = None
+            else:
+                method = (
+                    DeduplicateMethod.SEMHASH
+                    if deduplication_method == "semhash"
+                    else DeduplicateMethod.FULL
+                )
+
+            if evaluation_model == "local":
+                # Generate the graph from text
+                graph = kggen.generate(data, deduplication_method=method, no_dspy=no_dspy)
+                kg_output_file = f"experiments/MINE/results/{dir_name}/kg_{i}.json"
+                KGGen.export_graph(graph, kg_output_file)
+            else:
+                graph = kggen.from_dict(data)
+
+            nxGraph = kggen.to_nx(graph)
+            node_embeddings, _ = kggen.generate_embeddings(nxGraph)
+            evaluate_accuracy(
+                kggen,
+                queries,
+                node_embeddings,
+                nxGraph,
+                output_file,
             )
-
-        if evaluation_model == "local":
-            # Generate the graph from text
-            graph = kggen.generate(data, deduplication_method=method, no_dspy=no_dspy)
-            kg_output_file = f"experiments/MINE/results/{dir_name}/kg_{i}.json"
-            KGGen.export_graph(graph, kg_output_file)
-        else:
-            graph = kggen.from_dict(data)
-
-        nxGraph = kggen.to_nx(graph)
-        node_embeddings, _ = kggen.generate_embeddings(nxGraph)
-        evaluate_accuracy(
-            kggen,
-            queries,
-            node_embeddings,
-            nxGraph,
-            output_file,
-        )
-        return (i, True, f"Successfully processed {output_file}")
-    except Exception as e:
-        return (i, False, f"Error processing {output_file}: {str(e)}")
+            return (i, True, f"✓ Successfully processed {output_file}")
+            
+        except AdapterParseError as e:
+            last_exception = e
+            if attempt < max_kg_retries - 1:
+                print(f"⚠️  Doc {i} - Retry {attempt + 1}/{max_kg_retries}: LLM returned empty/malformed response, retrying...")
+                time.sleep(2)  # Brief pause before retry
+                continue
+            else:
+                return (i, False, f"❌ Doc {i} failed after {max_kg_retries} attempts (empty LLM response). Last error: {str(e)[:200]}")
+                
+        except Exception as e:
+            last_exception = e
+            if attempt < max_kg_retries - 1:
+                # Check if it's a retriable error (parsing, empty response, etc.)
+                error_str = str(e).lower()
+                if any(keyword in error_str for keyword in ["parse", "empty", "response", "json", "adapter"]):
+                    print(f"⚠️  Doc {i} - Retry {attempt + 1}/{max_kg_retries}: Retriable error, retrying...")
+                    time.sleep(2)
+                    continue
+                else:
+                    # Non-retriable error, fail immediately
+                    return (i, False, f"❌ Error processing {output_file}: {str(e)}")
+            else:
+                return (i, False, f"❌ Doc {i} failed after {max_kg_retries} attempts. Last error: {str(e)[:200]}")
+    
+    # Fallback (shouldn't reach here)
+    return (i, False, f"❌ Doc {i} failed after {max_kg_retries} attempts. Last error: {str(last_exception)[:200]}")
 
 
 def main(
@@ -204,6 +233,7 @@ def main(
     deduplication_method: Literal["semhash", "full"] | None = "semhash",
     no_dspy: bool = False,
     max_workers: int = 64,
+    max_kg_retries: int = 3,
 ):
     # Load data from Hugging Face (with local fallback)
     dataset = load_dataset("josancamon/kg-gen-MINE-evaluation-dataset")["train"]
@@ -232,6 +262,7 @@ def main(
     ]
 
     print(f"Processing {len(valid_pairs)} evaluations with {max_workers} workers...")
+    print(f"Max retries for failed KG extractions: {max_kg_retries}")
 
     # Process evaluations in parallel using ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=max_workers) as executor:
@@ -249,6 +280,7 @@ def main(
                 temperature,
                 deduplication_method,
                 no_dspy,
+                max_kg_retries,
             ): i
             for i, (kg, queries) in enumerate(valid_pairs)
         }
