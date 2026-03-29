@@ -1,0 +1,166 @@
+{
+  "entities": [
+    "sustainable future",
+    "modern industry",
+    "pollution",
+    "civilization",
+    "settlements",
+    "history",
+    "military campaigns",
+    "lakes",
+    "Mesopotamia",
+    "watermills",
+    "spices",
+    "mechanization",
+    "trade networks",
+    "oceans",
+    "precious metals",
+    "climate change",
+    "transportation",
+    "Inca Empire",
+    "technology",
+    "rivers",
+    "silk",
+    "human survival",
+    "agriculture",
+    "generations",
+    "production processes",
+    "culture",
+    "canals",
+    "waterwheels",
+    "industry",
+    "water",
+    "armies",
+    "waterways",
+    "maritime trade routes",
+    "Industrial Revolution",
+    "hydroelectric power",
+    "water scarcity",
+    "empires",
+    "territories",
+    "terraced fields"
+  ],
+  "relations": [
+    [
+      "water",
+      "has been essential for",
+      "human survival"
+    ],
+    [
+      "waterways",
+      "played a strategic role in",
+      "military campaigns"
+    ],
+    [
+      "water",
+      "has been essential for",
+      "transportation"
+    ],
+    [
+      "valuing and conserving water",
+      "ensures",
+      "sustainable future"
+    ],
+    [
+      "maritime trade routes",
+      "facilitated the exchange of",
+      "precious metals"
+    ],
+    [
+      "water",
+      "determined the success and longevity of",
+      "settlements"
+    ],
+    [
+      "water",
+      "played a crucial role in the development of",
+      "civilization"
+    ],
+    [
+      "settlements",
+      "were established near",
+      "rivers"
+    ],
+    [
+      "Mesopotamia",
+      "has",
+      "canals"
+    ],
+    [
+      "water scarcity",
+      "is a challenge faced by",
+      "civilization"
+    ],
+    [
+      "climate change",
+      "is a challenge faced by",
+      "civilization"
+    ],
+    [
+      "water",
+      "has been essential for",
+      "agriculture"
+    ],
+    [
+      "Inca Empire",
+      "has",
+      "terraced fields"
+    ],
+    [
+      "settlements",
+      "were established near",
+      "lakes"
+    ],
+    [
+      "water",
+      "has been essential for",
+      "industry"
+    ],
+    [
+      "maritime trade routes",
+      "facilitated the exchange of",
+      "spices"
+    ],
+    [
+      "settlements",
+      "were established near",
+      "oceans"
+    ],
+    [
+      "Industrial Revolution",
+      "led to",
+      "mechanization"
+    ],
+    [
+      "maritime trade routes",
+      "connected",
+      "civilizations"
+    ],
+    [
+      "pollution",
+      "is a challenge faced by",
+      "civilization"
+    ],
+    [
+      "maritime trade routes",
+      "facilitated the exchange of",
+      "silk"
+    ]
+  ],
+  "edges": [
+    "were established near",
+    "connected",
+    "played a crucial role in the development of",
+    "facilitated the exchange of",
+    "played a strategic role in",
+    "has",
+    "is a challenge faced by",
+    "led to",
+    "determined the success and longevity of",
+    "ensures",
+    "has been essential for"
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

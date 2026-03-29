@@ -1,0 +1,80 @@
+[
+  {
+    "correct_answer": "Water is crucial for the development of civilization.",
+    "retrieved_context": "settlements were established near lakes. water has been essential for agriculture. maritime trade routes facilitated the exchange of silk. water played a crucial role in the development of civilization. valuing and conserving water ensures sustainable future. water has been essential for human survival. settlements were established near rivers. pollution is a challenge faced by civilization. water has been essential for transportation. water determined the success and longevity of settlements. settlements were established near oceans. maritime trade routes facilitated the exchange of precious metals. maritime trade routes facilitated the exchange of spices. waterways played a strategic role in military campaigns. water has been essential for industry. water scarcity is a challenge faced by civilization. maritime trade routes connected civilizations. climate change is a challenge faced by civilization.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Water is essential for human survival.",
+    "retrieved_context": "settlements were established near lakes. water has been essential for agriculture. water played a crucial role in the development of civilization. water has been essential for human survival. valuing and conserving water ensures sustainable future. settlements were established near rivers. pollution is a challenge faced by civilization. water has been essential for transportation. water determined the success and longevity of settlements. settlements were established near oceans. waterways played a strategic role in military campaigns. water has been essential for industry. water scarcity is a challenge faced by civilization. climate change is a challenge faced by civilization.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Water is important for drinking.",
+    "retrieved_context": "settlements were established near lakes. water has been essential for agriculture. water played a crucial role in the development of civilization. water has been essential for human survival. valuing and conserving water ensures sustainable future. settlements were established near rivers. pollution is a challenge faced by civilization. water has been essential for transportation. water determined the success and longevity of settlements. settlements were established near oceans. waterways played a strategic role in military campaigns. water has been essential for industry. water scarcity is a challenge faced by civilization. climate change is a challenge faced by civilization.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Water is important for cooking.",
+    "retrieved_context": "settlements were established near lakes. water has been essential for agriculture. maritime trade routes facilitated the exchange of silk. water played a crucial role in the development of civilization. water has been essential for human survival. valuing and conserving water ensures sustainable future. settlements were established near rivers. pollution is a challenge faced by civilization. water has been essential for transportation. water determined the success and longevity of settlements. settlements were established near oceans. maritime trade routes facilitated the exchange of precious metals. maritime trade routes facilitated the exchange of spices. waterways played a strategic role in military campaigns. water has been essential for industry. water scarcity is a challenge faced by civilization. maritime trade routes connected civilizations. climate change is a challenge faced by civilization.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Water is important for sanitation.",
+    "retrieved_context": "settlements were established near lakes. water has been essential for agriculture. water played a crucial role in the development of civilization. water has been essential for human survival. valuing and conserving water ensures sustainable future. settlements were established near rivers. pollution is a challenge faced by civilization. water has been essential for transportation. water determined the success and longevity of settlements. settlements were established near oceans. waterways played a strategic role in military campaigns. water has been essential for industry. water scarcity is a challenge faced by civilization. Mesopotamia has canals. climate change is a challenge faced by civilization.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Early human settlements were established near sources of water.",
+    "retrieved_context": "maritime trade routes facilitated the exchange of silk. valuing and conserving water ensures sustainable future. settlements were established near oceans. water has been essential for agriculture. settlements were established near rivers. water has been essential for transportation. water determined the success and longevity of settlements. settlements were established near lakes. water played a crucial role in the development of civilization. water has been essential for human survival. pollution is a challenge faced by civilization. maritime trade routes facilitated the exchange of precious metals. maritime trade routes facilitated the exchange of spices. waterways played a strategic role in military campaigns. water has been essential for industry. water scarcity is a challenge faced by civilization. maritime trade routes connected civilizations. Mesopotamia has canals. climate change is a challenge faced by civilization.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Access to water was crucial for the survival of early civilizations.",
+    "retrieved_context": "maritime trade routes facilitated the exchange of silk. valuing and conserving water ensures sustainable future. settlements were established near oceans. water has been essential for agriculture. settlements were established near rivers. water has been essential for transportation. water determined the success and longevity of settlements. settlements were established near lakes. water played a crucial role in the development of civilization. water has been essential for human survival. pollution is a challenge faced by civilization. maritime trade routes facilitated the exchange of precious metals. maritime trade routes facilitated the exchange of spices. waterways played a strategic role in military campaigns. water has been essential for industry. water scarcity is a challenge faced by civilization. maritime trade routes connected civilizations. Mesopotamia has canals. climate change is a challenge faced by civilization.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "The availability of water determined the success of settlements.",
+    "retrieved_context": "settlements were established near lakes. water has been essential for agriculture. water played a crucial role in the development of civilization. water has been essential for human survival. valuing and conserving water ensures sustainable future. settlements were established near rivers. pollution is a challenge faced by civilization. water has been essential for transportation. settlements were established near oceans. water determined the success and longevity of settlements. waterways played a strategic role in military campaigns. water has been essential for industry. water scarcity is a challenge faced by civilization. climate change is a challenge faced by civilization.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Water is vital for agriculture.",
+    "retrieved_context": "settlements were established near lakes. water has been essential for agriculture. water played a crucial role in the development of civilization. water has been essential for human survival. valuing and conserving water ensures sustainable future. settlements were established near rivers. pollution is a challenge faced by civilization. water has been essential for transportation. water determined the success and longevity of settlements. settlements were established near oceans. waterways played a strategic role in military campaigns. water has been essential for industry. water scarcity is a challenge faced by civilization. climate change is a challenge faced by civilization.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Water is used to irrigate crops.",
+    "retrieved_context": "settlements were established near lakes. water has been essential for agriculture. water played a crucial role in the development of civilization. water has been essential for human survival. valuing and conserving water ensures sustainable future. settlements were established near rivers. pollution is a challenge faced by civilization. water has been essential for transportation. water determined the success and longevity of settlements. settlements were established near oceans. waterways played a strategic role in military campaigns. water has been essential for industry. water scarcity is a challenge faced by civilization. climate change is a challenge faced by civilization.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Water allows societies to cultivate larger areas of land.",
+    "retrieved_context": "settlements were established near lakes. water has been essential for agriculture. maritime trade routes facilitated the exchange of silk. water played a crucial role in the development of civilization. water has been essential for human survival. valuing and conserving water ensures sustainable future. settlements were established near rivers. pollution is a challenge faced by civilization. water has been essential for transportation. water determined the success and longevity of settlements. settlements were established near oceans. maritime trade routes facilitated the exchange of precious metals. maritime trade routes facilitated the exchange of spices. waterways played a strategic role in military campaigns. water has been essential for industry. water scarcity is a challenge faced by civilization. maritime trade routes connected civilizations. climate change is a challenge faced by civilization.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Water has been essential for transportation and trade.",
+    "retrieved_context": "settlements were established near lakes. water has been essential for agriculture. maritime trade routes facilitated the exchange of silk. water played a crucial role in the development of civilization. valuing and conserving water ensures sustainable future. water has been essential for human survival. settlements were established near rivers. pollution is a challenge faced by civilization. water has been essential for transportation. water determined the success and longevity of settlements. settlements were established near oceans. maritime trade routes facilitated the exchange of precious metals. maritime trade routes facilitated the exchange of spices. waterways played a strategic role in military campaigns. water has been essential for industry. water scarcity is a challenge faced by civilization. maritime trade routes connected civilizations. climate change is a challenge faced by civilization.",
+    "evaluation": 1
+  },
+  {
+    "correct_answer": "Rivers and seas have served as natural highways for trade.",
+    "retrieved_context": "settlements were established near lakes. water has been essential for agriculture. maritime trade routes facilitated the exchange of silk. water played a crucial role in the development of civilization. water has been essential for human survival. settlements were established near rivers. water has been essential for transportation. maritime trade routes facilitated the exchange of precious metals. settlements were established near oceans. maritime trade routes facilitated the exchange of spices. water determined the success and longevity of settlements. waterways played a strategic role in military campaigns. water has been essential for industry. maritime trade routes connected civilizations. Mesopotamia has canals.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Water has been a source of power for industry and innovation.",
+    "retrieved_context": "settlements were established near lakes. water has been essential for agriculture. water played a crucial role in the development of civilization. valuing and conserving water ensures sustainable future. water has been essential for human survival. settlements were established near rivers. pollution is a challenge faced by civilization. water has been essential for transportation. water determined the success and longevity of settlements. settlements were established near oceans. waterways played a strategic role in military campaigns. water has been essential for industry. water scarcity is a challenge faced by civilization. climate change is a challenge faced by civilization.",
+    "evaluation": 0
+  },
+  {
+    "correct_answer": "Watermills and waterwheels were used in ancient times for various purposes.",
+    "retrieved_context": "valuing and conserving water ensures sustainable future. Mesopotamia has canals. Industrial Revolution led to mechanization.",
+    "evaluation": 0
+  },
+  {
+    "accuracy": "46.67%"
+  }
+]
