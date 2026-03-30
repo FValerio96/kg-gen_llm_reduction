@@ -86,7 +86,7 @@ Documentazione completa che include:
 
 | Componente | Specifiche |
 |------------|------------|
-| GPU | 7x NVIDIA A16 (condivise) |
+| GPU | 1x NVIDIA A16 |
 | VRAM per GPU | 14.6 GiB |
 | Selezione GPU | Dinamica, basata su VRAM libera |
 | Soglia minima | 11 GiB liberi |
@@ -223,7 +223,7 @@ Il paper KGGen presenta risultati per **3 approcci diversi** sul benchmark MINE 
 | Deduplication | semhash | semhash ✅ |
 | Clustering | Sì | Sì ✅ |
 | Valutazione | GPT-based | Local model-based |
-| Parallel processing | Probabilmente sì | Sequenziale (max-workers=1) |
+| Parallel processing | default impostato a 64 | Sequenziale (max-workers=1) |
 
 ## 7. Possibili Miglioramenti Futuri
 
@@ -310,7 +310,7 @@ python run_mine_safe.py \
 
 - **Per essay**: 10-30 minuti (media: ~15 min)
 - **Per 96 essays**: ~24 ore (con max-workers=1)
-- **Con parallelizzazione (4 workers)**: ~6-8 ore (se VRAM sufficiente)
+- **Con parallelizzazione (4 workers)**: ~24 ore (se VRAM sufficiente)
 
 ## 9. Conclusioni
 
